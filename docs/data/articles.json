@@ -1,5 +1,112 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-01T18:39:34+00:00",
-  "articles": []
+  "generated_at": "2026-08-01T20:18:24+00:00",
+  "articles": [
+    {
+      "title": "Plug-In Solar Panels Are Starting to Sprout in U.S. Backyards - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXl4LXpTdTVzLUJPMWtlMnlYUTN1MUhjUEstcXlCbDI3M0o2MnJrZmhuZ2lRRmVJNENQSVM3S2phSnE1TzVxdEUyaTQ4Nl9XU0lQc0tydURkOWRoTGNMLXdUYV80c1NuRkdRbXh3VTFnbzVIdHYzT3FUSHJWd1Y1LVZzMmU0eTJjMVhPWVNSU1hHMEk?oc=5",
+      "publisher": "The New York Times",
+      "published_at": "2026-07-31",
+      "category": "explainer",
+      "summary": "The article reports on the emerging use of plug-in solar panels at U.S. homes.",
+      "why_it_matters": "Broad reporting on early U.S. adoption can help prospective buyers recognize both the appeal of small systems and the regulatory limits that still vary by state.",
+      "consumer_takeaway": "A plug-in system is not automatically permitted just because similar systems are appearing elsewhere in the United States.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "Balcony Solar Plug-in Power Awaits NY Governor Hochul’s Signature - New York Almanack",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTF8zQjRlSUFUR1ZWV2pMYlhEazhJangwcTRqN0dsYkg3aEpzNHo3ZXo4MnBFS2N6eDl0VXBaRHpRVjVweUQydmdMSWVndkdpOF9La0txc0RaSXZYY2o1akRnVGZrMThycnp6NHQ3dzVHcUlKZVI5Qm40VHIxNjZKcg?oc=5",
+      "publisher": "New York Almanack",
+      "published_at": "2026-07-31",
+      "category": "legislation",
+      "summary": "The article covers New York's proposed statewide authorization for qualifying plug-in solar devices while it was awaiting gubernatorial action.",
+      "why_it_matters": "New York legislation is directly relevant to renters and homeowners because it addresses conventional interconnection barriers for small plug-in systems.",
+      "consumer_takeaway": "Check the official current status of the SUNNY Act and any effective-date or product requirements before treating plug-in solar as authorized in New York.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": [
+          "US-NY"
+        ]
+      },
+      "source_quality": "independent",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "What You Need to Know About Installing Plug-In Solar Panels - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkVpSS1PeTZiR1RDZG1JZkJ3UWE0VjlkdjQxVkt5M3Iza0lzSndaTjBUVXl2THA1X0I1cS1PeEVpYUpQNldka18zMGQxUzZpT202cmxxRmhvbVB6aThQRVQyZFEtc0RuNlhGbWRwM190S1l2Nm5YeDlMdGhRMm9IUXdhNDhXSEdtWElidXd0UE1seF8tM1FqUA?oc=5",
+      "publisher": "The New York Times",
+      "published_at": "2026-07-31",
+      "category": "explainer",
+      "summary": "The article provides consumer-oriented information about installing plug-in solar panels.",
+      "why_it_matters": "A mainstream installation explainer can help consumers identify the questions to resolve before buying, including legality, equipment suitability, mounting, and permissions.",
+      "consumer_takeaway": "Treat installation as a code- and location-dependent project, and verify that the specific system is allowed and suitable for your home before proceeding.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "A plug-in solar solution that utilities and lawmakers can agree on - utilitydive.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEhlQXlIVEJ3b1NXY1lqeEt6Zk5CQ29fRTFrdmxZMDJsamFyMzdtSHNRaF9CZE9pVm1VT1BmVmdPX2RoUE53VmZfZ0lxTElvd1E1TDB2VzBBdjZrazl5LV9xY2V6cTlyVWI4UXFNMXA0TXl6V0ZaaHkzaHUxODAwUnJlTTFtZTNrUUE4bEFnLWhtWGlnd3I4ODFreVhtTE91aW9qUWtXRU84d2M1dkd2NQ?oc=5",
+      "publisher": "utilitydive.com",
+      "published_at": "2026-07-30",
+      "category": "legislation",
+      "summary": "The article examines a plug-in solar policy approach framed as acceptable to both utilities and lawmakers.",
+      "why_it_matters": "Utility-facing policy analysis can help consumers understand the grid-safety and interconnection issues that shape whether plug-in solar is allowed.",
+      "consumer_takeaway": "Use it as policy context, but confirm the current law, utility rules, and product eligibility where you live before purchasing a system.",
+      "technical_level": "intermediate",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "Plug-in Solar Is Safe, Affordable, and Ready. Here’s What You Need to Know. - Southern Alliance for Clean Energy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeG9xa1VZZWlDYm1oXzRYU2ZZcDRTbUN6QnM5TU5hWFM4bmpvejlGeGpBNUxCR1UxYkFzNld5eVRWVUpwM3dkbWdJalJ4VldzbG14WEZMZ0NPQ0wzU2p1bUpfbVdsZVFVbFlLMFRiSlpWU1kxbElUTGUwM18tcTF5YXBiajRVLVlwUVk1Q1ZBWFR3bExnVmFRYm9sUFU5bXF1RXc?oc=5",
+      "publisher": "Southern Alliance for Clean Energy",
+      "published_at": "2026-07-30",
+      "category": "safety",
+      "summary": "This advocacy-group explainer presents its case that plug-in solar can be used safely and affordably when appropriate products and rules are in place.",
+      "why_it_matters": "It addresses common consumer questions about safety, cost, and the basic concept of plug-in solar, although its conclusions should be checked against official requirements.",
+      "consumer_takeaway": "Follow applicable electrical and fire codes, manufacturer instructions, landlord rules, and utility requirements rather than relying on general safety claims.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "independent",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "‘Balcony solar’ could be coming to NYC apartments. Landlords may still have a say - amNewYork",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZTRJQ3R4ZGhuTDNLWlRTZzcydDh5VkZ6R2VRODRvcEplbmNFc09BeTNyRDRFWHhlNXQ2eXE4M1g2QXFFdGN4Njc2b2pGazNXTE43a1VBaXFXdExiQUNCS0RZMHN5MnNlak90bA?oc=5",
+      "publisher": "amNewYork",
+      "published_at": "2026-07-30",
+      "category": "legislation",
+      "summary": "The article explains that potential New York plug-in solar authorization would not necessarily eliminate landlord control over installations at New York City apartments.",
+      "why_it_matters": "It highlights a practical constraint for renters: statewide energy rules and private building-permission rules are separate issues.",
+      "consumer_takeaway": "If you rent or live in a co-op or condo, obtain required owner or building approval even if state law permits a qualifying plug-in system.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": [
+          "US-NY"
+        ]
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    }
+  ]
 }

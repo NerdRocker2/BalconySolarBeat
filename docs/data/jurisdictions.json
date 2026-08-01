@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-01T18:39:34+00:00",
+  "generated_at": "2026-08-01T20:18:24+00:00",
   "legal_definition": "Statewide law or regulation clearly authorizes a qualifying residential plug-in photovoltaic system to connect through a normal branch-circuit receptacle without the conventional rooftop interconnection process.",
   "jurisdictions": [
     {
@@ -8,44 +8,128 @@
       "name": "Alabama",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide Alabama law or regulation was located that authorizes a qualifying residential plug-in photovoltaic system to connect through a normal branch-circuit receptacle without the conventional interconnection process. Alabama utility regulation is fragmented: the Alabama Public Service Commission regulates Alabama Power, while cooperatives and municipal systems are outside its jurisdiction.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Do not assume a conventional distributed-energy-resource interconnection process is waived.",
+        "Follow the serving utility's requirements, applicable electrical and building codes, product instructions, and landlord or property rules."
+      ],
+      "sources": [
+        {
+          "title": "Electricity",
+          "url": "https://psc.alabama.gov/electricity/",
+          "publisher": "Alabama Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Operation of DERs in Parallel with Distribution System Policy",
+          "url": "https://www.alabamapower.com/content/dam/alabama-power/pdfs-docs/SOCO%20Interconnection%20Policy.pdf",
+          "publisher": "Alabama Power Company",
+          "published_at": "2021-06-15",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "AK",
       "name": "Alaska",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Alaska has no effective statewide plug-in-solar authorization identified. HB 257 is an active bill that would exempt qualifying portable solar devices from Regulatory Commission of Alaska utility-interconnection and net-metering requirements and limit utility approval, fee, and added-equipment demands.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 257",
+        "title": "An Act relating to the regulation of residential solar energy generation and portable solar generation devices.",
+        "status": "in_committee",
+        "introduced_date": "2026-01-20",
+        "last_action": "Heard and held in the House Special Committee on Energy.",
+        "last_action_date": "2026-02-26",
+        "official_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20257"
+      },
+      "conditions": [
+        "The introduced bill applies to portable devices of 1,200 watts or less that meet the current National Electrical Code and are certified by UL or an equivalent nationally recognized testing laboratory.",
+        "The proposal would allow a utility to require simple registration before use.",
+        "Because HB 257 has not passed, consumers should continue to follow current utility interconnection requirements and applicable codes."
+      ],
+      "sources": [
+        {
+          "title": "HB 257 bill detail",
+          "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20257",
+          "publisher": "Alaska State Legislature",
+          "published_at": "2026-01-20",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 257 introduced bill text",
+          "url": "https://www.akleg.gov/basis/get_documents.asp?docid=10249&session=34",
+          "publisher": "Alaska State Legislature",
+          "published_at": "2026-01-20",
+          "source_type": "primary"
+        },
+        {
+          "title": "House Energy meeting detail, February 26, 2026",
+          "url": "https://www.akleg.gov/basis/Meeting/Detail/?Bill=HB%20257&Meeting=HENE%202026-02-26%2013%3A30%3A00",
+          "publisher": "Alaska State Legislature",
+          "published_at": "2026-02-26",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:01:30+00:00",
+          "summary": "Alaska has no effective statewide plug-in-solar authorization identified. HB 257 is an active bill that would exempt qualifying portable solar devices from Regulatory Commission of Alaska utility-interconnection and net-metering requirements and limit utility approval, fee, and added-equipment demands."
+        }
+      ]
     },
     {
       "code": "AZ",
       "name": "Arizona",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear effective statewide authorization or express statewide prohibition was located. The 2026 plug-in-solar bill, HB 2843, was discussed and held in committee and did not become law; therefore it does not establish a statewide right to plug a photovoltaic system into a normal receptacle.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "HB 2843 would have covered moveable devices up to 1,200 watts connected through a standard 120-volt outlet, but it did not pass.",
+        "Follow serving-utility requirements, applicable electrical and building codes, product instructions, and landlord or property rules."
+      ],
+      "sources": [
+        {
+          "title": "HB 2843: portable solar power devices; requirements",
+          "url": "https://www.azleg.gov/legtext/57leg/2R/bills/HB2843P.htm",
+          "publisher": "Arizona State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 2843 House Bill Summary",
+          "url": "https://www.azleg.gov/legtext/57leg/2R/summary/H.HB2843_021326_NREW.DOCX.htm",
+          "publisher": "Arizona House of Representatives",
+          "published_at": "2026-02-13",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 2843 bill-status record",
+          "url": "https://apps.azleg.gov/BillStatus/BillOverview/84677",
+          "publisher": "Arizona State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -53,104 +137,341 @@
       "name": "Arkansas",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide Arkansas law or regulation was located that authorizes a qualifying residential plug-in photovoltaic system to connect through a normal branch-circuit receptacle without the conventional interconnection process. Existing Arkansas net-metering materials address conventional net-metering facilities and standard interconnection agreements, not a statewide plug-in exception.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Do not assume a conventional net-metering or interconnection-agreement requirement is waived.",
+        "Follow the serving utility's requirements, applicable electrical and building codes, product instructions, and landlord or property rules."
+      ],
+      "sources": [
+        {
+          "title": "Net Metering Rules",
+          "url": "https://www.apscservices.info/pdf/02/02-046-r_22_1.pdf",
+          "publisher": "Arkansas Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Net metering",
+          "url": "https://www.entergy-arkansas.com/net-metering",
+          "publisher": "Entergy Arkansas",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "CA",
       "name": "California",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "California has no effective statewide plug-in-solar authorization identified. SB 868 is an active Assembly bill that would exempt defined portable solar generation devices from state, commission, investor-owned-utility, and publicly owned utility interconnection requirements, including interconnection agreements.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "SB 868",
+        "title": "Electricity: portable solar generation devices.",
+        "status": "in_committee",
+        "introduced_date": "2026-01-05",
+        "last_action": "July 1 hearing postponed by committee; bill remains in Assembly Appropriations.",
+        "last_action_date": "2026-06-29",
+        "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB868"
+      },
+      "conditions": [
+        "As amended, SB 868 would define a qualifying device as portable, connected through one standard outlet, limited to 1,200 watts aggregated AC output, certified as a plug-in photovoltaic system by UL or an equivalent nationally recognized testing laboratory, and equipped to prevent outage backfeed to the grid.",
+        "Because SB 868 is not law, consumers should follow current utility interconnection requirements, applicable codes, product instructions, and landlord or property rules."
+      ],
+      "sources": [
+        {
+          "title": "SB 868 bill text",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": "2026-01-05",
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 868 bill history",
+          "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 868 bill status",
+          "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:01:30+00:00",
+          "summary": "California has no effective statewide plug-in-solar authorization identified. SB 868 is an active Assembly bill that would exempt defined portable solar generation devices from state, commission, investor-owned-utility, and publicly owned utility interconnection requirements, including interconnection agreements."
+        }
+      ]
     },
     {
       "code": "CO",
       "name": "Colorado",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Colorado enacted HB 26-1007, which clearly authorizes qualifying portable-scale solar devices and prohibits utilities from requiring preapproval, a related fee, or extra equipment. However, as of August 1, 2026, the act is not yet effective: its stated effective date is August 12, 2026, absent a referendum petition. It therefore does not yet provide an operative statewide plug-in-solar authorization on the research date.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 26-1007",
+        "title": "Improve Customer Use Distributed Energy Resources",
+        "status": "signed",
+        "introduced_date": "2026-01-14",
+        "last_action": "Governor signed the act.",
+        "last_action_date": "2026-05-07",
+        "official_url": "https://leg.colorado.gov/bills/hb26-1007"
+      },
+      "conditions": [
+        "When effective, the statute covers one listed and labeled portable-scale photovoltaic system per address, with maximum output of 1,920 watts to the electric grid and an outage anti-islanding feature.",
+        "A customer may not connect more than one device to a single wall outlet per address.",
+        "Utilities may require notification identifying the presence and kilowatt size of the device, but may not require advance approval, a related fee, or additional equipment beyond the device's UL listing.",
+        "Installation must comply with fire-code requirements and applicable local building codes related to health and safety.",
+        "Devices over 391 watts sold, leased, or rented in Colorado on or after January 1, 2027 must be UL labeled and listed."
+      ],
+      "sources": [
+        {
+          "title": "HB 26-1007 bill page and session-law effective date",
+          "url": "https://leg.colorado.gov/bills/hb26-1007",
+          "publisher": "Colorado General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 26-1007 signed act",
+          "url": "https://leg.colorado.gov/bill_files/116074/download",
+          "publisher": "Colorado General Assembly",
+          "published_at": "2026-05-07",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:01:30+00:00",
+          "summary": "Colorado enacted HB 26-1007, which clearly authorizes qualifying portable-scale solar devices and prohibits utilities from requiring preapproval, a related fee, or extra equipment. However, as of August 1, 2026, the act is not yet effective: its stated effective date is August 12, 2026, absent a referendum petition. It therefore does not yet provide an operative statewide plug-in-solar authorization on the research date."
+        }
+      ]
     },
     {
       "code": "CT",
       "name": "Connecticut",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Connecticut enacted Public Act 26-127 (HB 5340), which clearly authorizes defined portable solar generation devices to use a standard 120-volt outlet behind the customer's meter without an interconnection agreement, utility approval, a related fee, or added controls. However, the plug-in-solar sections take effect October 1, 2026. As of August 1, 2026, the authorization is enacted but not yet operative.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 5340 / Public Act 26-127",
+        "title": "An Act Concerning Renewable Power Generation",
+        "status": "signed",
+        "introduced_date": "2026-02-26",
+        "last_action": "Signed by the Governor.",
+        "last_action_date": "2026-06-04",
+        "official_url": "https://cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=HB5340&selBillType=Bill"
+      },
+      "conditions": [
+        "When effective, the statute allows no more than one qualifying device behind a customer's electric meter.",
+        "A qualifying device must be portable, use a standard 120-volt AC outlet behind the meter, be intended primarily to offset customer consumption, meet State Building Code requirements, meet NFPA 70 and IEEE 1547 requirements, be certified by UL or an equivalent nationally recognized testing laboratory, meet UL 1741, and prevent energizing the building electrical system during an outage.",
+        "The device's maximum power output may not exceed 1,200 watts.",
+        "The law directs state code officials to consider plug-in-photovoltaic installation provisions in the next State Building Code and State Fire Safety Code amendments."
+      ],
+      "sources": [
+        {
+          "title": "Public Act 26-127, House Bill 5340",
+          "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00127-R00HB-05340-PA.PDF",
+          "publisher": "Connecticut General Assembly",
+          "published_at": "2026-05-20",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 5340 bill status and history",
+          "url": "https://cga.ct.gov/asp/CGABillStatus/cgabillstatus.asp?bill_num=HB5340&selBillType=Bill",
+          "publisher": "Connecticut General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 5340 bill analysis",
+          "url": "https://www.cga.ct.gov/2026/ba/pdf/2026HB-05340-R01-BA.pdf",
+          "publisher": "Connecticut Office of Legislative Research",
+          "published_at": "2026-05-02",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:01:30+00:00",
+          "summary": "Connecticut enacted Public Act 26-127 (HB 5340), which clearly authorizes defined portable solar generation devices to use a standard 120-volt outlet behind the customer's meter without an interconnection agreement, utility approval, a related fee, or added controls. However, the plug-in-solar sections take effect October 1, 2026. As of August 1, 2026, the authorization is enacted but not yet operative."
+        }
+      ]
     },
     {
       "code": "DE",
       "name": "Delaware",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Delaware has not enacted a statewide authorization for residential plug-in solar. Senate Resolution 21, adopted by the Senate, directs the Delaware Sustainable Energy Utility to study balcony/plug-in solar with DNREC and Delaware electric utilities and report by January 26, 2027.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "SR 21",
+        "title": "REQUESTING THE DELAWARE SUSTAINABLE ENERGY UTILITY TO ENGAGE IN A STUDY AND ISSUE A REPORT ASSESSING THE SAFETY AND UTILITY OF PORTABLE SOLAR GENERATION DEVICES.",
+        "status": "study_or_rulemaking",
+        "introduced_date": "2026-06-04",
+        "last_action": "Passed Senate; the resolution requests a DESEU study and report.",
+        "last_action_date": "2026-06-24",
+        "official_url": "https://legis.delaware.gov/BillDetail/143437"
+      },
+      "conditions": [
+        "SR 21 does not itself authorize plug-in solar installations.",
+        "The requested report is due by January 26, 2027.",
+        "Existing Delaware customer-generation arrangements use utility interconnection tariffs and processes; no statewide plug-in-solar exemption was identified."
+      ],
+      "sources": [
+        {
+          "title": "Senate Resolution 21",
+          "url": "https://legis.delaware.gov/BillDetail/143437",
+          "publisher": "Delaware General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Senate Resolution 21 text",
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?docTypeId=2&legislationId=143437&legislationName=SR21&legislationTypeId=2",
+          "publisher": "Delaware General Assembly",
+          "published_at": "2026-06-03",
+          "source_type": "primary"
+        },
+        {
+          "title": "Renewable Energy",
+          "url": "https://depsc.delaware.gov/delawares-renewable-portfolio-standard-green-power-products/",
+          "publisher": "Delaware Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:04:10+00:00",
+          "summary": "Delaware has not enacted a statewide authorization for residential plug-in solar. Senate Resolution 21, adopted by the Senate, directs the Delaware Sustainable Energy Utility to study balcony/plug-in solar with DNREC and Delaware electric utilities and report by January 26, 2027."
+        }
+      ]
     },
     {
       "code": "DC",
       "name": "District of Columbia",
       "kind": "district",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "The District has an active bill, the GRID Amendment Act of 2026, that would create a plug-in-solar pathway. It has been introduced, referred to the Council Committee on Transportation and the Environment, and received a public hearing, but it has not become law.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "B26-0602",
+        "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+        "status": "in_committee",
+        "introduced_date": "2026-02-24",
+        "last_action": "Public hearing held by the Committee on Transportation and the Environment.",
+        "last_action_date": "2026-03-26",
+        "official_url": "https://lims.dccouncil.gov/Legislation/B26-0602"
+      },
+      "conditions": [
+        "The pending bill would establish a distinct pathway for qualifying portable solar devices; it is not current law.",
+        "Current District small-generator rules generally use an interconnection-request and utility-approval process for small generating facilities.",
+        "Follow applicable District electrical and building requirements, utility requirements, and lease or condominium rules."
+      ],
+      "sources": [
+        {
+          "title": "B26-0602: Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+          "publisher": "Council of the District of Columbia",
+          "published_at": "2026-02-24",
+          "source_type": "primary"
+        },
+        {
+          "title": "B26-0602 Introduced Bill Text",
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61310/Introduction/B26-0602-Introduction.pdf",
+          "publisher": "Council of the District of Columbia",
+          "published_at": "2026-02-24",
+          "source_type": "primary"
+        },
+        {
+          "title": "District of Columbia Small Generator Interconnection Rules, 15 DCMR Chapter 40",
+          "url": "https://dcpsc.org/getattachment/Orders-and-Regulations/Orders-Rules-and-Regulations/District-of-Columbia-Municipal-Regulations-Title-1/15-40-Compiled-%284%29.pdf.aspx?lang=en-US",
+          "publisher": "Public Service Commission of the District of Columbia",
+          "published_at": "2025-11-07",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:04:10+00:00",
+          "summary": "The District has an active bill, the GRID Amendment Act of 2026, that would create a plug-in-solar pathway. It has been introduced, referred to the Council Committee on Transportation and the Environment, and received a public hearing, but it has not become law."
+        }
+      ]
     },
     {
       "code": "FL",
       "name": "Florida",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Florida has statewide rules for ordinary customer-owned renewable generation and standardized interconnection agreements, but the reviewed statewide authorities do not clearly authorize qualifying plug-in photovoltaic systems to connect through a normal receptacle without that conventional process. No express statewide plug-in-solar prohibition was identified.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Florida's customer-owned renewable-generation framework requires standardized interconnection agreements for conventional grid-parallel systems.",
+        "Municipal electric utilities and rural electric cooperatives must develop standardized interconnection agreements and net-metering programs for customer-owned renewable generation.",
+        "No statewide outlet-connected plug-in-solar exemption from those processes was identified."
+      ],
+      "sources": [
+        {
+          "title": "Florida Statutes, section 366.91, Renewable energy",
+          "url": "https://leg.state.fl.us/Statutes/index.cfm?App_mode=Display_Statute&Search_String=&URL=0300-0399%2F0366%2FSections%2F0366.91.html",
+          "publisher": "Florida Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Rule 25-6.065: Interconnection and Metering of Customer-Owned Renewable Generation",
+          "url": "https://flrules.org/gateway/RuleNo.asp?ID=25-6.065&title=ELECTRIC+SERVICE",
+          "publisher": "Florida Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -158,14 +479,40 @@
       "name": "Georgia",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Georgia did not enact a statewide plug-in-solar authorization in the 2026 regular session. HB 1304 proposed an exemption for qualifying portable solar devices, but it did not advance beyond House second readers. Existing Georgia Power materials require a conventional interconnection agreement for facilities seeking to interconnect, but those utility-specific materials do not establish a statewide legal conclusion.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "HB 1304 was not enacted.",
+        "Georgia Power's conventional distributed-generation process requires an interconnection agreement for a facility seeking interconnection with its distribution system.",
+        "Utility, local-code, landlord, condominium, and homeowners-association requirements may still apply."
+      ],
+      "sources": [
+        {
+          "title": "HB 1304 first-reader record",
+          "url": "https://www.legis.ga.gov/api/document/docs/default-source/house-calendars/20252026/day-19-2026-combined.pdf?sfvrsn=ecad20f0_2",
+          "publisher": "Georgia General Assembly",
+          "published_at": "2026-02-17",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 1304",
+          "url": "https://www.legis.ga.gov/legislation/73191",
+          "publisher": "Georgia General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Distributed Generation Interconnection Construction Guidelines",
+          "url": "https://www.georgiapower.com/content/dam/georgia-power/pdfs/residential-pdfs/solar/dg-interconnection-construction-guidelines.pdf",
+          "publisher": "Georgia Power",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -173,14 +520,40 @@
       "name": "Hawaii",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Hawaii did not enact a plug-in-solar authorization during the 2026 regular session. SB 2902 passed the Senate and advanced in the House, but remained pending when the regular session adjourned sine die on May 8, 2026. Hawaii's current distributed-energy-resource framework continues to use utility Rule 14H interconnection requirements.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "SB 2902 was not enacted.",
+        "The proposed bill would have limited qualifying outlet-connected portable solar devices to condominium units and exempted them from specified interconnection and net-metering requirements.",
+        "For current grid-parallel distributed-energy resources, Hawaiian Electric Rule 14H and related utility interconnection requirements remain relevant."
+      ],
+      "sources": [
+        {
+          "title": "SB 2902 HD1",
+          "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2902_HD1_.HTM",
+          "publisher": "Hawaii State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "2026 Session Calendar",
+          "url": "https://data.capitol.hawaii.gov/docs/SessionCalendar2026.pdf",
+          "publisher": "Hawaii State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Technical Issues: Distributed Energy Resources",
+          "url": "https://puc.hawaii.gov/energy/der/technical-issues/",
+          "publisher": "Hawaii Public Utilities Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -188,44 +561,136 @@
       "name": "Idaho",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Idaho did not enact a statewide plug-in-solar authorization in the 2026 session. HB 612 proposed to exempt qualifying portable solar generation devices from interconnection and net-metering requirements, but it remained in the House State Affairs Committee when the session ended. Existing Idaho Power tariff requirements are utility-specific and do not establish a statewide plug-in exception.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "HB 612 was not enacted.",
+        "Idaho Power Schedule 68 applies an interconnection process and disconnect-equipment requirements to customer distributed-energy resources operating in parallel with Idaho Power's system.",
+        "Idaho Power's tariff is utility-specific; no clear statewide receptacle-connected plug-in-solar authorization was identified."
+      ],
+      "sources": [
+        {
+          "title": "House Bill 612",
+          "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0612/",
+          "publisher": "Idaho Legislature",
+          "published_at": "2026-02-10",
+          "source_type": "primary"
+        },
+        {
+          "title": "House Bill 612 text",
+          "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0612.pdf",
+          "publisher": "Idaho Legislature",
+          "published_at": "2026-02-10",
+          "source_type": "primary"
+        },
+        {
+          "title": "Schedule 68: Interconnections to Customer Distributed Energy Resources",
+          "url": "https://docs.idahopower.com/pdfs/aboutus/ratesregulatory/tariffs/Schedule68.pdf",
+          "publisher": "Idaho Power Company; approved by Idaho Public Utilities Commission",
+          "published_at": "2025-12-30",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "IL",
       "name": "Illinois",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Illinois has not enacted a statewide plug-in-solar authorization. SB 3104, an active bill in the 104th General Assembly, would establish a plug-in solar energy system category and exempt qualifying systems from specified net-metering interconnection requirements, subject to consumer-safety and other conditions in the bill.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "SB 3104",
+        "title": "PLUG-IN SOLAR ENERGY SYSTEMS",
+        "status": "in_committee",
+        "introduced_date": "2026-01-29",
+        "last_action": "Rule 3-9(a) / Re-referred to Assignments.",
+        "last_action_date": "2026-05-22",
+        "official_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114"
+      },
+      "conditions": [
+        "SB 3104 is proposed legislation, not current law.",
+        "The bill's proposed plug-in-solar definition includes an outlet-connected system with limited output and nationally recognized laboratory certification.",
+        "The bill would not make qualifying systems eligible for net metering or distributed-generation rebates.",
+        "The bill's proposed framework includes consumer-notification, safety-labeling, and property-access provisions."
+      ],
+      "sources": [
+        {
+          "title": "SB 3104 bill status",
+          "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114",
+          "publisher": "Illinois General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 3104 full text",
+          "url": "https://www.ilga.gov/Legislation/BillStatus/FullText?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114",
+          "publisher": "Illinois General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 4524 bill status",
+          "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4524&DocTypeID=HB&GAID=18&LegId=165349&Print=1&SessionID=114",
+          "publisher": "Illinois General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:04:10+00:00",
+          "summary": "Illinois has not enacted a statewide plug-in-solar authorization. SB 3104, an active bill in the 104th General Assembly, would establish a plug-in solar energy system category and exempt qualifying systems from specified net-metering interconnection requirements, subject to consumer-safety and other conditions in the bill."
+        }
+      ]
     },
     {
       "code": "IN",
       "name": "Indiana",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Indiana has no verified statewide authorization for a qualifying residential plug-in photovoltaic system to connect through a normal receptacle outside the conventional interconnection process. In 2026, SB 74 and HB 1084 proposed such an exemption, but both became inactive without a committee hearing.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Indiana's ordinary investor-owned-utility net-metering pathway uses interconnection agreements; no enacted statewide plug-in-solar exception was identified."
+      ],
+      "sources": [
+        {
+          "title": "Indiana General Assembly 2026 bills list",
+          "url": "https://iga.in.gov/legislative/counties",
+          "publisher": "Indiana General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "IURC Net Metering Resource Page",
+          "url": "https://secure.in.gov/iurc/news-and-notices/newsroom/2017-technical-conference-addressing-questions-re-implementation-of-net-metering-legislation-sea-309/net-metering-resource-page/",
+          "publisher": "Indiana Utility Regulatory Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Indiana Electric Cooperatives 2026 legislative-session report",
+          "url": "https://www.indianaec.org/2026/03/19/one-voice-strong-connections-meaningful-outcomes-from-legislative-session/",
+          "publisher": "Indiana Electric Cooperatives",
+          "published_at": "2026-03-19",
+          "source_type": "secondary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -233,14 +698,39 @@
       "name": "Iowa",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide authorization for receptacle-connected balcony/plug-in solar outside normal interconnection processes was identified. Iowa regulates distributed-generation interconnection through statewide utility rules, but the reviewed materials do not establish a qualifying plug-in-solar exemption.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "The Iowa Utilities Commission identifies statewide interconnection, safety, and operating-reliability standards for on-site generation.",
+        "Rate-regulated utilities use the Commission's distributed-generation interconnection rules; consumers are directed to check with their utility for forms."
+      ],
+      "sources": [
+        {
+          "title": "On-site (Distributed) Generation",
+          "url": "https://iuc.iowa.gov/regulated-industries/electric/site-distributed-generation",
+          "publisher": "Iowa Utilities Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Iowa Administrative Rules, Chapter 45: Electric Interconnection of Distributed Generation Facilities",
+          "url": "https://www.legis.iowa.gov/law/administrativeRules/rules?agency=199&chapter=45&pubDate=05-14-2025",
+          "publisher": "Iowa Legislature",
+          "published_at": "2025-05-14",
+          "source_type": "primary"
+        },
+        {
+          "title": "Iowa Code Chapter 476",
+          "url": "https://www.legis.iowa.gov/docs/ico/chapter/476.pdf",
+          "publisher": "Iowa Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -248,14 +738,39 @@
       "name": "Kansas",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide authorization for qualifying receptacle-connected balcony/plug-in solar outside ordinary utility interconnection was identified. Kansas provides net-metering and parallel-generation pathways, but the reviewed statewide materials describe notification, interconnection, and utility equipment requirements rather than a plug-in-solar exemption.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Kansas utilities must offer parallel generation, and the customer must notify the utility before constructing and installing parallel generation.",
+        "Kansas investor-owned-utility net metering is tied to an interconnection agreement."
+      ],
+      "sources": [
+        {
+          "title": "Parallel Generation in Kansas",
+          "url": "https://www.kcc.ks.gov/electric/parallel-generation-in-kansas",
+          "publisher": "Kansas Corporation Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Net Metering",
+          "url": "https://www.kcc.ks.gov/electric/net-metering",
+          "publisher": "Kansas Corporation Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "K.S.A. 66-1268: Standards for net metered facilities; limitation of liability for utility",
+          "url": "https://kslegislature.gov/b2025_26/laws/066_000_0000_chapter/066_012_0000_article/066_012_0068_section/066_012_0068_k/",
+          "publisher": "Kansas Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -263,14 +778,39 @@
       "name": "Kentucky",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide authorization for qualifying receptacle-connected balcony/plug-in solar outside conventional interconnection was identified. Kentucky law and Commission materials provide a net-metering/interconnection framework for customer generators, but the reviewed authorities do not establish a plug-in-solar exception.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Kentucky's net-metering framework applies safety and power-quality standards and uses utility interconnection and net-metering procedures.",
+        "The Kentucky Public Service Commission has an ongoing administrative matter concerning interconnection and net-metering guidelines, but it is not a verified plug-in-solar legalization proceeding."
+      ],
+      "sources": [
+        {
+          "title": "Kentucky Revised Statutes Chapter 278: Net Metering of Electricity",
+          "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38587",
+          "publisher": "Kentucky General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Development of Guidelines for Interconnection and Net Metering for Certain Generators With Capacity Up to Thirty Kilowatts, Case No. 2008-00169",
+          "url": "https://psc.ky.gov/Case/ViewCaseFilings/2008-00169",
+          "publisher": "Kentucky Public Service Commission",
+          "published_at": "2008-05-30",
+          "source_type": "primary"
+        },
+        {
+          "title": "Kentucky Public Service Commission Orders",
+          "url": "https://psc.ky.gov/home/orders/",
+          "publisher": "Kentucky Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -278,104 +818,317 @@
       "name": "Louisiana",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide authorization for qualifying receptacle-connected balcony/plug-in solar outside the conventional interconnection process was identified. Louisiana Public Service Commission materials address distributed-generation interconnection and compensation, but do not establish a statewide plug-in-solar exemption.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "For Commission-regulated utilities, the Louisiana distributed-generation rules address customers who submit an interconnection request or install a distributed-generation facility.",
+        "Louisiana Public Service Commission jurisdiction does not itself establish a uniform plug-in-solar rule for every municipal utility."
+      ],
+      "sources": [
+        {
+          "title": "Utilities Net Metering",
+          "url": "https://www.lpsc.louisiana.gov/Utilities_NetMetering",
+          "publisher": "Louisiana Public Service Commission",
+          "published_at": "2019-09-19",
+          "source_type": "primary"
+        },
+        {
+          "title": "Louisiana Revised Statutes § 37:2156.3, Installation of solar energy equipment and systems",
+          "url": "https://www.legis.la.gov/legis/Law.aspx?d=919758",
+          "publisher": "Louisiana State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Louisiana Revised Statutes § 30:1154, Regulations governing solar power generation facilities; solar leases",
+          "url": "https://www.legis.la.gov/legis/Law.aspx?d=86925",
+          "publisher": "Louisiana State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "ME",
       "name": "Maine",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
-      "legalized_date": null,
+      "status": "legal",
+      "status_summary": "Maine statewide law authorizes retail electricity customers to install and operate qualifying plug-in photovoltaic systems through a standard electrical outlet without utility preapproval, an interconnection application or agreement, an interconnection study, related utility fees, or added utility-required controls. The law took effect July 29, 2026.",
+      "legalized_date": "2026-07-29",
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "conditions": [
+        "An eligible system must have export capacity of 1,200 watts or less and satisfy the law's UL 3700/comparable nationally recognized testing laboratory or adopted-NEC configuration requirements.",
+        "A plug-in photovoltaic system must connect through a standard electrical outlet consistently with the adopted NEC requirements and use an inverter configured to shut off within 0.2 seconds after loss of power.",
+        "Combined inverter output up to 420 watts AC is allowed per service address.",
+        "More than 420 watts and up to 1,200 watts per service address requires installation by a Maine-licensed electrician, a dedicated circuit with a single outlet, and utility notification within 30 days after installation.",
+        "The system cannot participate in net energy billing.",
+        "A renter or other non-owner must avoid compromising structural integrity or violating applicable state or local building, fire, or zoning codes, and must restore the structure when the system is removed."
+      ],
+      "sources": [
+        {
+          "title": "Public Law 2026, Chapter 644: An Act to Make Small Plug-in Solar Generation Devices Accessible for All Maine Residents to Address the Energy Affordability Crisis",
+          "url": "https://legislature.maine.gov/backend/App/services/getDocument.aspx?documentId=123747",
+          "publisher": "Maine Legislature",
+          "published_at": "2026-04-06",
+          "source_type": "primary"
+        },
+        {
+          "title": "Electricians' Examining Board: Notice of Proposed Rulemaking",
+          "url": "https://www1.maine.gov/pfr/professionallicensing/professions/electricians",
+          "publisher": "Maine Office of Professional and Occupational Regulation",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Maine Legislature session information and general effective date",
+          "url": "https://web.mainelegislature.org/",
+          "publisher": "Maine Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "legal",
+          "changed_at": "2026-08-01T20:06:15+00:00",
+          "summary": "Maine statewide law authorizes retail electricity customers to install and operate qualifying plug-in photovoltaic systems through a standard electrical outlet without utility preapproval, an interconnection application or agreement, an interconnection study, related utility fees, or added utility-required controls. The law took effect July 29, 2026."
+        }
+      ]
     },
     {
       "code": "MD",
       "name": "Maryland",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Maryland has no verified statewide plug-in-solar authorization in force. The 2026 Affordable Solar Act bills would have authorized residential portable solar systems connected through a standard outlet without utility approval or related charges, but the bills received hearings only and did not pass before the April 13, 2026 adjournment.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Maryland Public Service Commission materials continue to describe a PV solar application process; no enacted statewide portable-solar exception was identified."
+      ],
+      "sources": [
+        {
+          "title": "Senate Bill 341: Public Utilities – Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0341",
+          "publisher": "Maryland General Assembly",
+          "published_at": "2026-01-23",
+          "source_type": "primary"
+        },
+        {
+          "title": "House Bill 345: Public Utilities – Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
+          "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0345?ys=2026RS",
+          "publisher": "Maryland General Assembly",
+          "published_at": "2026-01-19",
+          "source_type": "primary"
+        },
+        {
+          "title": "2026 Dates of Interest",
+          "url": "https://mgaleg.maryland.gov/Pubs/Other/2026rs-Session-dates.pdf",
+          "publisher": "Maryland General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "PV Solar Application Guide 2025",
+          "url": "https://www.psc.state.md.us/electricity/renewable-energy/pv-solar-application-guide-2025/",
+          "publisher": "Maryland Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "MA",
       "name": "Massachusetts",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Massachusetts has no verified statewide plug-in-solar exemption in force. House Docket 5554 would create one for qualifying portable solar devices, so the state is under consideration rather than legal under the stated definition.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HD 5554",
+        "title": "An Act addressing energy costs, transparency, and sustainability",
+        "status": "introduced",
+        "introduced_date": "2026-01-13",
+        "last_action": "Filed as a joint petition and referred to the Joint Committee on Telecommunications, Utilities and Energy.",
+        "last_action_date": null,
+        "official_url": "https://malegislature.gov/Bills/194/HD5554.Html"
+      },
+      "conditions": [
+        "The pending proposal defines a portable solar generation device as moveable, limited to 1,200 watts, designed for a standard 120-volt AC outlet, equipped to prevent energizing building wiring during an outage, compliant with the most recent National Electrical Code, and certified by UL or an equivalent nationally recognized laboratory.",
+        "If enacted as filed, the proposal would exempt qualifying devices from statutory interconnection, interconnection-agreement, and net-metering requirements and would bar electric-company approval, fees, or additional controls beyond integrated equipment.",
+        "The proposal is not law; consumers should continue to follow applicable electrical, utility, local permitting, and property-owner requirements."
+      ],
+      "sources": [
+        {
+          "title": "Bill HD.5554, An Act addressing energy costs, transparency, and sustainability",
+          "url": "https://malegislature.gov/Bills/194/HD5554.Html",
+          "publisher": "Massachusetts General Court",
+          "published_at": "2026-01-13",
+          "source_type": "primary"
+        },
+        {
+          "title": "Massachusetts General Laws, Chapter 164, Section 139",
+          "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXXII/Chapter164/Section139",
+          "publisher": "Massachusetts General Court",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:07:53+00:00",
+          "summary": "Massachusetts has no verified statewide plug-in-solar exemption in force. House Docket 5554 would create one for qualifying portable solar devices, so the state is under consideration rather than legal under the stated definition."
+        }
+      ]
     },
     {
       "code": "MI",
       "name": "Michigan",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Michigan has no verified statewide authorization for a qualifying residential plug-in photovoltaic device to connect through a normal receptacle without the conventional interconnection process. HB 5764 is an active House proposal intended to establish that framework.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 5764",
+        "title": "Energy: alternative sources; regulations regarding small portable solar generation devices; provide for",
+        "status": "in_committee",
+        "introduced_date": "2026-03-19",
+        "last_action": "Bill electronically reproduced.",
+        "last_action_date": "2026-04-14",
+        "official_url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5764.htm"
+      },
+      "conditions": [
+        "HB 5764 is proposed legislation only and does not presently authorize plug-in solar.",
+        "The bill would add a portable-solar-device framework to Michigan's clean-energy law; reported bill text describes a device limited to 1,200 watts and intended to connect through a normal outlet.",
+        "Until a statewide exemption is enacted, consumers should use the applicable utility interconnection process and follow electrical-code, local-permit, and property-owner requirements."
+      ],
+      "sources": [
+        {
+          "title": "House Bill 5764, introduced bill text",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5764.htm",
+          "publisher": "Michigan Legislature",
+          "published_at": "2026-03-19",
+          "source_type": "primary"
+        },
+        {
+          "title": "Act 295 of 2008, Clean and Renewable Energy and Energy Waste Reduction Act",
+          "url": "https://legislature.mi.gov/Laws/MCL?objectName=mcl-Act-295-of-2008",
+          "publisher": "Michigan Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:07:53+00:00",
+          "summary": "Michigan has no verified statewide authorization for a qualifying residential plug-in photovoltaic device to connect through a normal receptacle without the conventional interconnection process. HB 5764 is an active House proposal intended to establish that framework."
+        }
+      ]
     },
     {
       "code": "MN",
       "name": "Minnesota",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Minnesota has no verified statewide plug-in-solar exemption in force. HF 3555 is pending in the House Energy Finance and Policy Committee and would exempt qualifying plug-in solar photovoltaic devices from utility interconnection agreements, net metering, and utility fees, conditions, approvals, and reporting requirements.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HF 3555",
+        "title": "Installation and operation of a plug-in solar photovoltaic device regulated",
+        "status": "in_committee",
+        "introduced_date": "2026-02-23",
+        "last_action": "Author added Elkins.",
+        "last_action_date": "2026-04-22",
+        "official_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/"
+      },
+      "conditions": [
+        "The proposal applies to a portable photovoltaic device intended to offset customer consumption, with a maximum output of 1,200 watts.",
+        "The proposal requires listing or certification for interactive plug-in photovoltaic equipment and systems by an OSHA Nationally Recognized Testing Laboratory.",
+        "The proposal is not law; its exemptions would take effect only after final enactment."
+      ],
+      "sources": [
+        {
+          "title": "HF 3555 status and legislative actions",
+          "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/",
+          "publisher": "Minnesota Revisor of Statutes",
+          "published_at": "2026-02-23",
+          "source_type": "primary"
+        },
+        {
+          "title": "HF 3555, introduced bill text",
+          "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/versions/0/pdf/",
+          "publisher": "Minnesota Revisor of Statutes",
+          "published_at": "2026-02-20",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:07:53+00:00",
+          "summary": "Minnesota has no verified statewide plug-in-solar exemption in force. HF 3555 is pending in the House Energy Finance and Policy Committee and would exempt qualifying plug-in solar photovoltaic devices from utility interconnection agreements, net metering, and utility fees, conditions, approvals, and reporting requirements."
+        }
+      ]
     },
     {
       "code": "MS",
       "name": "Mississippi",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Mississippi has statewide distributed-generation and interconnection rules for conventional customer-side generation, but this research did not identify clear statewide authority specifically allowing a qualifying residential plug-in photovoltaic device to connect through a normal branch-circuit receptacle without that process. No express statewide prohibition was identified either.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Mississippi Public Service Commission distributed-generation rules govern conventional utility interconnection and net-metering arrangements for customers of regulated electric utilities.",
+        "The identified rules do not clearly create the receptacle-connected, no-conventional-interconnection exemption required for a legal classification here.",
+        "Consumers should follow utility interconnection procedures, applicable electrical codes, local requirements, and landlord or association rules."
+      ],
+      "sources": [
+        {
+          "title": "Distributed Generation and Interconnection Rules",
+          "url": "https://www.psc.ms.gov/exec-sec/rules",
+          "publisher": "Mississippi Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Rules and Regulations Governing Distributed Generation and Interconnections",
+          "url": "https://www.psc.ms.gov/sites/default/files/Documents/Net%20Meeting%20and%20Interconnection%20Rules.pdf",
+          "publisher": "Mississippi Public Service Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -383,14 +1136,33 @@
       "name": "Missouri",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Missouri has no verified statewide plug-in-solar exemption in force. HB 2528 proposed such an exemption, but the 2026 regular session ended without enactment; therefore it is not an active legalization measure as of August 1, 2026.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "HB 2528 would have exempted portable solar generation devices from Public Service Commission regulations.",
+        "The bill's proposed effective date of August 28, 2026 does not take effect because the bill was not enacted.",
+        "No clear statewide authorization for normal-receptacle connection without the conventional interconnection process was identified; consumers should follow utility, code, local-permit, and property-owner requirements."
+      ],
+      "sources": [
+        {
+          "title": "HB 2528, Exempts portable solar generation devices from public service commission regulations",
+          "url": "https://house.mo.gov/BillContent.aspx?bill=HB2528&code=R+&year=2026",
+          "publisher": "Missouri House of Representatives",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Missouri House Bill Central, 2026 regular session",
+          "url": "https://house.mo.gov/billcentral.aspx?ID=0&code=R+&q=hb&year=2026",
+          "publisher": "Missouri House of Representatives",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -398,14 +1170,33 @@
       "name": "Montana",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Montana has statewide net-metering and small-generator safety and interconnection requirements, but this research did not identify clear statewide authority for a qualifying residential plug-in photovoltaic device to connect through a normal branch-circuit receptacle without the conventional interconnection process. No express statewide prohibition was identified.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Montana law requires a customer-generator's net-metering system to meet applicable safety, power-quality, and interconnection requirements, including National Electrical Code, National Electrical Safety Code, IEEE, and UL requirements.",
+        "Montana's conventional net-metering framework does not itself clearly create the specific plug-in-solar exemption required for a legal classification here.",
+        "Consumers should follow utility interconnection procedures, electrical codes, local requirements, and landlord or association rules."
+      ],
+      "sources": [
+        {
+          "title": "Montana Code Annotated 69-8-604, Net metering system -- reliability and safety",
+          "url": "https://archive.legmt.gov/bills/mca/title_0690/chapter_0080/part_0060/section_0040/0690-0080-0060-0040.html",
+          "publisher": "Montana Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Net Metering Topic Primer",
+          "url": "https://leg.mt.gov/content/Bills/Primers/Energy/Net%20Metering.pdf",
+          "publisher": "Montana Legislative Services Division",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -413,14 +1204,33 @@
       "name": "Nebraska",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Nebraska has a statewide net-metering statute for qualified facilities, but it expressly operates subject to an interconnection agreement. This research did not identify clear statewide authority exempting a qualifying residential plug-in photovoltaic device from that conventional process or allowing normal-receptacle connection on the terms required for a legal classification. No express statewide prohibition was identified.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Nebraska's Net Metering Act requires a local distribution utility to provide net metering to a customer-generator with a qualified facility, subject to the statute and the interconnection agreement.",
+        "A separate agricultural self-generation provision concerns systems that prevent backfeed and are not used for net metering; it is not a statewide plug-in-solar authorization.",
+        "Consumers should follow the local distribution utility's interconnection and service-agreement requirements, applicable electrical codes, local permits, and property-owner rules."
+      ],
+      "sources": [
+        {
+          "title": "Nebraska Revised Statute 70-2003, Net metering; requirements",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=70-2003",
+          "publisher": "Nebraska Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Nebraska Revised Statute 70-1507, Agricultural self-generation facility; electric service; regulation",
+          "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=70-1507",
+          "publisher": "Nebraska Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -428,89 +1238,220 @@
       "name": "Nevada",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide Nevada law or regulation was located that expressly authorizes a qualifying residential plug-in photovoltaic system to connect through a normal branch-circuit receptacle without the conventional interconnection process. No express statewide prohibition was located either.",
       "legalized_date": null,
       "active_measure": null,
       "conditions": [],
       "sources": [],
       "confidence": "low",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "NH",
       "name": "New Hampshire",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "New Hampshire enacted Chapter 262 (SB 540), which clearly authorizes compliant plug-in solar systems to use a receptacle connection without utility approval or an interconnection agreement. However, the authorization provisions do not take effect until January 1, 2027, so it is not yet current statewide authority as of August 1, 2026.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "SB 540-FN / Chapter 262",
+        "title": "An Act relative to plug-in solar generation systems",
+        "status": "signed",
+        "introduced_date": "2026-01-07",
+        "last_action": "Signed by the Governor on July 2, 2026, as Chapter 262; the remainder of the act takes effect January 1, 2027.",
+        "last_action_date": "2026-07-09",
+        "official_url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=1317&inflect=2"
+      },
+      "conditions": [
+        "Beginning January 1, 2027, a qualifying system must be certified by a nationally recognized testing laboratory to applicable nationally recognized safety standards.",
+        "Each metered customer may use no more than one plug-in solar generation system with a maximum inverter output of 1,200 watts AC.",
+        "A utility may offer a post-installation wattage-notification method, but notification is informational only.",
+        "A utility may not require prior approval, an interconnection review or agreement, a related fee, or extra utility-specified equipment beyond what is integrated into a compliant system.",
+        "The later-effective building-code provision requires installation and operation under the state building code and manufacturer instructions once the Department of Energy certifies that a nationally recognized standard authorizes safe plug-in connection."
+      ],
+      "sources": [
+        {
+          "title": "SB 540-FN, Chapter 262: An Act relative to plug-in solar generation systems",
+          "url": "https://gc.nh.gov/bill_status/pdf.aspx?id=32323&q=billVersion",
+          "publisher": "New Hampshire General Court",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 540-FN bill information and docket",
+          "url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=1317&inflect=2",
+          "publisher": "New Hampshire General Court",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:09:41+00:00",
+          "summary": "New Hampshire enacted Chapter 262 (SB 540), which clearly authorizes compliant plug-in solar systems to use a receptacle connection without utility approval or an interconnection agreement. However, the authorization provisions do not take effect until January 1, 2027, so it is not yet current statewide authority as of August 1, 2026."
+        }
+      ]
     },
     {
       "code": "NJ",
       "name": "New Jersey",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "New Jersey has not yet enacted a statewide plug-in-solar authorization. The Garden State Balcony Solar Act is actively advancing in the Legislature and would exempt qualifying portable solar generation devices from interconnection and net-metering requirements, but it is not law.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "The pending bill would apply to portable photovoltaic systems of no more than 1,200 watts connected through a standard 120-volt alternating-current outlet.",
+        "The pending bill would require listing or certification to UL 3700 or a comparable nationally recognized plug-in-PV safety and grid-parallel standard, plus outage anti-islanding protection.",
+        "The pending bill would exempt qualifying systems from advance utility approval, interconnection agreements, net-metering requirements, related utility charges, and extra utility equipment.",
+        "The pending bill would require compliance with applicable electrical-code and State Uniform Construction Code requirements and would establish specified landlord, association, and municipal protections."
+      ],
+      "sources": [
+        {
+          "title": "S2368, Third Reprint: Garden State Balcony Solar Act",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2368_R3.HTM",
+          "publisher": "New Jersey Legislature",
+          "published_at": "2026-06-28",
+          "source_type": "primary"
+        },
+        {
+          "title": "Assembly Budget Committee statement to S2368, Second Reprint",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2368_S4.HTM",
+          "publisher": "New Jersey Legislature",
+          "published_at": "2026-06-28",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "NM",
       "name": "New Mexico",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "New Mexico has no enacted statewide plug-in-solar authorization. The 2026 approved Water and Natural Resources Committee work plan expressly includes study of plug-in and balcony-solar alternatives, residential permitting, and utility net metering. A broader authorization bill, SB 157, was introduced in January 2026 but died.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "Water and Natural Resources Committee 2026 Work Plan",
+        "title": "2026 Approved Work Plan and Meeting Schedule for the Water and Natural Resources Committee",
+        "status": "study_or_rulemaking",
+        "introduced_date": "2026-04-17",
+        "last_action": "The committee's approved work plan lists solar-industry updates including residential permitting, utility net metering, and new plug-in and balcony-solar alternatives.",
+        "last_action_date": null,
+        "official_url": "https://www.nmlegis.gov/Publications/Work_Plans/WNRworkplan26.pdf"
+      },
+      "conditions": [
+        "The current work-plan study is not a consumer authorization to plug a photovoltaic system into a normal receptacle.",
+        "SB 157 would have authorized qualifying systems up to 1,920 watts and exempted them from interconnection and net-metering requirements, but the Legislature lists the bill as died."
+      ],
+      "sources": [
+        {
+          "title": "2026 Approved Work Plan and Meeting Schedule for the Water and Natural Resources Committee",
+          "url": "https://www.nmlegis.gov/Publications/Work_Plans/WNRworkplan26.pdf",
+          "publisher": "New Mexico Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "2026 Regular Session SB 157: Use of Portable Solar Generation Devices",
+          "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legno=157&legtype=B&year=26",
+          "publisher": "New Mexico Legislature",
+          "published_at": "2026-01-26",
+          "source_type": "primary"
+        },
+        {
+          "title": "Legislative Finance Committee analysis of SB 157",
+          "url": "https://www.nmlegis.gov/sessions/26%20Regular/AgencyAnalysis/SB0157_430.pdf",
+          "publisher": "New Mexico Legislative Finance Committee",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:09:41+00:00",
+          "summary": "New Mexico has no enacted statewide plug-in-solar authorization. The 2026 approved Water and Natural Resources Committee work plan expressly includes study of plug-in and balcony-solar alternatives, residential permitting, and utility net metering. A broader authorization bill, SB 157, was introduced in January 2026 but died."
+        }
+      ]
     },
     {
       "code": "NY",
       "name": "New York",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "New York has not yet enacted a statewide plug-in-solar authorization. The Solar Up Now New York Act passed both chambers and was delivered to the Governor, but the official bill record does not show enactment as of August 1, 2026.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "S8512C / A9111C",
+        "title": "Solar Up Now New York Act",
+        "status": "passed_legislature",
+        "introduced_date": "2025-09-24",
+        "last_action": "Passed the Assembly and Senate and was delivered to the Governor.",
+        "last_action_date": "2026-05-28",
+        "official_url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C"
+      },
+      "conditions": [
+        "The passed bill would exempt a qualifying portable solar generation device from interconnection and net-metering requirements unless the owner voluntarily chooses those arrangements.",
+        "The passed bill would limit aggregate continuous AC inverter nameplate output to 1,200 watts.",
+        "The passed bill would require a complete plug-in photovoltaic system listed or certified by an accredited nationally recognized testing laboratory, installation and operation under the New York State Fire Prevention and Building Code and manufacturer instructions, and protection against injurious energization during outages.",
+        "The passed bill would take effect immediately if signed."
+      ],
+      "sources": [
+        {
+          "title": "A9111C: Relates to portable solar generation devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-12-12",
+          "source_type": "primary"
+        },
+        {
+          "title": "S8512C: Relates to portable solar generation devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S8512/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-09-24",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:09:41+00:00",
+          "summary": "New York has not yet enacted a statewide plug-in-solar authorization. The Solar Up Now New York Act passed both chambers and was delivered to the Governor, but the official bill record does not show enactment as of August 1, 2026."
+        }
+      ]
     },
     {
       "code": "NC",
       "name": "North Carolina",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide North Carolina law or regulation was located that expressly authorizes a qualifying residential plug-in photovoltaic system to connect through a normal branch-circuit receptacle without the conventional interconnection process. No express statewide prohibition was located either.",
       "legalized_date": null,
       "active_measure": null,
       "conditions": [],
       "sources": [],
       "confidence": "low",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -518,119 +1459,326 @@
       "name": "North Dakota",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide North Dakota law or regulation was located that expressly authorizes a qualifying residential plug-in photovoltaic system to connect through a normal branch-circuit receptacle without the conventional interconnection process. No express statewide prohibition was located either.",
       "legalized_date": null,
       "active_measure": null,
       "conditions": [],
       "sources": [],
       "confidence": "low",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "OH",
       "name": "Ohio",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Ohio has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. House Bill 755 is pending in the House Energy Committee and would create rules for portable solar generation devices.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 755",
+        "title": "Regards portable solar generation devices",
+        "status": "in_committee",
+        "introduced_date": "2026-03-11",
+        "last_action": "Pending in the House Energy Committee.",
+        "last_action_date": null,
+        "official_url": "https://www.legislature.ohio.gov/legislation/136/hb755"
+      },
+      "conditions": [
+        "No plug-in-solar-specific statewide authorization is currently in force.",
+        "The pending bill would govern portable solar generation devices, but it has not passed the General Assembly."
+      ],
+      "sources": [
+        {
+          "title": "Ohio House Bill 755 — Regards portable solar generation devices",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Ohio House Bill 755 status",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb755/status",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:12:03+00:00",
+          "summary": "Ohio has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. House Bill 755 is pending in the House Energy Committee and would create rules for portable solar generation devices."
+        }
+      ]
     },
     {
       "code": "OK",
       "name": "Oklahoma",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Oklahoma has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. HB 4060 passed the House and is pending in the Senate Energy Committee.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 4060",
+        "title": "Plug-In Solar Power Amendments Act",
+        "status": "passed_one_chamber",
+        "introduced_date": "2026-02-02",
+        "last_action": "Referred to the Senate Energy Committee.",
+        "last_action_date": "2026-04-01",
+        "official_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&session=2600"
+      },
+      "conditions": [
+        "HB 4060 would create criteria for qualifying portable solar generation devices.",
+        "The House-passed proposal would not provide compensation for electricity exported to the grid or change conventional distributed-generation and net-metering programs.",
+        "The proposal would require compliance with nationally recognized electrical safety standards and leave consumers responsible for proper installation and maintenance."
+      ],
+      "sources": [
+        {
+          "title": "Oklahoma HB 4060 bill information and history",
+          "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&session=2600",
+          "publisher": "Oklahoma Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 4060 House policy committee bill summary",
+          "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/BILLSUM/House/HB4060%20POLREC%20BILLSUM.PDF",
+          "publisher": "Oklahoma House of Representatives",
+          "published_at": "2026-03-02",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:12:03+00:00",
+          "summary": "Oklahoma has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. HB 4060 passed the House and is pending in the Senate Energy Committee."
+        }
+      ]
     },
     {
       "code": "OR",
       "name": "Oregon",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Oregon has no identified statewide law or regulation clearly authorizing a qualifying residential plug-in solar device to connect through a normal receptacle without the conventional interconnection process. HB 4080 proposed that authorization, but the 2026 regular session adjourned on March 6, 2026 while the bill remained in House committee.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "The 2026 plug-in-solar proposal did not become law.",
+        "Existing Oregon laws supporting solar access and conventional solar installations do not themselves clearly authorize plug-in grid connection through a normal receptacle."
+      ],
+      "sources": [
+        {
+          "title": "Oregon HB 4080 — Portable solar photovoltaic energy devices",
+          "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4080",
+          "publisher": "Oregon Legislative Information System",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Oregon HB 4080 introduced text",
+          "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4080/Introduced",
+          "publisher": "Oregon Legislative Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "2026 Oregon regular session adjournment information",
+          "url": "https://www.oregonlegislature.gov/chief-clerk/",
+          "publisher": "Oregon Legislative Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "PA",
       "name": "Pennsylvania",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Pennsylvania has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. HB 1971 remains referred to the House Energy Committee.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 1971",
+        "title": "Portable solar generation systems",
+        "status": "in_committee",
+        "introduced_date": "2025-10-27",
+        "last_action": "Referred to the House Energy Committee.",
+        "last_action_date": "2025-10-28",
+        "official_url": "https://www.palegis.us/legislation/bills/2025/hb1971"
+      },
+      "conditions": [
+        "The bill would cover certified portable systems of up to 1,200 watts designed to connect through a standard electrical outlet.",
+        "The bill would exempt qualifying systems from utility interconnection applications, agreements, reviews, approval, inspection, registration, notification, and related fees.",
+        "The bill would not provide net-metering eligibility or utility compensation for exported electricity.",
+        "The bill would retain applicable local building, fire, and electrical-safety requirements."
+      ],
+      "sources": [
+        {
+          "title": "Pennsylvania House Bill 1971 information and status",
+          "url": "https://www.palegis.us/legislation/bills/2025/hb1971",
+          "publisher": "Pennsylvania General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Pennsylvania HB 1971 bill text",
+          "url": "https://www.palegis.us/legislation/bills/text/HTM/2025/0/HB1971/PN2530",
+          "publisher": "Pennsylvania General Assembly",
+          "published_at": "2025-10-28",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:12:03+00:00",
+          "summary": "Pennsylvania has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. HB 1971 remains referred to the House Energy Committee."
+        }
+      ]
     },
     {
       "code": "RI",
       "name": "Rhode Island",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Rhode Island has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. H 7269 passed the House on June 9, 2026 and was referred to the Senate Environment and Agriculture Committee.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "H 7269",
+        "title": "An Act Relating to Public Utilities and Carriers — Net Metering — Portable Solar Generation Devices",
+        "status": "passed_one_chamber",
+        "introduced_date": "2026-01-23",
+        "last_action": "Passed the House and referred to the Senate Committee on Environment and Agriculture.",
+        "last_action_date": "2026-06-09",
+        "official_url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7269.htm"
+      },
+      "conditions": [
+        "The House proposal addresses portable solar generation devices intended primarily to offset a customer's own electricity consumption.",
+        "The introduced bill defines a qualifying device as movable, limited to 1,200 watts, designed for a standard 120-volt outlet, compliant with the most recent National Electrical Code, and certified by UL or an equivalent nationally recognized testing laboratory.",
+        "The pending proposal would exclude qualifying portable devices from the eligible net-metering-system definition."
+      ],
+      "sources": [
+        {
+          "title": "Rhode Island H 7269 bill text",
+          "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7269.htm",
+          "publisher": "Rhode Island General Assembly",
+          "published_at": "2026-01-23",
+          "source_type": "primary"
+        },
+        {
+          "title": "Rhode Island House vote on H 7269 Substitute A",
+          "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22882",
+          "publisher": "Rhode Island House of Representatives",
+          "published_at": "2026-06-09",
+          "source_type": "primary"
+        },
+        {
+          "title": "Rhode Island Senate Journal for June 9, 2026",
+          "url": "https://www.rilegislature.gov/journals/senatejournals/2026%20Senate%20Journals/SJ%2006-09-2026.pdf",
+          "publisher": "Rhode Island General Assembly",
+          "published_at": "2026-06-09",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:12:03+00:00",
+          "summary": "Rhode Island has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. H 7269 passed the House on June 9, 2026 and was referred to the Senate Environment and Agriculture Committee."
+        }
+      ]
     },
     {
       "code": "SC",
       "name": "South Carolina",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "South Carolina has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. H. 4579 is pending in the House Labor, Commerce and Industry Committee.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "H. 4579",
+        "title": "Balcony Solar Panels",
+        "status": "in_committee",
+        "introduced_date": "2026-01-13",
+        "last_action": "Referred to the House Committee on Labor, Commerce and Industry.",
+        "last_action_date": "2026-01-13",
+        "official_url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4579.htm"
+      },
+      "conditions": [
+        "The pending bill would prohibit the state and political subdivisions from prohibiting or restricting installation of balcony solar panels.",
+        "The bill would also limit restrictions in deeds, leases, rental agreements, covenants, and homeowners-association documents, while allowing reasonable HOA design accommodations.",
+        "The bill has not passed and therefore does not currently establish statewide plug-in-solar authorization."
+      ],
+      "sources": [
+        {
+          "title": "South Carolina H. 4579 — Balcony Solar Panels",
+          "url": "https://www.scstatehouse.gov/sess126_2025-2026/bills/4579.htm",
+          "publisher": "South Carolina General Assembly",
+          "published_at": "2026-01-13",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:12:03+00:00",
+          "summary": "South Carolina has no identified statewide law or regulation clearly authorizing residential plug-in solar through a normal receptacle without conventional utility interconnection. H. 4579 is pending in the House Labor, Commerce and Industry Committee."
+        }
+      ]
     },
     {
       "code": "SD",
       "name": "South Dakota",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No statewide South Dakota law or regulation was identified that clearly authorizes qualifying residential plug-in solar to connect through a normal branch-circuit receptacle without the conventional interconnection process. No active plug-in-solar-specific statewide measure was identified.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "The South Dakota Public Utilities Commission describes residential solar as subject to utility interconnection practices and advises consumers to contact their electric utility about the interconnection process.",
+        "The commission's general solar guidance does not clearly authorize ordinary-receptacle plug-in connection without conventional utility interconnection.",
+        "Consumers should also follow applicable local building and permitting requirements."
+      ],
+      "sources": [
+        {
+          "title": "South Dakota Public Utilities Commission — Frequently Asked Questions about Solar Energy",
+          "url": "https://puc.sd.gov/Publications/solarfaq.aspx",
+          "publisher": "South Dakota Public Utilities Commission",
+          "published_at": "2024-10-10",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -638,14 +1786,17 @@
       "name": "Tennessee",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide Tennessee law or regulation was identified that specifically authorizes qualifying residential plug-in photovoltaic systems to connect through a normal branch-circuit receptacle without the conventional interconnection process. No express statewide prohibition specific to these systems was identified either.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
+      "conditions": [
+        "Do not treat the absence of a specific statewide plug-in-solar rule as permission or as a prohibition.",
+        "Follow applicable electrical codes, product instructions, landlord or HOA rules, and utility requirements."
+      ],
       "sources": [],
       "confidence": "low",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -653,74 +1804,233 @@
       "name": "Texas",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Texas law and Public Utility Commission rules provide a conventional distributed-generation interconnection framework, but no clear statewide exemption was identified for a qualifying residential plug-in photovoltaic system connected through a normal receptacle without that process. This is not an express statewide prohibition specific to balcony solar.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "Texas Utilities Code Section 39.554 and PUCT interconnection rules address conventional distributed renewable generation and interconnection applications.",
+        "No statewide plug-in-solar-specific exemption from those conventional processes was identified.",
+        "Follow applicable electrical codes, product instructions, landlord or HOA rules, and utility requirements."
+      ],
+      "sources": [
+        {
+          "title": "Texas Utilities Code, Section 39.554, Interconnection of Distributed Renewable Generation",
+          "url": "https://statutes.capitol.texas.gov/?artSec=&chapter=UT.39&code=UT&tab=1",
+          "publisher": "Texas Constitution and Statutes",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "16 TAC Section 25.211, Interconnection of On-Site Distributed Generation",
+          "url": "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.211/21220adt.pdf",
+          "publisher": "Public Utility Commission of Texas",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
       "code": "UT",
       "name": "Utah",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
-      "legalized_date": null,
+      "status": "legal",
+      "status_summary": "Utah clearly authorizes qualifying portable solar generation devices to connect through a standard 120-volt outlet without an interconnection agreement or utility approval. The statute took effect May 7, 2025.",
+      "legalized_date": "2025-05-07",
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "conditions": [
+        "The device must be moveable and have a maximum power output of no more than 1,200 watts.",
+        "It must be designed to connect through a standard 120-volt alternating-current outlet and primarily offset the customer's electricity use.",
+        "It must meet the most recent National Electrical Code standards and be certified by UL or another nationally recognized testing laboratory.",
+        "It must prevent energizing the building electrical system during a power outage.",
+        "Qualifying devices are exempt from the statutory interconnection requirements and interconnection-agreement requirement, and are not part of net metering.",
+        "An electrical corporation may not require advance approval, a related fee, or additional controls beyond those integrated into the device."
+      ],
+      "sources": [
+        {
+          "title": "Utah Code Section 54-15-102, Definitions",
+          "url": "https://le.utah.gov/xcode/Title54/Chapter15/54-15-S102.html",
+          "publisher": "Utah State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Utah Code Section 54-15-601, Portable Solar Generation Device — Exemptions — Requirements",
+          "url": "https://le.utah.gov/xcode/Title54/Chapter15/54-15-S601.html?v=C54-15-S601_2025050720250507",
+          "publisher": "Utah State Legislature",
+          "published_at": "2025-05-07",
+          "source_type": "primary"
+        },
+        {
+          "title": "H.B. 340, Solar Power Amendments, Enrolled Copy",
+          "url": "https://le.utah.gov/Session/2025/bills/enrolled/HB0340.pdf",
+          "publisher": "Utah State Legislature",
+          "published_at": "2025-03-25",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "legal",
+          "changed_at": "2026-08-01T20:14:02+00:00",
+          "summary": "Utah clearly authorizes qualifying portable solar generation devices to connect through a standard 120-volt outlet without an interconnection agreement or utility approval. The statute took effect May 7, 2025."
+        }
+      ]
     },
     {
       "code": "VT",
       "name": "Vermont",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
-      "legalized_date": null,
+      "status": "legal",
+      "status_summary": "Vermont clearly authorizes qualifying plug-in photovoltaic devices through Act 149 (S.202), effective July 1, 2026. Qualifying systems do not need a certificate of public good or an electric-distribution-company interconnection agreement.",
+      "legalized_date": "2026-07-01",
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "conditions": [
+        "One or more devices may be installed per electric meter only if their combined inverter capacity is no more than 1,200 watts.",
+        "The device must connect by cord and plug, include outage anti-islanding protection, comply with UL 3700 or an equivalent certification, and be installed and operated in compliance with IEEE 1547-2018.",
+        "Devices may only connect to systems using smart meters and must be temporarily but securely attached to the ground or a structure.",
+        "A qualifying device does not require utility approval, an interconnection agreement, a related fee, or additional controls beyond those integrated into the device.",
+        "The law does not prevent an electric distribution company from recovering costs associated with overloading of the service."
+      ],
+      "sources": [
+        {
+          "title": "Act No. 149 (S.202), An Act Relating to Plug-In Photovoltaic Devices, As Enacted",
+          "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20As%20Enacted.pdf",
+          "publisher": "Vermont General Assembly",
+          "published_at": "2026-06-16",
+          "source_type": "primary"
+        },
+        {
+          "title": "Act No. 149, Act Summary",
+          "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT149/ACT149%20Act%20Summary.pdf",
+          "publisher": "Vermont Office of Legislative Counsel",
+          "published_at": "2026-06-16",
+          "source_type": "primary"
+        },
+        {
+          "title": "S.202 (Act 149), An Act Relating to Plug-In Photovoltaic Devices",
+          "url": "https://legislature.vermont.gov/bill/status/2026/S.202",
+          "publisher": "Vermont General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "legal",
+          "changed_at": "2026-08-01T20:14:02+00:00",
+          "summary": "Vermont clearly authorizes qualifying plug-in photovoltaic devices through Act 149 (S.202), effective July 1, 2026. Qualifying systems do not need a certificate of public good or an electric-distribution-company interconnection agreement."
+        }
+      ]
     },
     {
       "code": "VA",
       "name": "Virginia",
       "kind": "state",
-      "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status": "under_consideration",
+      "status_summary": "Virginia enacted HB 395, but its plug-in-solar authorization does not take effect until January 1, 2027. As of August 1, 2026, Virginia does not yet have an effective statewide authorization under the definition used here. The enacted measure also requires a State Corporation Commission notification form by September 1, 2026 and a state safety-standards work group report by November 15, 2026.",
       "legalized_date": null,
-      "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
-      "needs_review": true,
-      "last_verified": null,
-      "status_history": []
+      "active_measure": {
+        "identifier": "HB 395",
+        "title": "Electric utilities; small portable solar generation devices, local regulation.",
+        "status": "signed",
+        "introduced_date": "2026-01-12",
+        "last_action": "Approved by Governor, Chapter 1052; the plug-in-solar provisions take effect January 1, 2027.",
+        "last_action_date": "2026-04-22",
+        "official_url": "https://lis.virginia.gov/bill-details/20261/HB395"
+      },
+      "conditions": [
+        "Beginning January 1, 2027, a qualifying device may have no more than 1,200 watts of output per customer or, for multifamily housing, per residential building unit.",
+        "The device must connect through an electrical outlet on the customer side of the meter, meet the most recent National Electrical Code, be nationally tested and certified, and prevent export or energization during a power outage.",
+        "The future law exempts qualifying devices from interconnection and net-metering requirements and bars utilities or cooperatives from requiring approval, a related fee, or added controls beyond the device.",
+        "A customer will be required to submit the State Corporation Commission's simple notification form after it is published.",
+        "Tenant provisions include notice to the landlord and permit reasonable restrictions; special restrictions apply to ratio-utility-billing units and installations requiring building, wiring, or panel alterations."
+      ],
+      "sources": [
+        {
+          "title": "HB 395, Enrolled Bill Text",
+          "url": "https://lis.virginia.gov/bill-details/20261/HB395/text/HB395ER",
+          "publisher": "Virginia Legislative Information System",
+          "published_at": "2026-04-22",
+          "source_type": "primary"
+        },
+        {
+          "title": "Code of Virginia Section 55.1-1212.1, Installation of Small Portable Solar Generation Devices",
+          "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/",
+          "publisher": "Virginia Law Library",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Code of Virginia, Chapter 23, Virginia Electric Utility Regulation Act",
+          "url": "https://law.lis.virginia.gov/vacode/title56/chapter23/",
+          "publisher": "Virginia Law Library",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Summary of Energy Legislation Passed by the 2026 General Assembly",
+          "url": "https://dls.virginia.gov/commissions/eur/files/2026_Gov_Actions_042726.pdf",
+          "publisher": "Virginia Division of Legislative Services",
+          "published_at": "2026-04-27",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
+      "needs_review": false,
+      "last_verified": "2026-08-01",
+      "status_history": [
+        {
+          "from": "unknown",
+          "to": "under_consideration",
+          "changed_at": "2026-08-01T20:14:02+00:00",
+          "summary": "Virginia enacted HB 395, but its plug-in-solar authorization does not take effect until January 1, 2027. As of August 1, 2026, Virginia does not yet have an effective statewide authorization under the definition used here. The enacted measure also requires a State Corporation Commission notification form by September 1, 2026 and a state safety-standards work group report by November 15, 2026."
+        }
+      ]
     },
     {
       "code": "WA",
       "name": "Washington",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Washington has no identified effective statewide authorization specifically allowing residential plug-in photovoltaic systems to use a normal branch-circuit receptacle without conventional interconnection. SB 6050 proposed such a framework but did not pass. Its companion, SHB 2296, was enacted after the plug-in-solar provisions were removed and does not establish a plug-in-solar pathway.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "The enacted 2026 SHB 2296 addresses utility investments in rental-housing energy conservation and efficiency, not plug-in photovoltaic devices.",
+        "Do not treat a failed or removed proposal as statewide authorization or as an express prohibition.",
+        "Follow applicable electrical codes, product instructions, landlord or HOA rules, and utility requirements."
+      ],
+      "sources": [
+        {
+          "title": "SB 6050, Expanding the Use of Distributed Energy Resources, Bill History",
+          "url": "https://app.leg.wa.gov/billsummary/?BillNumber=6050&Year=2025",
+          "publisher": "Washington State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Substitute House Bill 2296, Chapter 136, Laws of 2026",
+          "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/2296-S.SL.htm",
+          "publisher": "Washington State Legislature",
+          "published_at": "2026-03-23",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -728,14 +2038,33 @@
       "name": "West Virginia",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "No clear statewide West Virginia authorization or express prohibition specific to residential plug-in photovoltaic systems was identified. HB 5648 proposed a statewide receptacle-connected portable-solar exemption, but the House tabled the motion to discharge the bill from committee on March 2, 2026.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "HB 5648 was not enacted and does not create a consumer right to use plug-in solar.",
+        "Do not treat the failed proposal as statewide authorization or as an express prohibition.",
+        "Follow applicable electrical codes, product instructions, landlord or HOA rules, and utility requirements."
+      ],
+      "sources": [
+        {
+          "title": "HB 5648, Introduced Bill Text",
+          "url": "https://www.wvlegislature.gov/bill_status/bills_text.cfm?billdoc=hb5648+intr.htm&i=5648&sesstype=RS&yr=2026",
+          "publisher": "West Virginia Legislature",
+          "published_at": "2026-02-17",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 5648, Complete Bill History",
+          "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=5648&sessiontype=RS&year=2026",
+          "publisher": "West Virginia Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -743,14 +2072,40 @@
       "name": "Wisconsin",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Wisconsin has statewide rules for customer-owned generation, but they require a utility interconnection application and agreement process before grid connection. Research found no clear statewide authorization for a qualifying residential plug-in PV system to connect through an ordinary branch-circuit receptacle without that process.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "For distributed generation of 15 MW or less, the Public Service Commission directs customers to review Wis. Admin. Code ch. PSC 119, obtain the utility's application and agreement forms, and submit them to the utility.",
+        "The current statewide interconnection rules took effect on May 1, 2024.",
+        "Follow applicable electrical and building codes, product instructions, landlord rules, and utility requirements."
+      ],
+      "sources": [
+        {
+          "title": "Customer-Owned Electrical Generation",
+          "url": "https://psc.wi.gov/Pages/ForConsumers/MoreResources/CustomerOwnedGeneration.aspx",
+          "publisher": "Public Service Commission of Wisconsin",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "PSC Announces Updates to Interconnection Rules",
+          "url": "https://psc.wi.gov/Documents/PressReleases/2024.05.15PressRelease.PDF",
+          "publisher": "Public Service Commission of Wisconsin",
+          "published_at": "2024-05-15",
+          "source_type": "primary"
+        },
+        {
+          "title": "Solar Photovoltaic Supplement to Wisconsin Standard Distributed Generation Application",
+          "url": "https://psc.wi.gov/Documents/Energy/DG_Form_SolarPhotovoltaicSupplement.pdf",
+          "publisher": "Public Service Commission of Wisconsin",
+          "published_at": "2024-05-01",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -758,14 +2113,47 @@
       "name": "Wyoming",
       "kind": "state",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Wyoming did not enact its 2026 plug-in-solar proposal. Existing Wyoming law supports conventional net-metered generation, but research found no enacted statewide authorization allowing a qualifying residential plug-in PV system to use a normal branch-circuit receptacle without the conventional interconnection process.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "House Bill 146 would have exempted qualifying small plug-in solar devices from utility approval, interconnection-agreement, fee, and additional-control requirements, but it did not become law.",
+        "The introduced bill would have required compliance with the most recent National Electrical Code, certification by UL or an equivalent nationally recognized testing laboratory, and anti-islanding protection.",
+        "Follow applicable electrical and building codes, product instructions, landlord rules, and utility requirements."
+      ],
+      "sources": [
+        {
+          "title": "HB0146, Affordable electricity act of 2026, introduced bill text",
+          "url": "https://www.wyoleg.gov/2026/Introduced/HB0146.pdf",
+          "publisher": "Wyoming Legislature",
+          "published_at": "2026-02-10",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB0146, Affordable electricity act of 2026, bill digest",
+          "url": "https://wyoleg.gov/2026/Digest/HB0146.pdf",
+          "publisher": "Wyoming Legislature",
+          "published_at": "2026-02-09",
+          "source_type": "primary"
+        },
+        {
+          "title": "2026 Budget Session Tentative Schedule",
+          "url": "https://wyoleg.gov/InterimCommittee/2025/SMC-2025111809-04_SCHEDULE.26-22Day-VetoOverride.pdf",
+          "publisher": "Wyoming Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Wyoming HB0146 legislative status",
+          "url": "https://legiscan.com/WY/bill/HB0146/2026",
+          "publisher": "LegiScan",
+          "published_at": null,
+          "source_type": "secondary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -773,14 +2161,40 @@
       "name": "Puerto Rico",
       "kind": "territory",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Puerto Rico has a continuing Energy Bureau interconnection-rulemaking docket and an established utility interconnection process for distributed generation. The current record does not clearly authorize a qualifying residential plug-in PV system to connect through an ordinary branch-circuit receptacle without the conventional interconnection process.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "LUMA's published materials provide interconnection and net-metering agreements for customer generation.",
+        "The active Energy Bureau rulemaking addresses distributed-generation interconnection and has considered meter-socket adapters, but this is not a clear authorization for ordinary branch-circuit-receptacle plug-in PV.",
+        "Follow applicable electrical and building codes, product instructions, condominium or landlord rules, and utility requirements."
+      ],
+      "sources": [
+        {
+          "title": "NEPR-MI-2019-0009: Interconnection Regulations",
+          "url": "https://energia.pr.gov/numero_orden/nepr-mi-2019-0009/",
+          "publisher": "Puerto Rico Energy Bureau",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Resolution and Order: Revised Preliminary Draft of Proposed Regulation and Request for Comments",
+          "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260427-MI20190009-MI20180008-Resolution-and-Order.pdf",
+          "publisher": "Puerto Rico Energy Bureau",
+          "published_at": "2026-04-27",
+          "source_type": "primary"
+        },
+        {
+          "title": "Documents Repository",
+          "url": "https://lumapr.com/documents-repository/?lang=en",
+          "publisher": "LUMA Energy",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -788,14 +2202,40 @@
       "name": "U.S. Virgin Islands",
       "kind": "territory",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "The U.S. Virgin Islands supports customer-sited solar through WAPA net-metering and net-energy-billing programs, which use interconnection procedures, agreements, review, and metering. Research found no clear territory-wide authorization for ordinary branch-circuit-receptacle plug-in PV without that process.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "WAPA's Net Energy Billing program states that it uses a specialized meter and includes a $250 interconnection fee for administrative and technical review and any needed upgrades.",
+        "Residential systems above 10 kWac transitioned from net metering to Net Energy Billing on January 1, 2026; systems at or below 10 kWac remain under the original net-metering structure.",
+        "Follow applicable electrical and building codes, product instructions, landlord rules, and WAPA requirements."
+      ],
+      "sources": [
+        {
+          "title": "Net Energy Billing Program",
+          "url": "https://www.viwapa.vi/net-energy-billing-program",
+          "publisher": "Virgin Islands Water and Power Authority",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Residential Net Energy Billing Program for Customer-Sited Solar Photovoltaic Systems",
+          "url": "https://www.viwapa.vi/docs/default-source/default-document-library/neb-app-and-ia-v.9-mg-%28fillable-pdf%29.pdf?sfvrsn=60d87961_3",
+          "publisher": "Virgin Islands Water and Power Authority",
+          "published_at": "2025-04-09",
+          "source_type": "primary"
+        },
+        {
+          "title": "WAPA Announces Statutory Expiration of Net Metering Program",
+          "url": "https://www.viwapa.vi/news-information/press-releases/press-release-details/2025/10/01/wapa-announces-statutory-expiration-of-net-metering-program",
+          "publisher": "Virgin Islands Water and Power Authority",
+          "published_at": "2025-10-01",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -803,14 +2243,40 @@
       "name": "Guam",
       "kind": "territory",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "Guam law and Guam Power Authority materials support net metering for qualifying customer-generators, but GPA requires an interconnection application and agreement for net-metering facilities. Research found no clear territory-wide authorization for ordinary branch-circuit-receptacle plug-in PV without the conventional process.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "GPA's standard net-metering agreement requires a customer application for interconnection and makes the agreement supplemental to the standard electric-service agreement.",
+        "Guam's net-metering law requires the utility to offer net metering to customer-generators, but it does not clearly create a plug-in-receptacle exemption.",
+        "Follow applicable electrical and building codes, product instructions, landlord rules, and GPA requirements."
+      ],
+      "sources": [
+        {
+          "title": "Standard Interconnection Agreement for Net Metering Facilities",
+          "url": "https://admin.guampowerauthority.com/uploads/Rev_4_GPA_Standard_Interconnection_Agreement_for_Net_Metering_1169208853.pdf",
+          "publisher": "Guam Power Authority",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Guam Code Annotated, Title 12, Division 1, Chapter 8: Guam Power Authority",
+          "url": "https://law.justia.com/codes/guam/2023/title-12/division-1/chapter-8/",
+          "publisher": "Guam Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "More Energy",
+          "url": "https://energy.guam.gov/more-energy/",
+          "publisher": "Guam Energy Office",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -818,14 +2284,33 @@
       "name": "Northern Mariana Islands",
       "kind": "territory",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "The Northern Mariana Islands has no adopted Commonwealth Utilities Corporation interconnection-and-net-metering regulation in NMIAC Chapter 50-60; the official codification says the chapter remains reserved after proposed rules in 2011 and 2012. Research found no clear Commonwealth-wide authorization for ordinary branch-circuit-receptacle plug-in PV.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "NMIAC Chapter 50-60 states that proposed CUC interconnection and net-metering regulations were not adopted.",
+        "The absence of an adopted Chapter 50-60 regulation is not itself an express prohibition and does not establish a plug-in-solar exemption.",
+        "Follow applicable electrical and building codes, product instructions, landlord rules, and Commonwealth Utilities Corporation requirements."
+      ],
+      "sources": [
+        {
+          "title": "NMIAC Title 50, Chapter 50-60: Interconnection and Net Metering Regulations",
+          "url": "https://cnmilaw.gov/docs/admincode/T50/T50-60.pdf",
+          "publisher": "CNMI Law Revision Commission",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Administrative Code: Title 50, Commonwealth Utilities Corporation",
+          "url": "https://cnmilaw.gov/documents?type=admin_code",
+          "publisher": "CNMI Law Revision Commission",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "high",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     },
     {
@@ -833,22 +2318,133 @@
       "name": "American Samoa",
       "kind": "territory",
       "status": "unknown",
-      "status_summary": "Automated research has not established a clear statewide rule.",
+      "status_summary": "American Samoa has a net-metering framework for small customer renewable generation, but the available official federal energy record says the aggregate program limit has been reached and new applications are not being accepted. Research found no clear territorial authorization for ordinary branch-circuit-receptacle plug-in PV without conventional interconnection arrangements.",
       "legalized_date": null,
       "active_measure": null,
-      "conditions": [],
-      "sources": [],
-      "confidence": "low",
+      "conditions": [
+        "The reported net-metering framework has a 30 kW customer-system limit and an aggregate limit of 5% of ASPA peak demand.",
+        "The U.S. Energy Information Administration reports that the aggregate limit has been reached and that no new net-metering applications are being accepted.",
+        "Follow applicable electrical and building codes, product instructions, landlord rules, and American Samoa Power Authority requirements."
+      ],
+      "sources": [
+        {
+          "title": "American Samoa State Energy Profile",
+          "url": "https://www.eia.gov/states/AQ/analysis",
+          "publisher": "U.S. Energy Information Administration",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "2023-2024 American Samoa Energy Baseline Report",
+          "url": "https://www.energy.gov/sites/default/files/2025-11/American%20Samoa_Baseline_Energy_Report.pdf",
+          "publisher": "U.S. Department of Energy",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "American Samoa Renewable Energy Presentation",
+          "url": "https://www.aspower.com/aspaweb/Downloads/ASREC/Meeting%20Minutes-Misc%20Work/2011-08-11Mtg/2011-08-11%20Presentation%20Slides.pdf",
+          "publisher": "American Samoa Power Authority",
+          "published_at": "2011-08-11",
+          "source_type": "primary"
+        }
+      ],
+      "confidence": "medium",
       "needs_review": true,
-      "last_verified": null,
+      "last_verified": "2026-08-01",
       "status_history": []
     }
   ],
   "military_housing": {
     "scope": "Residential use in government-owned or privatized housing on U.S. military installations.",
-    "summary": "Policies may depend on host-state law, the installation, the housing operator, the lease, and the serving utility.",
-    "installations": [],
-    "sources": [],
-    "last_verified": null
+    "summary": "New U.S. plug-in-solar guidance is emerging, but host-state authorization does not by itself establish permission for a resident of military housing. A resident must also have a qualifying product and a usable serving-utility/customer relationship, and must comply with the applicable government-housing rules or privatized-housing lease. For installations with privatized housing, the housing provider may be the landlord and may control exterior attachments, alterations, maintenance access, or utility billing. No permission should be assumed where an installation or housing-provider policy is not publicly available. The June 2026 Clean Energy States Alliance report is useful general guidance on plug-in-solar configurations, safety, regulatory barriers, and consumer issues, but it is not military-housing permission.",
+    "installations": [
+      {
+        "name": "Fort Belvoir",
+        "state_code": "VA",
+        "status": "unknown",
+        "summary": "Virginia's 2026 law creates a pathway for a qualifying small portable solar generation device connected through an outlet. It states that a customer may operate a qualifying device without utility interconnection approval, fees, or additional utility equipment, but requires utility notification on the State Corporation Commission form. Fort Belvoir family housing is privatized: official installation sources identify The Villages at Belvoir/Fort Belvoir Residential Communities and The Michaels Organization as the day-to-day property manager and landlord. Publicly available sources reviewed do not establish whether a resident is the applicable electric-service customer, identify the serving utility arrangement for each village, or publish a lease or housing policy allowing a resident-owned plug-in PV device or balcony/exterior mounting. Therefore, resident use is not confirmed.",
+        "housing_operator": "The Michaels Organization / The Villages at Belvoir",
+        "sources": [
+          {
+            "title": "HB395ER - Electric utilities; small portable solar generation devices, local regulation",
+            "url": "https://lis.virginia.gov/bill-details/20261/HB395/text/HB395ER",
+            "publisher": "Virginia Legislative Information System",
+            "published_at": null,
+            "source_type": "primary"
+          },
+          {
+            "title": "Fort Belvoir Housing Services Office",
+            "url": "https://home.army.mil/belvoir/about/Garrison/housing-services-office",
+            "publisher": "U.S. Army Fort Belvoir",
+            "published_at": null,
+            "source_type": "primary"
+          },
+          {
+            "title": "Plain Language Brief: Privatized Housing Contacts",
+            "url": "https://home.army.mil/belvoir/download_file/view/1223/549",
+            "publisher": "U.S. Army Fort Belvoir",
+            "published_at": null,
+            "source_type": "primary"
+          }
+        ],
+        "last_verified": "2026-08-01"
+      },
+      {
+        "name": "Fort Meade",
+        "state_code": "MD",
+        "status": "unknown",
+        "summary": "Maryland House Bill 345, the Affordable Solar Act, was introduced on January 19, 2026 and includes a proposed portable-solar pathway, but the official legislative record reviewed still lists the measure as in the House and scheduled for hearing; it is not evidence of current statewide authorization. Fort Meade housing is privatized and managed by Corvias. No public Fort Meade or Corvias policy located in this review expressly allows or prohibits resident-owned plug-in/balcony solar, specifies approval steps for it, or confirms the serving-utility and resident-account arrangement. Permission therefore cannot be inferred.",
+        "housing_operator": "Corvias Property Management",
+        "sources": [
+          {
+            "title": "HB0345 - Public Utilities - Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
+            "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0345?ys=2026rs",
+            "publisher": "Maryland General Assembly",
+            "published_at": "2026-01-19",
+            "source_type": "primary"
+          },
+          {
+            "title": "House Bill 345",
+            "url": "https://mgaleg.maryland.gov/2026RS/bills/hb/hb0345F.pdf",
+            "publisher": "Maryland General Assembly",
+            "published_at": "2026-01-19",
+            "source_type": "primary"
+          },
+          {
+            "title": "Fort Meade Residents",
+            "url": "https://meade.corviaspm.com/residents",
+            "publisher": "Corvias Property Management",
+            "published_at": null,
+            "source_type": "primary"
+          }
+        ],
+        "last_verified": "2026-08-01"
+      }
+    ],
+    "sources": [
+      {
+        "title": "What States Need to Know About Plug-In Solar",
+        "url": "https://www.cesa.org/resource-library/resource/plug-in-solar/",
+        "publisher": "Clean Energy States Alliance",
+        "published_at": "2026-06-24",
+        "source_type": "secondary"
+      },
+      {
+        "title": "HB395ER - Electric utilities; small portable solar generation devices, local regulation",
+        "url": "https://lis.virginia.gov/bill-details/20261/HB395/text/HB395ER",
+        "publisher": "Virginia Legislative Information System",
+        "published_at": null,
+        "source_type": "primary"
+      },
+      {
+        "title": "HB0345 - Public Utilities - Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
+        "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0345?ys=2026rs",
+        "publisher": "Maryland General Assembly",
+        "published_at": "2026-01-19",
+        "source_type": "primary"
+      }
+    ],
+    "last_verified": "2026-08-01"
   }
 }

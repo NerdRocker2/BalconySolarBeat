@@ -1,5 +1,179 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-01T18:39:34+00:00",
-  "products": []
+  "generated_at": "2026-08-01T20:18:24+00:00",
+  "products": [
+    {
+      "manufacturer": "APsystems",
+      "model": "EZ1-LV",
+      "product_type": "microinverter",
+      "status": "updated",
+      "balcony_solar_suitable": true,
+      "suitability_summary": "APsystems documents the EZ1-LV as a dual-panel microinverter for DIY, balcony, portable, and mobile solar applications that plugs into a standard wall outlet where permitted.",
+      "consumer_summary": "A two-panel, app-connected plug-in microinverter for balcony, patio, garden, or portable solar. A July 15 update states that it is CSA certified to UL 3700 standards.",
+      "specifications": {
+        "rated_output_watts": 900,
+        "input_watts": null,
+        "grid_voltage": "120 V AC",
+        "connectivity": "Wi-Fi and Bluetooth; AP EasyPower app"
+      },
+      "certifications": [
+        "CSA Certified to UL 3700 standards"
+      ],
+      "cautions": [
+        "APsystems says outlet plug-in use depends on local jurisdiction and advises checking with the local authority having jurisdiction before permanent use.",
+        "The product is grid-tied and will not produce power during an outage. Excess generation can flow to the grid unless an appropriate export-control configuration is used."
+      ],
+      "sources": [
+        {
+          "title": "EZ1. Proven. Portable Solar. UL 3700.",
+          "url": "https://usa.apsystems.com/ez1-proven-portable-solar-ul-3700-certified/",
+          "publisher": "APsystems USA",
+          "published_at": "2026-07-15",
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "EZ1 – Consumers",
+          "url": "https://usa.apsystems.com/ez1-consumers/",
+          "publisher": "APsystems USA",
+          "published_at": null,
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "APsystems Officially Launches EZ1 Plug-In Microinverter",
+          "url": "https://usa.apsystems.com/apsystems-officially-launches-ez1-plug-in-microinverter/",
+          "publisher": "APsystems USA",
+          "published_at": "2026-02-10",
+          "source_type": "manufacturer"
+        }
+      ],
+      "first_seen": "2026-08-01",
+      "last_verified": "2026-08-01"
+    },
+    {
+      "manufacturer": "Bright Saver (panel manufacturer not disclosed)",
+      "model": "Balcony 180 Solar Panel",
+      "product_type": "portable_panel",
+      "status": "active",
+      "balcony_solar_suitable": true,
+      "suitability_summary": "Bright Saver's 180 W glass-free, lightweight panel is sold as part of a plug-in balcony-solar kit paired with a Hoymiles HiFlow Pro LV 120V 360W microinverter and a standard-outlet connection.",
+      "consumer_summary": "An 180 W lightweight solar panel intended for a small plug-in solar kit. One panel is offered in the Balcony 180 configuration; two panels are offered in the 360 W kit configuration.",
+      "specifications": {
+        "rated_output_watts": 180,
+        "input_watts": null,
+        "grid_voltage": null,
+        "connectivity": "None documented for the panel itself"
+      },
+      "certifications": [],
+      "cautions": [
+        "Bright Saver does not disclose the panel manufacturer on its product page, so independent panel certification and detailed electrical specifications could not be verified from the available product documentation.",
+        "The seller says its kit is unavailable in Maine, New York, and Vermont because those states require complete-system certification, which the kit does not yet have. The product page also reports that inventory is sold out with preorders offered.",
+        "Secure panels against wind and follow mounting instructions, property rules, applicable codes, and local electrical requirements."
+      ],
+      "sources": [
+        {
+          "title": "Balcony Solar Kits — 180 W $285, 360 W $414 | At Cost",
+          "url": "https://www.brightsaver.org/balcony-solar-kits",
+          "publisher": "Bright Saver",
+          "published_at": null,
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "A new deal on balcony solar just dropped in the US",
+          "url": "https://www.canarymedia.com/articles/solar/balcony-panel-bright-saver-deal",
+          "publisher": "Canary Media",
+          "published_at": "2026-07-13",
+          "source_type": "secondary"
+        }
+      ],
+      "first_seen": "2026-08-01",
+      "last_verified": "2026-08-01"
+    },
+    {
+      "manufacturer": "EcoFlow",
+      "model": "STREAM Microinverter",
+      "product_type": "microinverter",
+      "status": "unknown",
+      "balcony_solar_suitable": true,
+      "suitability_summary": "This is a 120 V, outlet-connected microinverter with up to 1,200 W nominal output, multiple PV inputs, anti-islanding protection, and manufacturer-described use in plug-in solar systems.",
+      "consumer_summary": "A larger plug-in microinverter that can connect several compatible solar-panel inputs and report production through Wi-Fi, Bluetooth, and the EcoFlow app.",
+      "specifications": {
+        "rated_output_watts": 1200,
+        "input_watts": 1200,
+        "grid_voltage": "120 V AC",
+        "connectivity": "Wi-Fi (2.4 GHz) and Bluetooth; EcoFlow app"
+      },
+      "certifications": [
+        "UL 1741"
+      ],
+      "cautions": [
+        "EcoFlow's current U.S. product page says plug-in installation and sale are only available in Utah, while an EcoFlow article published July 23 says the STREAM Microinverter is available in Utah and Maryland. Because these official sources conflict, current state availability is unclear.",
+        "The product page says it is sold out/pre-order. It also advises confirming utility billing and net-metering treatment before use, and says the inverter stops output during a blackout."
+      ],
+      "sources": [
+        {
+          "title": "EcoFlow STREAM Plug & Play Solar System – Smart Home Power",
+          "url": "https://us.ecoflow.com/products/stream-microinverter",
+          "publisher": "EcoFlow",
+          "published_at": null,
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "Can You Power Your Home With Plug-In Solar Panels?",
+          "url": "https://www.ecoflow.com/us/blog/power-home-with-plug-in-solar-panels",
+          "publisher": "EcoFlow",
+          "published_at": "2026-07-23",
+          "source_type": "manufacturer"
+        }
+      ],
+      "first_seen": "2026-08-01",
+      "last_verified": "2026-08-01"
+    },
+    {
+      "manufacturer": "Hoymiles",
+      "model": "HiFlow Pro LV 120V 360W",
+      "product_type": "microinverter",
+      "status": "active",
+      "balcony_solar_suitable": true,
+      "suitability_summary": "Launched for U.S. plug-in PV use. It is a 120 V microinverter intended to connect panel power to a normal outlet, and the related U.S. kit documentation identifies the 360 W LV version for balcony solar.",
+      "consumer_summary": "A compact grid-tied microinverter for a small one- or two-panel plug-in solar setup. It includes phone-based monitoring and is designed to stop producing power when grid power is lost.",
+      "specifications": {
+        "rated_output_watts": 360,
+        "input_watts": null,
+        "grid_voltage": "120 V AC",
+        "connectivity": "Wi-Fi and Bluetooth; S-Miles Home app"
+      },
+      "certifications": [
+        "UL 3700"
+      ],
+      "cautions": [
+        "Hoymiles states that plug-in-solar interconnection, permitting, and export requirements vary by state, utility, and local authority. This inverter does not provide backup power during an outage.",
+        "Use only with compatible panels, a properly installed receptacle, applicable codes, product instructions, and any landlord, HOA, utility, or local-authority requirements."
+      ],
+      "sources": [
+        {
+          "title": "Hoymiles Introduces HiFlow Pro, the First UL 3700-Compliant Plug-in Microinverter in the US to Boost DIY Solar",
+          "url": "https://www.hoymiles.com/us/product-release/hoymiles-introduces-hiflow-pro-the-first-ul-3700-compliant-plug-in-microinverter-in-the-us-to-boost-diy-solar.html",
+          "publisher": "Hoymiles",
+          "published_at": "2026-07-15",
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "HiFlow Pro",
+          "url": "https://www.hoymiles.com/us/hiflowpro.html",
+          "publisher": "Hoymiles",
+          "published_at": null,
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "Balcony Solar Kits — 180 W $285, 360 W $414 | At Cost",
+          "url": "https://www.brightsaver.org/balcony-solar-kits",
+          "publisher": "Bright Saver",
+          "published_at": null,
+          "source_type": "manufacturer"
+        }
+      ],
+      "first_seen": "2026-08-01",
+      "last_verified": "2026-08-01"
+    }
+  ]
 }
