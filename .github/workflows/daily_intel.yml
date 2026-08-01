@@ -1,0 +1,89 @@
+name: Daily Balcony Solar Research
+
+on:
+  schedule:
+    - cron: "7 6 * * *"
+      timezone: "America/Los_Angeles"
+  workflow_dispatch:
+    inputs:
+      skip_jurisdictions:
+        description: "Skip the 56-jurisdiction legal scan"
+        required: false
+        default: false
+        type: boolean
+
+concurrency:
+  group: balcony-solar-daily
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run automated research
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-5.6-terra' }}
+        run: |
+          if [[ "${{ inputs.skip_jurisdictions }}" == "true" ]]; then
+            python fetch_intel.py --skip-jurisdictions
+          else
+            python fetch_intel.py
+          fi
+
+      - name: Validate datasets and pipeline
+        run: python -m unittest discover -s tests -v
+
+      - name: Commit generated datasets
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data docs/data intel_feed.json history
+          git diff --staged --quiet || git commit -m "data: daily balcony solar update $(date -u '+%Y-%m-%d')"
+          git push
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload public site
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: docs
+
+      - name: Write completion summary
+        run: |
+          echo "## Balcony Solar research complete" >> "$GITHUB_STEP_SUMMARY"
+          echo "The durable datasets were refreshed and the public site artifact was prepared." >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: research
+    concurrency:
+      group: github-pages
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
