@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-01T20:18:24+00:00",
+  "generated_at": "2026-08-02T13:54:48+00:00",
   "measures": [
     {
       "jurisdiction_code": "PR",
       "identifier": "NEPR-MI-2019-0009",
       "title": "Interconnection Regulations",
-      "summary": "The Energy Bureau's ongoing interconnection-rulemaking docket concerns distributed-generation and microgrid interconnection. The current docket includes proposed-regulation work and discussion of meter-socket adapters, but the record reviewed does not clearly authorize ordinary branch-circuit-receptacle plug-in solar without the usual interconnection process.",
+      "summary": "The Energy Bureau’s continuing rulemaking addresses distributed-generation and microgrid interconnection requirements. The proceeding has considered streamlined pathways and meter-socket adapters, but the available record does not clearly propose or authorize ordinary branch-circuit-receptacle plug-in photovoltaic systems.",
       "status": "study_or_rulemaking",
       "introduced_date": "2019-05-20",
-      "last_action": "Joint motion regarding sequencing of approval of the technical interconnection requirements filed.",
+      "last_action": "Joint Motion Regarding the Sequencing of Approval of the Technical Interconnection Requirements",
       "last_action_date": "2026-07-27",
       "effective_date": null,
       "official_url": "https://energia.pr.gov/numero_orden/nepr-mi-2019-0009/",
@@ -30,86 +30,49 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "NH",
       "identifier": "SB 540-FN / Chapter 262",
       "title": "An Act relative to plug-in solar generation systems",
-      "summary": "Creates a statewide plug-in-solar category for movable photovoltaic systems connected through a receptacle or other non-permanent wiring connection. When effective on January 1, 2027, it allows one compliant system up to 1,200 watts AC per metered customer without utility approval, interconnection review, an interconnection agreement, related fees, or additional utility equipment.",
+      "summary": "Enacted legislation that, beginning January 1, 2027, allows one compliant plug-in solar generation system per metered customer, up to 1,200 watts AC, without utility approval, interconnection review or agreement, related fees, or additional utility-specified equipment.",
       "status": "signed",
-      "introduced_date": "2026-01-07",
-      "last_action": "Signed by the Governor on July 2, 2026, as Chapter 262; the remainder of the act takes effect January 1, 2027.",
-      "last_action_date": "2026-07-09",
+      "introduced_date": "2026-03-12",
+      "last_action": "Signed by the Governor as Chapter 262.",
+      "last_action_date": "2026-07-02",
       "effective_date": "2027-01-01",
       "official_url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=1317&inflect=2",
       "sources": [
         {
-          "title": "SB 540-FN bill information and docket",
+          "title": "SB 540-FN, Version Adopted by Both Bodies",
+          "url": "https://gc.nh.gov/bill_Status/pdf.aspx?id=32323&q=billVersion",
+          "publisher": "New Hampshire General Court",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 540-FN Bill Information and Docket",
           "url": "https://gc.nh.gov/bill_status/billinfo.aspx?id=1317&inflect=2",
           "publisher": "New Hampshire General Court",
           "published_at": null,
           "source_type": "primary"
-        },
-        {
-          "title": "SB 540-FN, Chapter 262: An Act relative to plug-in solar generation systems",
-          "url": "https://gc.nh.gov/bill_status/pdf.aspx?id=32323&q=billVersion",
-          "publisher": "New Hampshire General Court",
-          "published_at": null,
-          "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
-    },
-    {
-      "jurisdiction_code": "CA",
-      "identifier": "SB 868",
-      "title": "Electricity: portable solar generation devices.",
-      "summary": "Would exempt defined portable solar generation devices from state, California Public Utilities Commission, electrical-corporation, and locally owned utility interconnection requirements. It would bar utility approval, registration, fees, and added controls or equipment for a qualifying device.",
-      "status": "in_committee",
-      "introduced_date": "2026-01-05",
-      "last_action": "July 1 hearing postponed by committee; bill remains in Assembly Appropriations.",
-      "last_action_date": "2026-06-29",
-      "effective_date": null,
-      "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB868",
-      "sources": [
-        {
-          "title": "SB 868 bill text",
-          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB868",
-          "publisher": "California Legislative Information",
-          "published_at": "2026-01-05",
-          "source_type": "primary"
-        },
-        {
-          "title": "SB 868 bill history",
-          "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB868",
-          "publisher": "California Legislative Information",
-          "published_at": null,
-          "source_type": "primary"
-        },
-        {
-          "title": "SB 868 bill status",
-          "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB868",
-          "publisher": "California Legislative Information",
-          "published_at": null,
-          "source_type": "primary"
-        }
-      ],
-      "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "NJ",
       "identifier": "S2368 / A4836",
       "title": "Garden State Balcony Solar Act",
-      "summary": "Would authorize qualifying portable solar generation devices up to 1,200 watts to connect through a standard 120-volt outlet without a utility interconnection agreement or net-metering participation. It would also restrict utility approval, fees, and equipment demands, while establishing product-safety, code-compliance, landlord, association, and municipal provisions.",
-      "status": "in_committee",
-      "introduced_date": null,
-      "last_action": "Reported favorably with amendments by the Assembly Budget Committee; the current Senate version is the third reprint.",
-      "last_action_date": "2026-06-28",
+      "summary": "Would exempt qualifying portable solar generation devices from interconnection-agreement and net-metering requirements, prohibit utility approval, fees, and extra-equipment demands, and add tenant, common-interest-community, and municipal protections.",
+      "status": "passed_legislature",
+      "introduced_date": "2026-01-13",
+      "last_action": "Passed the Senate on concurrence after Assembly passage; passed both houses.",
+      "last_action_date": "2026-06-30",
       "effective_date": null,
-      "official_url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2368_R3.HTM",
+      "official_url": "https://njleg.state.nj.us/bill-search/2026/S2368",
       "sources": [
         {
           "title": "S2368, Third Reprint: Garden State Balcony Solar Act",
@@ -119,21 +82,58 @@
           "source_type": "primary"
         },
         {
-          "title": "Assembly Budget Committee statement to S2368, Second Reprint",
-          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2368_S4.HTM",
+          "title": "S2368 Bill Status",
+          "url": "https://njleg.state.nj.us/bill-search/2026/S2368",
           "publisher": "New Jersey Legislature",
-          "published_at": "2026-06-28",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [
+        {
+          "from": "in_committee",
+          "to": "passed_legislature",
+          "changed_at": "2026-08-02T13:48:27+00:00",
+          "last_action": "Passed the Senate on concurrence after Assembly passage; passed both houses."
+        }
+      ],
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "CA",
+      "identifier": "SB 868",
+      "title": "Electricity: portable solar generation devices.",
+      "summary": "Would exempt qualifying portable solar generation devices from state, commission, investor-owned-utility, and publicly owned utility interconnection requirements, including interconnection agreements. It would prohibit approval requirements, related fees, and added equipment, while allowing simple online notification.",
+      "status": "in_committee",
+      "introduced_date": "2026-01-05",
+      "last_action": "July 1 hearing postponed by committee.",
+      "last_action_date": "2026-06-29",
+      "effective_date": null,
+      "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB868",
+      "sources": [
+        {
+          "title": "SB 868 bill text, as amended June 15, 2026",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": "2026-06-15",
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 868 bill history",
+          "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": null,
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "DE",
       "identifier": "SR 21",
       "title": "REQUESTING THE DELAWARE SUSTAINABLE ENERGY UTILITY TO ENGAGE IN A STUDY AND ISSUE A REPORT ASSESSING THE SAFETY AND UTILITY OF PORTABLE SOLAR GENERATION DEVICES.",
-      "summary": "Requests a DESEU study of balcony and plug-in solar safety and utility, in collaboration with DNREC and Delaware public electric utilities. The requested report must evaluate exports, safety concerns, bill impacts, and possible transmission-system backflow.",
+      "summary": "Requests that DESEU study balcony and plug-in solar with DNREC and Delaware public electric utilities, including safety, electricity-export, and billing effects, and report by January 26, 2027. It does not itself authorize consumer plug-in-solar installations.",
       "status": "study_or_rulemaking",
       "introduced_date": "2026-06-04",
       "last_action": "Passed Senate.",
@@ -145,11 +145,11 @@
           "title": "Senate Resolution 21",
           "url": "https://legis.delaware.gov/BillDetail/143437",
           "publisher": "Delaware General Assembly",
-          "published_at": null,
+          "published_at": "2026-06-04",
           "source_type": "primary"
         },
         {
-          "title": "Senate Resolution 21 text",
+          "title": "Senate Resolution 21 Text",
           "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?docTypeId=2&legislationId=143437&legislationName=SR21&legislationTypeId=2",
           "publisher": "Delaware General Assembly",
           "published_at": "2026-06-03",
@@ -157,16 +157,16 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "VT",
       "identifier": "S.202 (Act 149)",
       "title": "An Act Relating to Plug-In Photovoltaic Devices",
-      "summary": "Authorizes qualifying plug-in photovoltaic devices up to 1,200 watts combined inverter capacity per electric meter and exempts them from a certificate of public good and an electric-distribution-company interconnection agreement.",
+      "summary": "Exempts qualifying plug-in photovoltaic devices from a certificate of public good and electric-distribution-company interconnection agreement, subject to capacity, equipment, installation, meter, safety, and tenant-notice conditions.",
       "status": "effective",
       "introduced_date": "2026-01-06",
-      "last_action": "Signed by the Governor as Act 149.",
+      "last_action": "Signed by Governor.",
       "last_action_date": "2026-06-16",
       "effective_date": "2026-07-01",
       "official_url": "https://legislature.vermont.gov/bill/status/2026/S.202",
@@ -187,13 +187,13 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "RI",
       "identifier": "H 7269",
       "title": "An Act Relating to Public Utilities and Carriers — Net Metering — Portable Solar Generation Devices",
-      "summary": "Would establish treatment for portable solar generation devices, including devices up to 1,200 watts designed for a standard 120-volt outlet, and exclude eligible portable devices from the net-metering-system definition.",
+      "summary": "Would exempt qualifying movable plug-in solar devices of up to 1,200 watts from utility interconnection standards, utility technical requirements, and pre-grid-connection applications and agreements. It would require outage protection and exclude the devices from net metering.",
       "status": "passed_one_chamber",
       "introduced_date": "2026-01-23",
       "last_action": "Passed the House and referred to the Senate Committee on Environment and Agriculture.",
@@ -209,28 +209,28 @@
           "source_type": "primary"
         },
         {
+          "title": "Rhode Island H 7269 Substitute A",
+          "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7269A.pdf",
+          "publisher": "Rhode Island General Assembly",
+          "published_at": "2026-06-09",
+          "source_type": "primary"
+        },
+        {
           "title": "Rhode Island House vote on H 7269 Substitute A",
           "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22882",
           "publisher": "Rhode Island House of Representatives",
           "published_at": "2026-06-09",
           "source_type": "primary"
-        },
-        {
-          "title": "Rhode Island Senate Journal for June 9, 2026",
-          "url": "https://www.rilegislature.gov/journals/senatejournals/2026%20Senate%20Journals/SJ%2006-09-2026.pdf",
-          "publisher": "Rhode Island General Assembly",
-          "published_at": "2026-06-09",
-          "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "CT",
       "identifier": "HB 5340 / Public Act 26-127",
       "title": "An Act Concerning Renewable Power Generation",
-      "summary": "Exempts one qualifying portable solar generation device behind a customer's meter from Public Utilities Regulatory Authority interconnection requirements and bars electric distribution company approval, related fees, and added controls or equipment. The portable-solar provisions take effect October 1, 2026.",
+      "summary": "Enacted legislation authorizing one qualifying portable solar photovoltaic system behind a customer's meter, connected through a standard 120-volt outlet, without an interconnection agreement, utility approval, related fee, or additional controls. The plug-in-solar provisions take effect October 1, 2026.",
       "status": "signed",
       "introduced_date": "2026-02-26",
       "last_action": "Signed by the Governor.",
@@ -254,7 +254,7 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "NY",
@@ -287,26 +287,56 @@
       "last_verified": "2026-08-01"
     },
     {
+      "jurisdiction_code": "NY",
+      "identifier": "A9111C / S8512C",
+      "title": "Solar Up Now New York Act",
+      "summary": "Would define and authorize qualifying portable solar generation devices connected through standard electrical outlets, exempt them from interconnection and net-metering requirements unless the owner opts in, require safety listing or certification and outage protection, and require post-installation utility notification.",
+      "status": "passed_legislature",
+      "introduced_date": "2025-09-26",
+      "last_action": "Passed the Senate and returned to the Assembly after Assembly passage.",
+      "last_action_date": "2026-05-28",
+      "effective_date": null,
+      "official_url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+      "sources": [
+        {
+          "title": "A9111C: Relates to Portable Solar Generation Devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-09-26",
+          "source_type": "primary"
+        },
+        {
+          "title": "S8512C: Relates to Portable Solar Generation Devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S8512/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-09-24",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
+    },
+    {
       "jurisdiction_code": "IL",
       "identifier": "SB 3104",
       "title": "PLUG-IN SOLAR ENERGY SYSTEMS",
-      "summary": "Would establish a plug-in solar energy system category, exempt qualifying systems from specified net-metering interconnection requirements, exclude them from net metering and distributed-generation rebates, and add safety, notification, labeling, and property-access provisions.",
+      "summary": "Would define plug-in solar energy systems and prohibit electricity providers from requiring eligible customers to complete specified conventional interconnection actions. Eligible customers could choose, but would not be required, to conform a qualifying system to net-metering interconnection requirements.",
       "status": "in_committee",
       "introduced_date": "2026-01-29",
       "last_action": "Rule 3-9(a) / Re-referred to Assignments.",
       "last_action_date": "2026-05-22",
       "effective_date": null,
-      "official_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114",
+      "official_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GA=104&GAID=18&SessionID=114",
       "sources": [
         {
-          "title": "SB 3104 bill status",
-          "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114",
+          "title": "SB 3104 Bill Status",
+          "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GA=104&GAID=18&SessionID=114",
           "publisher": "Illinois General Assembly",
           "published_at": null,
           "source_type": "primary"
         },
         {
-          "title": "SB 3104 full text",
+          "title": "SB 3104 Full Text",
           "url": "https://www.ilga.gov/Legislation/BillStatus/FullText?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114",
           "publisher": "Illinois General Assembly",
           "published_at": null,
@@ -314,16 +344,16 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "MO",
       "identifier": "HB 2528",
       "title": "Exempts portable solar generation devices from public service commission regulations",
-      "summary": "Would have exempted portable solar generation devices from Public Service Commission regulations, creating a proposed plug-in-solar pathway. It was not enacted during the 2026 regular session.",
+      "summary": "Would have exempted portable solar generation devices from specified net-metering requirements and prevented retail electric suppliers from requiring prior approval, fees, or extra controls beyond integrated equipment. The measure was not enacted in the 2026 regular session.",
       "status": "failed",
       "introduced_date": "2026-01-08",
-      "last_action": "Referred to Emerging Issues after the regular session's final-day proceedings; not enacted.",
+      "last_action": "Referred: Emerging Issues.",
       "last_action_date": "2026-05-15",
       "effective_date": null,
       "official_url": "https://house.mo.gov/BillContent.aspx?bill=HB2528&code=R+&year=2026",
@@ -331,6 +361,13 @@
         {
           "title": "HB 2528, Exempts portable solar generation devices from public service commission regulations",
           "url": "https://house.mo.gov/BillContent.aspx?bill=HB2528&code=R+&year=2026",
+          "publisher": "Missouri House of Representatives",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 2528 introduced bill text",
+          "url": "https://documents.house.mo.gov/billtracking/bills261/hlrbillspdf/4677H.01I.pdf",
           "publisher": "Missouri House of Representatives",
           "published_at": null,
           "source_type": "primary"
@@ -344,23 +381,83 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "MN",
+      "identifier": "SF 4504",
+      "title": "Omnibus Energy, Utilities, Environment, and Climate policy bill",
+      "summary": "The Senate-passed version included a plug-in-solar provision for portable systems up to 1,200 watts, listed or certified to UL 3700, exempt from interconnection agreements and net metering, with limited utility registration allowed. The bill did not complete House passage before the 2026 regular session adjourned.",
+      "status": "failed",
+      "introduced_date": "2026-03-17",
+      "last_action": "Passed by the Senate as amended; received in the House and referred to Energy Finance and Policy.",
+      "last_action_date": "2026-05-12",
+      "effective_date": null,
+      "official_url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4504/",
+      "sources": [
+        {
+          "title": "SF 4504 status in the Senate",
+          "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4504/?body=Senate",
+          "publisher": "Minnesota Office of the Revisor of Statutes",
+          "published_at": "2026-03-17",
+          "source_type": "primary"
+        },
+        {
+          "title": "SF 4504 third engrossment",
+          "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/4504/versions/3/pdf/",
+          "publisher": "Minnesota Office of the Revisor of Statutes",
+          "published_at": "2026-05-13",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "HI",
+      "identifier": "SB 2902",
+      "title": "RELATING TO RENEWABLE ENERGY.",
+      "summary": "Would have created standards and an interconnection and net-energy-metering exception for qualifying portable solar generation devices in condominium units, barred certain utility preapproval and fee requirements, and required device registration. It was not enacted before the May 8, 2026 adjournment sine die.",
+      "status": "failed",
+      "introduced_date": null,
+      "last_action": "Not enacted before adjournment sine die of the 2026 regular session.",
+      "last_action_date": "2026-05-08",
+      "effective_date": null,
+      "official_url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2902_HD1_.HTM",
+      "sources": [
+        {
+          "title": "SB 2902 HD1",
+          "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2902_HD1_.HTM",
+          "publisher": "Hawaii State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "2026 Session Calendar",
+          "url": "https://data.capitol.hawaii.gov/docs/SessionCalendar2026.pdf",
+          "publisher": "Hawaii State Legislature",
+          "published_at": "2026-03-16",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "CO",
       "identifier": "HB 26-1007",
       "title": "Improve Customer Use Distributed Energy Resources",
-      "summary": "Creates a statewide framework for portable-scale solar generation devices, bars utility preapproval, device-related fees, and extra equipment demands, permits limited notification, and supplies protections against unreasonable property restrictions. The signed act is scheduled to take effect August 12, 2026, unless delayed by a referendum petition.",
+      "summary": "Enacted legislation authorizing qualifying portable-scale solar generation devices and barring utility advance approval, related fees, and additional equipment demands. The authorization becomes operative August 12, 2026.",
       "status": "signed",
       "introduced_date": "2026-01-14",
       "last_action": "Governor signed the act.",
       "last_action_date": "2026-05-07",
       "effective_date": "2026-08-12",
-      "official_url": "https://leg.colorado.gov/bills/hb26-1007",
+      "official_url": "https://leg.colorado.gov/bills/HB26-1007",
       "sources": [
         {
           "title": "HB 26-1007 bill page and session-law effective date",
-          "url": "https://leg.colorado.gov/bills/hb26-1007",
+          "url": "https://leg.colorado.gov/bills/HB26-1007",
           "publisher": "Colorado General Assembly",
           "published_at": null,
           "source_type": "primary"
@@ -374,14 +471,37 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "NC",
+      "identifier": "HB 1129",
+      "title": "Balcony Solar",
+      "summary": "Would authorize customers to install and operate qualifying portable solar energy generation devices up to 1.2 kilowatts through standard 120-volt outlets without an interconnection agreement or advance utility approval, subject to code, safety-certification, outage-protection, and notice requirements.",
+      "status": "in_committee",
+      "introduced_date": "2026-04-30",
+      "last_action": "Referred to the House Rules, Calendar, and Operations Committee.",
+      "last_action_date": "2026-04-30",
+      "effective_date": null,
+      "official_url": "https://www.ncleg.gov/BillLookUp/2025/H1129",
+      "sources": [
+        {
+          "title": "HB 1129, Edition 1: Balcony Solar",
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/HTML/H1129v1.html",
+          "publisher": "North Carolina General Assembly",
+          "published_at": "2026-04-30",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "MN",
       "identifier": "HF 3555",
       "title": "Installation and operation of a plug-in solar photovoltaic device regulated",
-      "summary": "Would exempt qualifying plug-in solar photovoltaic devices of up to 1,200 watts from utility interconnection agreements, net metering, and utility fees, conditions, approvals, and reporting requirements.",
-      "status": "in_committee",
+      "summary": "Would have exempted qualifying plug-in solar photovoltaic devices from interconnection agreements, net metering, and most utility fees, conditions, approvals, and reporting requirements. It was not enacted before the 2026 regular session adjourned.",
+      "status": "failed",
       "introduced_date": "2026-02-23",
       "last_action": "Author added Elkins.",
       "last_action_date": "2026-04-22",
@@ -389,31 +509,38 @@
       "official_url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/",
       "sources": [
         {
-          "title": "HF 3555 status and legislative actions",
-          "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/",
-          "publisher": "Minnesota Revisor of Statutes",
+          "title": "HF 3555 status in the House",
+          "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/?body=House&list=open",
+          "publisher": "Minnesota Office of the Revisor of Statutes",
           "published_at": "2026-02-23",
           "source_type": "primary"
         },
         {
-          "title": "HF 3555, introduced bill text",
+          "title": "HF 3555 introduced bill text",
           "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/3555/versions/0/pdf/",
-          "publisher": "Minnesota Revisor of Statutes",
+          "publisher": "Minnesota Office of the Revisor of Statutes",
           "published_at": "2026-02-20",
           "source_type": "primary"
         }
       ],
-      "history": [],
-      "last_verified": "2026-08-01"
+      "history": [
+        {
+          "from": "in_committee",
+          "to": "failed",
+          "changed_at": "2026-08-02T13:46:46+00:00",
+          "last_action": "Author added Elkins."
+        }
+      ],
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "VA",
       "identifier": "HB 395",
       "title": "Electric utilities; small portable solar generation devices, local regulation.",
-      "summary": "Creates a future statewide framework for qualifying receptacle-connected portable solar devices up to 1,200 watts, including an exemption from interconnection and net-metering requirements, utility-notification procedures, local-regulation limits, and limited tenant protections.",
+      "summary": "Beginning January 1, 2027, authorizes qualifying small portable solar generation devices to connect through an outlet on the customer side of the meter without conventional interconnection or net-metering requirements, while requiring a simple utility notification and specified safety conditions.",
       "status": "signed",
       "introduced_date": "2026-01-12",
-      "last_action": "Approved by Governor as Chapter 1052.",
+      "last_action": "Approved by Governor, Chapter 1052.",
       "last_action_date": "2026-04-22",
       "effective_date": "2027-01-01",
       "official_url": "https://lis.virginia.gov/bill-details/20261/HB395",
@@ -426,15 +553,15 @@
           "source_type": "primary"
         },
         {
-          "title": "Code of Virginia Section 55.1-1212.1, Installation of Small Portable Solar Generation Devices",
-          "url": "https://law.lis.virginia.gov/vacode/title55.1/chapter12/section55.1-1212.1/",
-          "publisher": "Virginia Law Library",
-          "published_at": null,
+          "title": "Summary of Energy Legislation Passed by the 2026 General Assembly",
+          "url": "https://dls.virginia.gov/commissions/eur/files/2026_Gov_Actions_042726.pdf",
+          "publisher": "Virginia Division of Legislative Services",
+          "published_at": "2026-04-27",
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "NM",
@@ -460,10 +587,40 @@
       "last_verified": "2026-08-01"
     },
     {
+      "jurisdiction_code": "OK",
+      "identifier": "HB 4060",
+      "title": "Plug-In Solar Power Amendments Act",
+      "summary": "Would authorize qualifying residential portable solar devices of up to 1,200 watts to connect through a grounded 120-volt outlet without utility or Corporation Commission interconnection approval, while excluding them from net metering and export compensation.",
+      "status": "passed_one_chamber",
+      "introduced_date": "2026-02-02",
+      "last_action": "Representative Dollens was added as a coauthor after the bill had been referred to the Senate Energy Committee.",
+      "last_action_date": "2026-04-16",
+      "effective_date": "2026-11-01",
+      "official_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&session=2600",
+      "sources": [
+        {
+          "title": "Oklahoma HB 4060 bill information and history",
+          "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&session=2600",
+          "publisher": "Oklahoma Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Oklahoma HB 4060 engrossed House text",
+          "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB4060%20ENGR.PDF",
+          "publisher": "Oklahoma Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
+    },
+    {
       "jurisdiction_code": "MI",
       "identifier": "HB 5764",
       "title": "Energy: alternative sources; regulations regarding small portable solar generation devices; provide for",
-      "summary": "Would establish Michigan rules for small portable solar generation devices, including a proposed pathway for qualifying plug-in devices rather than the conventional utility interconnection process.",
+      "summary": "Would add a small portable solar-generation-device framework to Michigan's Clean and Renewable Energy and Energy Waste Reduction Act. It is proposed legislation only and has not authorized plug-in solar.",
       "status": "in_committee",
       "introduced_date": "2026-03-19",
       "last_action": "Bill electronically reproduced.",
@@ -477,10 +634,17 @@
           "publisher": "Michigan Legislature",
           "published_at": "2026-03-19",
           "source_type": "primary"
+        },
+        {
+          "title": "Michigan House Bill 5764 status and introduced text",
+          "url": "https://legiscan.com/MI/text/HB5764/id/3399286",
+          "publisher": "LegiScan",
+          "published_at": "2026-03-19",
+          "source_type": "secondary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "ME",
@@ -520,40 +684,47 @@
       "last_verified": "2026-08-01"
     },
     {
-      "jurisdiction_code": "OK",
-      "identifier": "HB 4060",
-      "title": "Plug-In Solar Power Amendments Act",
-      "summary": "Would establish criteria for portable solar devices, limit utility interconnection and administrative requirements for qualifying devices, require recognized electrical-safety compliance, and exclude exported electricity from compensation and net-metering treatment.",
-      "status": "passed_one_chamber",
-      "introduced_date": "2026-02-02",
-      "last_action": "Referred to the Senate Energy Committee.",
-      "last_action_date": "2026-04-01",
-      "effective_date": null,
-      "official_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&session=2600",
+      "jurisdiction_code": "ME",
+      "identifier": "LD 1730 / SP 676 / Public Law 2025, chapter 644",
+      "title": "An Act to Make Small Plug-in Solar Generation Devices Accessible for All Maine Residents to Address the Energy Affordability Crisis",
+      "summary": "Authorizes qualifying plug-in photovoltaic and battery systems for on-site consumption, exempts compliant systems from utility preapproval and conventional interconnection requirements, and sets output, equipment, electrician, notification, and code-compliance conditions.",
+      "status": "effective",
+      "introduced_date": "2025-04-22",
+      "last_action": "Signed by the Governor.",
+      "last_action_date": "2026-04-06",
+      "effective_date": "2026-07-29",
+      "official_url": "https://legislature.maine.gov/bills/display_ps.asp?PID=0&paper=SP0676&snum=132",
       "sources": [
         {
-          "title": "Oklahoma HB 4060 bill information and history",
-          "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&session=2600",
-          "publisher": "Oklahoma Legislature",
+          "title": "LD 1730, SP 676, Text and Status",
+          "url": "https://legislature.maine.gov/bills/display_ps.asp?PID=0&paper=SP0676&snum=132",
+          "publisher": "Maine Legislature",
           "published_at": null,
           "source_type": "primary"
         },
         {
-          "title": "HB 4060 House policy committee bill summary",
-          "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20SUPPORT%20DOCUMENTS/BILLSUM/House/HB4060%20POLREC%20BILLSUM.PDF",
-          "publisher": "Oklahoma House of Representatives",
-          "published_at": "2026-03-02",
+          "title": "Public Law 2025, chapter 644",
+          "url": "https://legislature.maine.gov/bills/getPDF.asp?item=5&paper=SP0676&snum=132",
+          "publisher": "Maine Legislature",
+          "published_at": "2026-04-06",
+          "source_type": "primary"
+        },
+        {
+          "title": "Maine Legislature general effective date for the Second Regular Session",
+          "url": "https://legislature.maine.gov/",
+          "publisher": "Maine Legislature",
+          "published_at": null,
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "DC",
       "identifier": "B26-0602",
       "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
-      "summary": "Would create a regulatory pathway for qualifying portable plug-in solar devices while also addressing broader distributed-energy-resource interconnection policy.",
+      "summary": "Would create a proposed District framework for qualifying plug-in solar devices rather than requiring all such systems to use the ordinary small-generator interconnection process.",
       "status": "in_committee",
       "introduced_date": "2026-02-24",
       "last_action": "Public hearing held by the Committee on Transportation and the Environment.",
@@ -577,66 +748,126 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
-      "jurisdiction_code": "HI",
-      "identifier": "SB 2902",
-      "title": "RELATING TO RENEWABLE ENERGY",
-      "summary": "Would have established standards for portable solar generation devices, exempted qualifying devices from specified interconnection and net-energy-metering requirements, prohibited specified utility preconditions, required registration, and limited installations to condominium units.",
-      "status": "failed",
-      "introduced_date": "2026-01-23",
-      "last_action": "Passed Second Reading as amended in HD1 and referred to the House Committee on Consumer Protection and Commerce.",
-      "last_action_date": "2026-03-19",
+      "jurisdiction_code": "DE",
+      "identifier": "SB 270",
+      "title": "AN ACT TO AMEND TITLE 26 OF THE DELAWARE CODE RELATING TO PORTABLE SOLAR GENERATION DEVICES.",
+      "summary": "Would authorize qualifying portable solar generation devices designed for connection through a standard 120-volt outlet, exempt them from Title 26 Chapter 10 interconnection requirements unless the customer seeks net metering, prohibit utility preapproval, require online device registration, and direct a safety study.",
+      "status": "in_committee",
+      "introduced_date": "2026-03-26",
+      "last_action": "Introduced and assigned to the Senate Environment, Energy & Transportation Committee.",
+      "last_action_date": "2026-03-26",
       "effective_date": null,
-      "official_url": "https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2902&year=2026",
+      "official_url": "https://legis.delaware.gov/BillDetail?legislationId=143022",
       "sources": [
         {
-          "title": "SB 2902 HD1",
-          "url": "https://data.capitol.hawaii.gov/sessions/session2026/bills/SB2902_HD1_.HTM",
-          "publisher": "Hawaii State Legislature",
-          "published_at": null,
+          "title": "Senate Bill 270",
+          "url": "https://legis.delaware.gov/BillDetail?legislationId=143022",
+          "publisher": "Delaware General Assembly",
+          "published_at": "2026-03-26",
           "source_type": "primary"
         },
         {
-          "title": "2026 Session Calendar",
-          "url": "https://data.capitol.hawaii.gov/docs/SessionCalendar2026.pdf",
-          "publisher": "Hawaii State Legislature",
-          "published_at": null,
+          "title": "Senate Bill 270 Text",
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?docTypeId=2&legislationId=143022&legislationName=SB270&legislationTypeId=1",
+          "publisher": "Delaware General Assembly",
+          "published_at": "2026-03-26",
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "OH",
-      "identifier": "HB 755",
+      "identifier": "SB 383",
       "title": "Regards portable solar generation devices",
-      "summary": "Would create Ohio statutory provisions concerning portable solar generation devices.",
+      "summary": "Would address portable solar generation devices, but has not passed or created a current plug-in-solar authorization.",
       "status": "in_committee",
-      "introduced_date": "2026-03-11",
-      "last_action": "Pending in the House Energy Committee.",
-      "last_action_date": null,
+      "introduced_date": "2026-03-19",
+      "last_action": "Referred to the Senate Energy Committee.",
+      "last_action_date": "2026-03-25",
       "effective_date": null,
-      "official_url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+      "official_url": "https://www.legislature.ohio.gov/legislation/136/sb383",
       "sources": [
         {
-          "title": "Ohio House Bill 755 — Regards portable solar generation devices",
-          "url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+          "title": "Ohio Senate Bill 383",
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb383",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Ohio Senate Bill 383 status",
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb383/status",
           "publisher": "Ohio Legislature",
           "published_at": null,
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "WA",
+      "identifier": "SHB 2296",
+      "title": "Expanding the Use of Distributed Energy Resources",
+      "summary": "The enacted substitute no longer establishes a plug-in-solar framework. It authorizes specified utility investments in energy conservation and efficiency for rental housing.",
+      "status": "effective",
+      "introduced_date": "2026-01-07",
+      "last_action": "Governor signed; Chapter 136, Laws of 2026.",
+      "last_action_date": "2026-03-23",
+      "effective_date": "2026-06-11",
+      "official_url": "https://app.leg.wa.gov/BillSummary/?BillNumber=2296&Year=2026",
+      "sources": [
+        {
+          "title": "Substitute House Bill 2296, Chapter 136, Laws of 2026",
+          "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bills/Session%20Laws/House/2296-S.SL.htm",
+          "publisher": "Washington State Legislature",
+          "published_at": "2026-03-23",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "OH",
+      "identifier": "HB 755",
+      "title": "Regards portable solar generation devices",
+      "summary": "Would address portable solar generation devices, but has not passed or created a current plug-in-solar authorization.",
+      "status": "in_committee",
+      "introduced_date": "2026-03-11",
+      "last_action": "Referred to the House Energy Committee.",
+      "last_action_date": "2026-03-18",
+      "effective_date": null,
+      "official_url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+      "sources": [
+        {
+          "title": "Ohio House Bill 755",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Ohio House Bill 755 status",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb755/status",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "OR",
       "identifier": "HB 4080",
-      "title": "Relating to portable solar photovoltaic energy devices; prescribing an effective date",
-      "summary": "Would have allowed retail electricity consumers to use portable solar photovoltaic devices up to 1,200 watts, including qualifying devices connected through a standard 120-volt outlet, while requiring a utility declaration and preserving applicable safety requirements.",
+      "title": "Relating to portable solar photovoltaic energy devices; prescribing an effective date.",
+      "summary": "Would have authorized qualifying portable devices up to 1,200 watts through standard 120-volt receptacles without a utility interconnection agreement, subject to a declaration to the utility and applicable building-code requirements. It remained in committee when the 2026 regular session adjourned.",
       "status": "failed",
       "introduced_date": "2026-02-02",
       "last_action": "Remained in the House Committee on Climate, Energy, and Environment when the 2026 regular session adjourned sine die.",
@@ -647,7 +878,14 @@
         {
           "title": "Oregon HB 4080 — Portable solar photovoltaic energy devices",
           "url": "https://olis.oregonlegislature.gov/liz/2026R1/Measures/Overview/HB4080",
-          "publisher": "Oregon Legislative Information System",
+          "publisher": "Oregon Legislative Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Oregon HB 4080 introduced text",
+          "url": "https://olis.oregonlegislature.gov/liz/2026R1/Downloads/MeasureDocument/HB4080/Introduced",
+          "publisher": "Oregon Legislative Assembly",
           "published_at": null,
           "source_type": "primary"
         },
@@ -660,53 +898,46 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "WY",
       "identifier": "HB0146",
-      "title": "Affordable electricity act of 2026",
-      "summary": "The bill would have created an exemption for qualifying small plug-in solar generation devices from utility interconnection agreements, utility preapproval, net-metering-related requirements, related fees, and additional equipment requirements. It also would have required National Electrical Code compliance, recognized testing-laboratory certification, and anti-islanding protection.",
+      "title": "Affordable Electricity Act of 2026",
+      "summary": "The failed bill would have created a plug-in-solar category and exempted qualifying devices from interconnection-agreement and net-metering-system requirements, subject to National Electrical Code compliance, recognized product certification, and anti-islanding requirements.",
       "status": "failed",
       "introduced_date": "2026-02-11",
-      "last_action": "Died in committee and was returned pursuant to House Rule 5-4.",
+      "last_action": "H:Died in Committee Returned Bill Pursuant to HR 5-4",
       "last_action_date": "2026-03-03",
       "effective_date": null,
       "official_url": "https://www.wyoleg.gov/2026/Introduced/HB0146.pdf",
       "sources": [
         {
-          "title": "HB0146, Affordable electricity act of 2026, introduced bill text",
+          "title": "HB0146, Affordable Electricity Act of 2026, Introduced Bill",
           "url": "https://www.wyoleg.gov/2026/Introduced/HB0146.pdf",
           "publisher": "Wyoming Legislature",
           "published_at": "2026-02-10",
           "source_type": "primary"
         },
         {
-          "title": "HB0146, Affordable electricity act of 2026, bill digest",
+          "title": "HB0146, Affordable Electricity Act of 2026, Bill Digest",
           "url": "https://wyoleg.gov/2026/Digest/HB0146.pdf",
           "publisher": "Wyoming Legislature",
           "published_at": "2026-02-09",
           "source_type": "primary"
-        },
-        {
-          "title": "Wyoming HB0146 legislative status",
-          "url": "https://legiscan.com/WY/bill/HB0146/2026",
-          "publisher": "LegiScan",
-          "published_at": null,
-          "source_type": "secondary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "WV",
       "identifier": "HB 5648",
-      "title": "Relating to the Regulation and Oversight of the Provision of Electrical Power to Consumers in This State",
-      "summary": "Would have defined portable solar generation devices and exempted qualifying systems of up to 1,200 watts from customer-generation or interconnection agreements and utility notice requirements.",
+      "title": "Relating to the regulation and oversight of the provision of electrical power to consumers in this State",
+      "summary": "Proposed defining portable solar generation devices and exempting them from interconnection agreements or notice to electric utilities, among broader utility-regulation provisions. It was not enacted.",
       "status": "failed",
       "introduced_date": "2026-02-17",
-      "last_action": "House motion to table the motion to discharge the bill from the Energy and Public Works Committee was adopted.",
+      "last_action": "House motion to table motion to discharge from committee adopted.",
       "last_action_date": "2026-03-02",
       "effective_date": null,
       "official_url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=5648&sessiontype=RS&year=2026",
@@ -727,143 +958,106 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "AK",
       "identifier": "HB 257",
       "title": "An Act relating to the regulation of residential solar energy generation and portable solar generation devices.",
-      "summary": "Would exempt qualifying portable solar devices of 1,200 watts or less from commission-adopted utility interconnection and net-metering requirements, while barring utility preapproval, fees, and extra equipment demands. The bill would permit simple utility registration before use.",
+      "summary": "Would exempt qualifying portable solar devices of 1,200 watts or less from commission interconnection and net-metering requirements. It would prohibit utility preapproval, related fees, and additional equipment demands, while allowing simple registration.",
       "status": "in_committee",
       "introduced_date": "2026-01-20",
       "last_action": "Heard and held in the House Special Committee on Energy.",
       "last_action_date": "2026-02-26",
       "effective_date": null,
-      "official_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20257",
+      "official_url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB257",
       "sources": [
         {
-          "title": "HB 257 bill detail",
-          "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB%20257",
+          "title": "HB 257 bill detail and action history",
+          "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=HB257",
           "publisher": "Alaska State Legislature",
           "published_at": "2026-01-20",
           "source_type": "primary"
         },
         {
           "title": "HB 257 introduced bill text",
-          "url": "https://www.akleg.gov/basis/get_documents.asp?docid=10249&session=34",
+          "url": "https://www.akleg.gov/basis/get_documents.asp?docid=9333&session=34",
           "publisher": "Alaska State Legislature",
           "published_at": "2026-01-20",
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "WA",
       "identifier": "SB 6050",
       "title": "Expanding the Use of Distributed Energy Resources",
-      "summary": "Proposed a portable-solar framework for qualifying systems connected through standard 120-volt outlets, including a 1,200-watt limit and exemptions from conventional interconnection agreements, but it did not pass.",
+      "summary": "Proposed requirements and exemptions for qualifying portable solar generation devices, including standard 120-volt outlet connection, safety certification, and a 1,200-watt limit. It did not become law.",
       "status": "failed",
       "introduced_date": "2026-01-09",
-      "last_action": "Placed on the Senate Rules Committee's X file after committee approval; no further legislative action occurred.",
+      "last_action": "Senate Rules \"X\" file.",
       "last_action_date": "2026-02-26",
       "effective_date": null,
-      "official_url": "https://app.leg.wa.gov/billsummary/?BillNumber=6050&Year=2025",
+      "official_url": "https://app.leg.wa.gov/billsummary?BillNumber=6050&Initiative=false&Year=2025",
       "sources": [
         {
           "title": "SB 6050, Expanding the Use of Distributed Energy Resources, Bill History",
-          "url": "https://app.leg.wa.gov/billsummary/?BillNumber=6050&Year=2025",
+          "url": "https://app.leg.wa.gov/billsummary?BillNumber=6050&Initiative=false&Year=2025",
           "publisher": "Washington State Legislature",
           "published_at": null,
           "source_type": "primary"
         },
         {
-          "title": "Substitute Senate Bill 6050",
-          "url": "https://app.leg.wa.gov/documents/billdocs/2025-26/Pdf/Bills/Senate%20Bills/6050-S.pdf",
+          "title": "Senate Bill Report on SB 6050 as Reported by Environment, Energy and Technology",
+          "url": "https://lawfilesext.leg.wa.gov/Biennium/2025-26/Htm/Bill%20Reports/Senate/6050%20SBR%20ENET%20OC%2026.htm",
           "publisher": "Washington State Legislature",
-          "published_at": "2026-02-02",
+          "published_at": "2026-01-30",
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "GA",
       "identifier": "HB 1304",
-      "title": "Public utilities; portable solar generation devices; provide",
-      "summary": "Would have created a portable solar generation device category and exempted devices below 1,200 watts from specified interconnection and operating requirements while barring certain utility preconditions.",
+      "title": "Portable solar generation devices; exempt electricity generation devices below 1,200 watts from certain requirements of interconnection and operation; provide for related matters",
+      "summary": "Would have created provisions for portable solar generation devices and exempted qualifying devices below 1,200 watts from specified interconnection and operation requirements. It did not advance beyond House second reading in the 2026 regular session.",
       "status": "failed",
-      "introduced_date": "2026-02-12",
-      "last_action": "House Second Readers.",
+      "introduced_date": "2026-02-17",
+      "last_action": "Read a second time in the House.",
       "last_action_date": "2026-02-18",
       "effective_date": null,
       "official_url": "https://www.legis.ga.gov/legislation/73191",
       "sources": [
-        {
-          "title": "HB 1304 first-reader record",
-          "url": "https://www.legis.ga.gov/api/document/docs/default-source/house-calendars/20252026/day-19-2026-combined.pdf?sfvrsn=ecad20f0_2",
-          "publisher": "Georgia General Assembly",
-          "published_at": "2026-02-17",
-          "source_type": "primary"
-        },
         {
           "title": "HB 1304",
           "url": "https://www.legis.ga.gov/legislation/73191",
           "publisher": "Georgia General Assembly",
           "published_at": null,
           "source_type": "primary"
-        }
-      ],
-      "history": [],
-      "last_verified": "2026-08-01"
-    },
-    {
-      "jurisdiction_code": "AZ",
-      "identifier": "HB 2843",
-      "title": "Portable solar power devices; requirements",
-      "summary": "Would have barred public power entities and public service corporations from requiring approval, fees, or additional equipment for qualifying portable solar devices, and would have preempted local permits, inspections, additional approvals, and restrictions for compliant devices. The measure did not pass.",
-      "status": "failed",
-      "introduced_date": "2026-01-26",
-      "last_action": "House Natural Resources, Energy and Water Committee discussed and held the bill.",
-      "last_action_date": "2026-02-17",
-      "effective_date": null,
-      "official_url": "https://apps.azleg.gov/BillStatus/BillOverview/84677",
-      "sources": [
-        {
-          "title": "HB 2843 bill text",
-          "url": "https://www.azleg.gov/legtext/57leg/2R/bills/HB2843P.htm",
-          "publisher": "Arizona State Legislature",
-          "published_at": null,
-          "source_type": "primary"
         },
         {
-          "title": "HB 2843 House Bill Summary",
-          "url": "https://www.azleg.gov/legtext/57leg/2R/summary/H.HB2843_021326_NREW.DOCX.htm",
-          "publisher": "Arizona House of Representatives",
-          "published_at": "2026-02-13",
-          "source_type": "primary"
-        },
-        {
-          "title": "HB 2843 bill-status record",
-          "url": "https://apps.azleg.gov/BillStatus/BillOverview/84677",
-          "publisher": "Arizona State Legislature",
-          "published_at": null,
+          "title": "2026 House Composite Status",
+          "url": "https://www.legis.ga.gov/api/document/docs/default-source/house-calendars/20252026/hcomposite42612ac8e34a442d93280800c8d7c187.pdf%3Fsfvrsn%3Da92b6e62_2",
+          "publisher": "Georgia General Assembly",
+          "published_at": "2026-02-18",
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "ID",
       "identifier": "H 612",
-      "title": "SOLAR -- Amends and adds to existing law to exempt portable solar generators from public utilities.",
-      "summary": "Would have defined portable solar generation devices up to 1,200 watts, exempted qualifying devices from interconnection and net-metering requirements, and barred electric-corporation approval, fees, and additional equipment requirements.",
+      "title": "SOLAR",
+      "summary": "Would have exempted qualifying portable solar generation devices from interconnection and net-metering requirements and prohibited electric corporations from requiring advance approval, fees, or additional equipment beyond integrated device equipment. It remained in House State Affairs and was not enacted.",
       "status": "failed",
       "introduced_date": "2026-02-10",
-      "last_action": "Reported printed and referred to House State Affairs.",
+      "last_action": "Reported printed and referred to the House State Affairs Committee.",
       "last_action_date": "2026-02-11",
       "effective_date": null,
       "official_url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/H0612/",
@@ -876,7 +1070,7 @@
           "source_type": "primary"
         },
         {
-          "title": "House Bill 612 text",
+          "title": "House Bill 612 Text",
           "url": "https://legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/legislation/H0612.pdf",
           "publisher": "Idaho Legislature",
           "published_at": "2026-02-10",
@@ -884,53 +1078,113 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "MD",
       "identifier": "SB 341",
       "title": "Public Utilities – Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
-      "summary": "Would have authorized residential portable solar systems that connect through a standard electrical outlet, are limited to 1,200 watts, and are certified by UL or an equivalent nationally recognized testing laboratory. It would have barred electric-company preapproval, related fees, and additional controls beyond integrated equipment.",
+      "summary": "Would have authorized the purchase, installation, and use of portable solar energy generating systems and proposed changes intended to reduce ordinary interconnection barriers for those systems.",
       "status": "failed",
       "introduced_date": "2026-01-23",
-      "last_action": "Hearing scheduled before the Senate Education, Energy, and the Environment Committee; no later legislative action was recorded before sine die.",
+      "last_action": "Hearing scheduled for February 19, 2026; no further favorable action before sine die.",
       "last_action_date": "2026-02-09",
       "effective_date": null,
       "official_url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0341",
       "sources": [
         {
-          "title": "SB 341 First Reader",
-          "url": "https://mgaleg.maryland.gov/2026RS/bills/sb/sb0341f.pdf",
-          "publisher": "Maryland General Assembly",
-          "published_at": "2026-01-23",
-          "source_type": "primary"
-        },
-        {
-          "title": "SB 341 legislative status",
+          "title": "Senate Bill 341: Public Utilities – Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
           "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0341",
           "publisher": "Maryland General Assembly",
-          "published_at": null,
+          "published_at": "2026-01-23",
           "source_type": "primary"
         },
         {
           "title": "2026 Dates of Interest",
           "url": "https://mgaleg.maryland.gov/Pubs/Other/2026rs-Session-dates.pdf",
           "publisher": "Maryland General Assembly",
+          "published_at": "2026-01-19",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "MA",
+      "identifier": "HD 5554",
+      "title": "An Act addressing energy costs, transparency, and sustainability",
+      "summary": "Would define a qualifying portable solar generation device and exempt it from statutory interconnection, interconnection-agreement, and net-metering requirements. It would bar electric-company approval requirements, fees, and extra controls beyond integrated equipment.",
+      "status": "in_committee",
+      "introduced_date": "2026-01-13",
+      "last_action": "Reported, referred to the committee on Joint Rules, rules suspended, and referred to the Joint Committee on Telecommunications, Utilities and Energy.",
+      "last_action_date": "2026-02-02",
+      "effective_date": null,
+      "official_url": "https://malegislature.gov/Bills/194/HD5554",
+      "sources": [
+        {
+          "title": "Bill HD.5554",
+          "url": "https://malegislature.gov/Bills/194/HD5554",
+          "publisher": "Massachusetts General Court",
+          "published_at": "2026-01-13",
+          "source_type": "primary"
+        },
+        {
+          "title": "HD.5554 bill text",
+          "url": "https://malegislature.gov/Bills/194/HD5554/House/Bill/Text",
+          "publisher": "Massachusetts General Court",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [
+        {
+          "from": "introduced",
+          "to": "in_committee",
+          "changed_at": "2026-08-02T13:46:46+00:00",
+          "last_action": "Reported, referred to the committee on Joint Rules, rules suspended, and referred to the Joint Committee on Telecommunications, Utilities and Energy."
+        }
+      ],
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "AZ",
+      "identifier": "HB 2843",
+      "title": "portable solar power devices; requirements",
+      "summary": "Would have prohibited public power entities and public service corporations from requiring approval, a fee, or extra controls for qualifying portable solar devices, and would have limited local permitting restrictions. It did not become law.",
+      "status": "failed",
+      "introduced_date": "2026-01-26",
+      "last_action": "Did not advance from the House Natural Resources, Energy & Water Committee.",
+      "last_action_date": null,
+      "effective_date": null,
+      "official_url": "https://apps.azleg.gov/BillStatus/BillOverview/84677",
+      "sources": [
+        {
+          "title": "HB 2843 introduced bill text",
+          "url": "https://www.azleg.gov/legtext/57leg/2R/bills/HB2843P.htm",
+          "publisher": "Arizona State Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 2843 bill-status record",
+          "url": "https://apps.azleg.gov/BillStatus/BillOverview/84677",
+          "publisher": "Arizona State Legislature",
           "published_at": null,
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "NM",
       "identifier": "SB 157",
       "title": "Use of Portable Solar Generation Devices",
-      "summary": "Would have authorized portable solar generation devices up to 1,920 watts, exempted them from interconnection and net-metering requirements, prohibited utility approval and fee requirements, and required nationally recognized testing-laboratory certification and electrical-code compliance. The bill died in the 2026 regular session.",
+      "summary": "Would have created a statewide framework for portable solar generation devices up to 1,920 watts, including exemption from interconnection and net-metering requirements for qualifying devices. The bill died in committee.",
       "status": "failed",
       "introduced_date": "2026-01-26",
-      "last_action": "Action postponed indefinitely after referral to Senate Conservation Committee, Senate Judiciary Committee, and Senate Tax, Business and Transportation Committee.",
+      "last_action": "Sent to Senate Conservation Committee and postponed indefinitely.",
       "last_action_date": "2026-01-26",
       "effective_date": null,
       "official_url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=S&legno=157&legtype=B&year=26",
@@ -943,7 +1197,7 @@
           "source_type": "primary"
         },
         {
-          "title": "Legislative Finance Committee analysis of SB 157",
+          "title": "Legislative Finance Committee Analysis of SB 157",
           "url": "https://www.nmlegis.gov/sessions/26%20Regular/AgencyAnalysis/SB0157_430.pdf",
           "publisher": "New Mexico Legislative Finance Committee",
           "published_at": null,
@@ -951,20 +1205,27 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "IN",
       "identifier": "SB 74",
       "title": "Plug-in home solar units",
-      "summary": "Would have exempted qualifying plug-in home solar electricity from Indiana distributed-generation law and barred electricity suppliers from requiring prior approval, fees, modifications, or added equipment; it also would have required outage-disconnection functionality.",
+      "summary": "Would have exempted qualifying plug-in home solar units from the ordinary distributed-generation and customer-generator interconnection framework, while imposing size and safety requirements and limiting utility approval, fee, and equipment demands.",
       "status": "failed",
       "introduced_date": "2025-12-08",
-      "last_action": "Inactive; the bill did not receive a committee hearing.",
+      "last_action": "Senator Walker added as coauthor; bill remained inactive.",
       "last_action_date": "2026-01-22",
       "effective_date": null,
-      "official_url": "https://iga.in.gov/legislative/2026/bills/senate/74/details",
+      "official_url": "https://iga.in.gov/legislative/2026/bills/senate/74",
       "sources": [
+        {
+          "title": "SB 74, Plug-in home solar units",
+          "url": "https://iga.in.gov/legislative/2026/bills/senate/74",
+          "publisher": "Indiana General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
         {
           "title": "Indiana General Assembly 2026 bills list",
           "url": "https://iga.in.gov/legislative/counties",
@@ -973,74 +1234,51 @@
           "source_type": "primary"
         },
         {
-          "title": "Indiana Electric Cooperatives 2026 legislative-session report",
-          "url": "https://www.indianaec.org/2026/03/19/one-voice-strong-connections-meaningful-outcomes-from-legislative-session/",
-          "publisher": "Indiana Electric Cooperatives",
-          "published_at": "2026-03-19",
+          "title": "Bill tracking in Indiana - SB 74",
+          "url": "https://fastdemocracy.com/bill-search/in/2026/bills/INB00014793/",
+          "publisher": "FastDemocracy",
+          "published_at": null,
           "source_type": "secondary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "MD",
       "identifier": "HB 345",
       "title": "Public Utilities – Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
-      "summary": "Cross-filed companion to SB 341. It would have authorized qualifying residential portable solar systems connected through standard electrical outlets and restricted utility approval, fee, and added-control requirements.",
+      "summary": "Would have authorized the purchase, installation, and use of portable solar energy generating systems and proposed changes intended to reduce ordinary interconnection barriers for those systems.",
       "status": "failed",
       "introduced_date": "2026-01-19",
-      "last_action": "Hearing scheduled before the House Environment and Transportation Committee; no later legislative action was recorded before sine die.",
+      "last_action": "Hearing scheduled for February 10, 2026; no further favorable action before sine die.",
       "last_action_date": "2026-01-22",
       "effective_date": null,
       "official_url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0345?ys=2026RS",
       "sources": [
         {
-          "title": "HB 345 legislative status",
+          "title": "House Bill 345: Public Utilities – Solar Energy Generating Systems and Solar Renewable Energy Credits (Affordable Solar Act)",
           "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0345?ys=2026RS",
           "publisher": "Maryland General Assembly",
-          "published_at": null,
+          "published_at": "2026-01-19",
           "source_type": "primary"
         },
         {
           "title": "2026 Dates of Interest",
           "url": "https://mgaleg.maryland.gov/Pubs/Other/2026rs-Session-dates.pdf",
           "publisher": "Maryland General Assembly",
-          "published_at": null,
+          "published_at": "2026-01-19",
           "source_type": "primary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
-    },
-    {
-      "jurisdiction_code": "MA",
-      "identifier": "HD 5554",
-      "title": "An Act addressing energy costs, transparency, and sustainability",
-      "summary": "Would define a qualifying portable solar generation device and exempt it from statutory interconnection requirements, interconnection agreements, and net metering. It would also prohibit electric-company approval requirements, fees, and extra controls beyond integrated equipment for qualifying devices.",
-      "status": "introduced",
-      "introduced_date": "2026-01-13",
-      "last_action": "Filed as a joint petition and referred to the Joint Committee on Telecommunications, Utilities and Energy.",
-      "last_action_date": null,
-      "effective_date": null,
-      "official_url": "https://malegislature.gov/Bills/194/HD5554.Html",
-      "sources": [
-        {
-          "title": "Bill HD.5554, An Act addressing energy costs, transparency, and sustainability",
-          "url": "https://malegislature.gov/Bills/194/HD5554.Html",
-          "publisher": "Massachusetts General Court",
-          "published_at": "2026-01-13",
-          "source_type": "primary"
-        }
-      ],
-      "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "SC",
       "identifier": "H. 4579",
       "title": "Balcony Solar Panels",
-      "summary": "Would prohibit state and local restrictions on balcony solar panels and limit restrictions in leases, deeds, covenants, and homeowners-association documents, subject to reasonable HOA design accommodations.",
+      "summary": "Would prevent the state, political subdivisions, and many private housing restrictions from prohibiting balcony-solar-panel installation, but does not expressly create a plug-in receptacle interconnection exemption.",
       "status": "in_committee",
       "introduced_date": "2026-01-13",
       "last_action": "Referred to the House Committee on Labor, Commerce and Industry.",
@@ -1057,20 +1295,27 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "IN",
       "identifier": "HB 1084",
       "title": "Plug-in solar power systems",
-      "summary": "Would have defined a portable plug-in solar system up to 1,200 watts, exempted it from Indiana distributed-generation law and IURC customer-generator interconnection rules, and barred utility approval, fees, and added-control requirements for qualifying systems.",
+      "summary": "Would have defined a qualifying movable plug-in solar system of no more than 1,200 watts, exempted it from Indiana distributed-generation and customer-generator interconnection requirements, and prohibited utility approval, fees, and extra equipment demands for compliant systems.",
       "status": "failed",
       "introduced_date": "2026-01-05",
-      "last_action": "Inactive; the bill did not receive a committee hearing.",
+      "last_action": "Representative Shonkwiler added as coauthor; bill remained inactive.",
       "last_action_date": "2026-01-08",
       "effective_date": null,
-      "official_url": "https://iga.in.gov/legislative/2026/bills/house/1084/details",
+      "official_url": "https://iga.in.gov/legislative/2026/bills/house/1084",
       "sources": [
+        {
+          "title": "HB 1084, Plug-in solar power systems",
+          "url": "https://iga.in.gov/legislative/2026/bills/house/1084",
+          "publisher": "Indiana General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
         {
           "title": "Indiana General Assembly 2026 bills list",
           "url": "https://iga.in.gov/legislative/counties",
@@ -1079,21 +1324,21 @@
           "source_type": "primary"
         },
         {
-          "title": "Indiana Electric Cooperatives 2026 legislative-session report",
-          "url": "https://www.indianaec.org/2026/03/19/one-voice-strong-connections-meaningful-outcomes-from-legislative-session/",
-          "publisher": "Indiana Electric Cooperatives",
-          "published_at": "2026-03-19",
+          "title": "HB 1084 Fiscal Impact Statement",
+          "url": "https://legiscan.com/IN/supplement/HB1084/id/629222/Indiana-2026-HB1084-Fiscal_Note_1_Introduced.pdf",
+          "publisher": "Indiana Legislative Services Agency",
+          "published_at": "2025-12-04",
           "source_type": "secondary"
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "PA",
       "identifier": "HB 1971",
       "title": "Portable solar generation systems",
-      "summary": "Would authorize qualifying certified portable solar systems up to 1,200 watts to connect through a standard electrical outlet without utility interconnection applications, agreements, approval, inspection, registration, notification, or related fees; it would not provide net-metering eligibility or export compensation.",
+      "summary": "Would exempt certified portable systems of up to 1,200 watts that connect through standard electrical outlets from utility interconnection applications, agreements, review, approval, inspection, notification, registration, and related fees; it would not provide net-metering eligibility or export compensation.",
       "status": "in_committee",
       "introduced_date": "2025-10-27",
       "last_action": "Referred to the House Energy Committee.",
@@ -1117,19 +1362,19 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     },
     {
       "jurisdiction_code": "UT",
       "identifier": "HB 340",
       "title": "Solar Power Amendments",
-      "summary": "Created Utah's portable solar generation device category, allowing qualifying moveable systems of up to 1,200 watts to connect through a standard 120-volt outlet without a utility interconnection agreement or prior utility approval.",
+      "summary": "Created Utah's portable solar generation device category and exempted qualifying moveable, outlet-connected devices from statutory interconnection requirements and interconnection-agreement requirements.",
       "status": "effective",
       "introduced_date": "2025-01-28",
-      "last_action": "Enacted as Chapter 250; effective May 7, 2025.",
-      "last_action_date": "2025-05-07",
+      "last_action": "Governor signed in Lieutenant Governor's office for filing.",
+      "last_action_date": "2025-03-25",
       "effective_date": "2025-05-07",
-      "official_url": "https://le.utah.gov/Session/2025/bills/static/HB0340.html",
+      "official_url": "https://le.utah.gov/~2025/bills/static/HB0340.html",
       "sources": [
         {
           "title": "H.B. 340, Solar Power Amendments, Enrolled Copy",
@@ -1147,7 +1392,7 @@
         }
       ],
       "history": [],
-      "last_verified": "2026-08-01"
+      "last_verified": "2026-08-02"
     }
   ]
 }
