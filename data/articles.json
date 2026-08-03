@@ -1,7 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-02T13:54:48+00:00",
+  "generated_at": "2026-08-03T14:11:01+00:00",
   "articles": [
+    {
+      "title": "UK supermarkets to sell plug-in solar panels for £500. But there’s a catch - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkxsSnZMNzFQYkt6a3ZjWG5vdkFZMlVaTEljU0pGcnMxNmw2NHY2R0tRWWk0ZktvS2JlcE5xYWZKTWl5M3lmTG1YZ3FNT2p2OGVBZGZfWlBCMEVkb0tnWncxQ2ZKV0hTR2JVazJ6Q2puUkhTUFFXMkhWNDBSTHc0SUltelJGTHN4aEVqbGZ5WjBkZFdDRldfUm1QRWp5VlJrZDUxZkt0eHRxMGM?oc=5",
+      "publisher": "The Independent",
+      "published_at": "2026-08-02",
+      "category": "explainer",
+      "summary": "The article explains the expected retail availability, approximate pricing, and practical limitations of UK plug-in solar kits following the country's regulatory change.",
+      "why_it_matters": "It offers consumer-oriented context on what a regulated balcony-solar market may look like, including the difference between a product being sold and its suitability for every household.",
+      "consumer_takeaway": "U.S. shoppers should not assume that UK retail products or rules apply locally and should verify U.S. electrical-code, utility, landlord, and product-certification requirements before buying a plug-in system.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "other",
+        "jurisdiction_codes": [
+          "GB"
+        ]
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-03"
+    },
     {
       "title": "Plug-In Solar Panels Are Starting to Sprout in U.S. Backyards - The New York Times",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXl4LXpTdTVzLUJPMWtlMnlYUTN1MUhjUEstcXlCbDI3M0o2MnJrZmhuZ2lRRmVJNENQSVM3S2phSnE1TzVxdEUyaTQ4Nl9XU0lQc0tydURkOWRoTGNMLXdUYV80c1NuRkdRbXh3VTFnbzVIdHYzT3FUSHJWd1Y1LVZzMmU0eTJjMVhPWVNSU1hHMEk?oc=5",
@@ -54,6 +73,25 @@
       },
       "source_quality": "established_reporting",
       "first_seen": "2026-08-01"
+    },
+    {
+      "title": "Balcony solar panels are not even close to taking off in America, but the UK just legalized them so renters can plug clean energy straight into their walls for the first time - Energies Media",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zMVJVVWEtaVJDVmJwZGJwVGNzZWhYcVJ3RlVDbW9mS1d5Sy1QRkF3T3pXS242cmFhVW1jdVlGaF9JOGVMdmlLWmI3VGxrQmtsS25jNzY2eW5DQUY1c3JYNmVuZnlzMkVKSVVXeTJnV2xydlhm?oc=5",
+      "publisher": "Energies Media",
+      "published_at": "2026-07-31",
+      "category": "legislation",
+      "summary": "The article covers the United Kingdom's new framework for compliant plug-in solar systems, which is scheduled to take effect on August 27, 2026.",
+      "why_it_matters": "The UK action is a substantive international policy comparison for U.S. readers because it creates a national pathway for low-power, receptacle-connected solar products.",
+      "consumer_takeaway": "This is not a change in U.S. law, but it shows how product standards and statewide-or-national rules can make plug-in solar more accessible to renters and apartment residents.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "other",
+        "jurisdiction_codes": [
+          "GB"
+        ]
+      },
+      "source_quality": "independent",
+      "first_seen": "2026-08-03"
     },
     {
       "title": "A plug-in solar solution that utilities and lawmakers can agree on - Utility Dive",

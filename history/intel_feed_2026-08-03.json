@@ -1,0 +1,740 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-03T14:11:01+00:00",
+  "title": "Balcony Solar Beat",
+  "summary": "Consumer-focused tracking of U.S. plug-in solar legality, products, and practical learning resources.",
+  "jurisdiction_counts": {
+    "illegal": 0,
+    "under_consideration": 19,
+    "unknown": 34,
+    "legal": 3
+  },
+  "changes": [],
+  "active_legislation": [
+    {
+      "jurisdiction_code": "PR",
+      "identifier": "NEPR-MI-2019-0009",
+      "title": "Interconnection Regulations",
+      "summary": "The Energy Bureau’s continuing rulemaking addresses distributed-generation and microgrid interconnection requirements. The proceeding has considered streamlined pathways and meter-socket adapters, but the available record does not clearly propose or authorize ordinary branch-circuit-receptacle plug-in photovoltaic systems.",
+      "status": "study_or_rulemaking",
+      "introduced_date": "2019-05-20",
+      "last_action": "Joint Motion Regarding the Sequencing of Approval of the Technical Interconnection Requirements",
+      "last_action_date": "2026-07-27",
+      "effective_date": null,
+      "official_url": "https://energia.pr.gov/numero_orden/nepr-mi-2019-0009/",
+      "sources": [
+        {
+          "title": "NEPR-MI-2019-0009: Interconnection Regulations",
+          "url": "https://energia.pr.gov/numero_orden/nepr-mi-2019-0009/",
+          "publisher": "Puerto Rico Energy Bureau",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Resolution and Order: Revised Preliminary Draft of Proposed Regulation and Request for Comments",
+          "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/04/20260427-MI20190009-MI20180008-Resolution-and-Order.pdf",
+          "publisher": "Puerto Rico Energy Bureau",
+          "published_at": "2026-04-27",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-02"
+    },
+    {
+      "jurisdiction_code": "PR",
+      "identifier": "NEPR-MI-2019-0009 and NEPR-MI-2018-0008",
+      "title": "Interconnection Regulations / Regulation on the Interconnection of Microgrids",
+      "summary": "The Energy Bureau is developing a replacement regulation for distributed-generation, community-solar, and microgrid interconnection. The revised preliminary draft retains application or simplified-notification processes and does not clearly authorize residential PV systems to connect through an ordinary branch-circuit receptacle without conventional interconnection arrangements.",
+      "status": "study_or_rulemaking",
+      "introduced_date": "2019-05-20",
+      "last_action": "Resolution and Order issued a revised preliminary draft of the proposed regulation and requested comments.",
+      "last_action_date": "2026-07-13",
+      "effective_date": null,
+      "official_url": "https://energia.pr.gov/numero_orden/nepr-mi-2019-0009/",
+      "sources": [
+        {
+          "title": "NEPR-MI-2019-0009: Interconnection Regulations",
+          "url": "https://energia.pr.gov/numero_orden/nepr-mi-2019-0009/",
+          "publisher": "Puerto Rico Energy Bureau",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Resolution and Order: Revised Preliminary Draft of Proposed Regulation and Request for Comments",
+          "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/07/20260713-MI20190009-20180008-Resolution-and-Order-1.pdf",
+          "publisher": "Puerto Rico Energy Bureau",
+          "published_at": "2026-07-13",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "NJ",
+      "identifier": "S2368 / A4836",
+      "title": "Garden State Balcony Solar Act",
+      "summary": "Would exempt qualifying portable solar generation devices from interconnection and net-metering requirements, restrict utility preapproval and equipment demands, and establish related consumer, property, and construction-code rules.",
+      "status": "passed_legislature",
+      "introduced_date": "2026-01-13",
+      "last_action": "Passed the Senate on concurrence after Assembly passage; passed both houses.",
+      "last_action_date": "2026-06-30",
+      "effective_date": null,
+      "official_url": "https://njleg.state.nj.us/bill-search/2026/S2368",
+      "sources": [
+        {
+          "title": "S2368 Bill Status",
+          "url": "https://njleg.state.nj.us/bill-search/2026/S2368",
+          "publisher": "New Jersey Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "S2368 2R Assembly Budget Committee Statement",
+          "url": "https://pub.njleg.state.nj.us/Bills/2026/S2500/2368_S4.HTM",
+          "publisher": "New Jersey Legislature",
+          "published_at": "2026-06-28",
+          "source_type": "primary"
+        }
+      ],
+      "history": [
+        {
+          "from": "in_committee",
+          "to": "passed_legislature",
+          "changed_at": "2026-08-02T13:48:27+00:00",
+          "last_action": "Passed the Senate on concurrence after Assembly passage; passed both houses."
+        }
+      ],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "CA",
+      "identifier": "SB 868",
+      "title": "Electricity: portable solar generation devices.",
+      "summary": "Would exempt qualifying portable solar generation devices from state, commission, investor-owned-utility, and publicly owned utility interconnection requirements, including interconnection agreements. Utilities could require simple online notification but not approval.",
+      "status": "in_committee",
+      "introduced_date": "2026-01-05",
+      "last_action": "July 1 hearing postponed by committee; bill remains in Assembly Appropriations, with a hearing scheduled for August 5, 2026.",
+      "last_action_date": "2026-06-29",
+      "effective_date": null,
+      "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB868",
+      "sources": [
+        {
+          "title": "SB 868 bill text, as amended June 15, 2026",
+          "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": "2026-06-15",
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 868 bill history",
+          "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260SB868",
+          "publisher": "California Legislative Information",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "CA",
+      "identifier": "AB 2612",
+      "title": "Building standards: qualified plug-in photovoltaic systems.",
+      "summary": "Would direct development of future building-energy standards for electrical-circuit features that enable qualified plug-in photovoltaic systems in newly constructed residential and nonresidential buildings. It would not itself waive present utility interconnection requirements.",
+      "status": "passed_one_chamber",
+      "introduced_date": "2026-02-20",
+      "last_action": "Read second time and amended; re-referred to Senate Appropriations.",
+      "last_action_date": "2026-06-29",
+      "effective_date": null,
+      "official_url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB2612",
+      "sources": [
+        {
+          "title": "AB 2612 bill text, as amended June 29, 2026",
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2612",
+          "publisher": "California Legislative Information",
+          "published_at": "2026-06-29",
+          "source_type": "primary"
+        },
+        {
+          "title": "AB 2612 bill history",
+          "url": "https://leginfo.legislature.ca.gov/faces/billHistoryClient.xhtml?bill_id=202520260AB2612",
+          "publisher": "California Legislative Information",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "DE",
+      "identifier": "SR 21",
+      "title": "REQUESTING THE DELAWARE SUSTAINABLE ENERGY UTILITY TO ENGAGE IN A STUDY AND ISSUE A REPORT ASSESSING THE SAFETY AND UTILITY OF PORTABLE SOLAR GENERATION DEVICES.",
+      "summary": "Requests that the Delaware Sustainable Energy Utility study balcony and plug-in solar with DNREC and Delaware public electric utilities and report findings and recommendations by January 26, 2027. It does not authorize plug-in solar installations.",
+      "status": "study_or_rulemaking",
+      "introduced_date": "2026-06-04",
+      "last_action": "Passed Senate.",
+      "last_action_date": "2026-06-24",
+      "effective_date": null,
+      "official_url": "https://legis.delaware.gov/BillDetail/143437",
+      "sources": [
+        {
+          "title": "Senate Resolution 21",
+          "url": "https://legis.delaware.gov/BillDetail/143437",
+          "publisher": "Delaware General Assembly",
+          "published_at": "2026-06-04",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "RI",
+      "identifier": "H 7269",
+      "title": "An Act Relating to Public Utilities and Carriers — Net Metering — Portable Solar Generation Devices",
+      "summary": "Would exempt qualifying portable solar devices of up to 1,200 watts from specified utility interconnection requirements and net metering, provided they meet electrical-safety, listing, and outage-protection requirements.",
+      "status": "passed_one_chamber",
+      "introduced_date": "2026-01-23",
+      "last_action": "Passed the House and referred to the Senate Committee on Environment and Agriculture.",
+      "last_action_date": "2026-06-09",
+      "effective_date": null,
+      "official_url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7269.htm",
+      "sources": [
+        {
+          "title": "Rhode Island H 7269 Substitute A",
+          "url": "https://webserver.rilegislature.gov/BillText26/HouseText26/H7269A.pdf",
+          "publisher": "Rhode Island General Assembly",
+          "published_at": "2026-06-09",
+          "source_type": "primary"
+        },
+        {
+          "title": "Rhode Island House vote on H 7269 Substitute A",
+          "url": "https://webserver.rilegislature.gov/HVotes/votereport.asp?id=22882",
+          "publisher": "Rhode Island House of Representatives",
+          "published_at": "2026-06-09",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "NY",
+      "identifier": "S8512C / A9111C",
+      "title": "Solar Up Now New York Act",
+      "summary": "Would create a portable plug-in solar category, exempt qualifying systems from mandatory interconnection and net-metering requirements, and bar utility preapproval, related fees, and extra equipment requirements. The measure sets a 1,200-watt aggregate continuous AC inverter limit and product-listing, code, manufacturer-instruction, and outage-protection requirements.",
+      "status": "passed_legislature",
+      "introduced_date": "2025-09-24",
+      "last_action": "Passed the Assembly and Senate and was delivered to the Governor.",
+      "last_action_date": "2026-05-28",
+      "effective_date": null,
+      "official_url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+      "sources": [
+        {
+          "title": "A9111C: Relates to portable solar generation devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-12-12",
+          "source_type": "primary"
+        },
+        {
+          "title": "S8512C: Relates to portable solar generation devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S8512/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-09-24",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-01"
+    },
+    {
+      "jurisdiction_code": "NY",
+      "identifier": "A9111C / S8512C",
+      "title": "Solar Up Now New York Act",
+      "summary": "Would establish a statewide framework for qualifying plug-in photovoltaic systems of up to 1,200 watts AC, exempt them from interconnection and net-metering requirements unless voluntarily chosen, require simple post-installation utility notification, and set product and safety conditions.",
+      "status": "passed_legislature",
+      "introduced_date": "2025-09-26",
+      "last_action": "Passed the Senate and returned to the Assembly after Assembly passage.",
+      "last_action_date": "2026-05-28",
+      "effective_date": null,
+      "official_url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+      "sources": [
+        {
+          "title": "A9111: Relates to Portable Solar Generation Devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A9111/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-09-26",
+          "source_type": "primary"
+        },
+        {
+          "title": "S8512: Relates to Portable Solar Generation Devices",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S8512/amendment/C",
+          "publisher": "New York State Senate",
+          "published_at": "2025-09-24",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "IL",
+      "identifier": "SB 3104",
+      "title": "PLUG-IN SOLAR ENERGY SYSTEMS",
+      "summary": "Would establish a plug-in solar energy system category and allow eligible customers to use qualifying systems without being required to follow specified ordinary net-electricity-metering interconnection requirements. Systems not interconnected consistently with applicable Illinois Commerce Commission rules would not qualify for net metering or distributed-generation rebates.",
+      "status": "in_committee",
+      "introduced_date": "2026-01-29",
+      "last_action": "Rule 3-9(a) / Re-referred to Assignments.",
+      "last_action_date": "2026-05-22",
+      "effective_date": null,
+      "official_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GA=104&GAID=18&SessionID=114",
+      "sources": [
+        {
+          "title": "SB 3104 Bill Status",
+          "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3104&DocTypeID=SB&GA=104&GAID=18&SessionID=114",
+          "publisher": "Illinois General Assembly",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "SB 3104 Full Text",
+          "url": "https://www.ilga.gov/Legislation/BillStatus/FullText?DocNum=3104&DocTypeID=SB&GAID=18&LegId=165712&SessionID=114",
+          "publisher": "Illinois General Assembly",
+          "published_at": "2026-01-29",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "NC",
+      "identifier": "HB 1129",
+      "title": "Balcony Solar",
+      "summary": "Would authorize qualifying portable solar energy generation devices of up to 1.2 kilowatts to connect through standard 120-volt outlets without a utility interconnection agreement or advance utility approval, subject to safety certification and customer notification.",
+      "status": "in_committee",
+      "introduced_date": "2026-04-29",
+      "last_action": "Referred to the House Rules, Calendar, and Operations Committee.",
+      "last_action_date": "2026-04-30",
+      "effective_date": null,
+      "official_url": "https://www.ncleg.gov/BillLookUp/2025/H1129",
+      "sources": [
+        {
+          "title": "House Bill 1129: Balcony Solar",
+          "url": "https://www.ncleg.gov/BillLookUp/2025/H1129",
+          "publisher": "North Carolina General Assembly",
+          "published_at": "2026-04-29",
+          "source_type": "primary"
+        },
+        {
+          "title": "HB 1129, Edition 1: Balcony Solar",
+          "url": "https://www.ncleg.gov/Sessions/2025/Bills/House/HTML/H1129v1.html",
+          "publisher": "North Carolina General Assembly",
+          "published_at": "2026-04-30",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "NM",
+      "identifier": "Water and Natural Resources Committee 2026 Work Plan",
+      "title": "2026 Approved Work Plan and Meeting Schedule for the Water and Natural Resources Committee",
+      "summary": "Establishes an interim legislative study agenda that includes residential permitting, utility net metering, and new plug-in and balcony-solar alternatives. The plan itself does not authorize consumer plug-in photovoltaic systems.",
+      "status": "study_or_rulemaking",
+      "introduced_date": "2026-04-17",
+      "last_action": "The approved work plan identifies plug-in and balcony-solar alternatives as an energy-study topic.",
+      "last_action_date": null,
+      "effective_date": null,
+      "official_url": "https://www.nmlegis.gov/Publications/Work_Plans/WNRworkplan26.pdf",
+      "sources": [
+        {
+          "title": "2026 Approved Work Plan and Meeting Schedule for the Water and Natural Resources Committee",
+          "url": "https://www.nmlegis.gov/Publications/Work_Plans/WNRworkplan26.pdf",
+          "publisher": "New Mexico Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-01"
+    },
+    {
+      "jurisdiction_code": "OK",
+      "identifier": "HB 4060",
+      "title": "Plug-In Solar Power Amendments Act",
+      "summary": "Would authorize qualifying residential portable solar devices of up to 1,200 watts to connect through a grounded 120-volt outlet without being treated as an interconnection, while excluding them from net metering and exported-electricity compensation.",
+      "status": "passed_one_chamber",
+      "introduced_date": "2026-02-02",
+      "last_action": "Representative Dollens was added as a House coauthor after the bill had been referred to the Senate Energy Committee.",
+      "last_action_date": "2026-04-16",
+      "effective_date": null,
+      "official_url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&Session=2600",
+      "sources": [
+        {
+          "title": "Oklahoma HB 4060 bill information and history",
+          "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB4060&Session=2600",
+          "publisher": "Oklahoma Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Oklahoma HB 4060 engrossed House text",
+          "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENGR/hB/HB4060%20ENGR.PDF",
+          "publisher": "Oklahoma Legislature",
+          "published_at": "2026-03-25",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "MI",
+      "identifier": "HB 5764",
+      "title": "Energy: alternative sources; regulations regarding small portable solar generation devices; provide for.",
+      "summary": "Would allow a customer to use a qualifying plug-in photovoltaic system and exempt it from Part 5 distributed-generation and interconnection requirements. The bill would require post-installation notice to the utility and would apply a 1,200-watt, standard-120-volt-outlet, anti-islanding, code-compliance, and certification framework.",
+      "status": "in_committee",
+      "introduced_date": "2026-03-19",
+      "last_action": "Bill electronically reproduced.",
+      "last_action_date": "2026-04-14",
+      "effective_date": null,
+      "official_url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5764",
+      "sources": [
+        {
+          "title": "House Bill 5764, introduced bill text",
+          "url": "https://legislature.mi.gov/documents/2025-2026/billintroduced/House/htm/2026-HIB-5764.htm",
+          "publisher": "Michigan Legislature",
+          "published_at": "2026-03-19",
+          "source_type": "primary"
+        },
+        {
+          "title": "House Bill 5764 bill page",
+          "url": "https://legislature.mi.gov/Bills/Bill?ObjectName=2026-HB-5764",
+          "publisher": "Michigan Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "IL",
+      "identifier": "HB 4524",
+      "title": "PLUG-IN SOLAR ENERGY SYSTEMS",
+      "summary": "Would establish a broader plug-in-solar framework, including a 1,200-watt outlet-export limit, nationally recognized testing-laboratory certification, exemptions from specified interconnection requirements, no net-metering or distributed-generation-rebate eligibility, and protections against certain landlord and association restrictions.",
+      "status": "in_committee",
+      "introduced_date": "2026-01-21",
+      "last_action": "Rule 19(a) / Re-referred to Rules Committee.",
+      "last_action_date": "2026-03-27",
+      "effective_date": null,
+      "official_url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4524&DocTypeID=HB&GAID=18&LegId=165349&SessionID=114",
+      "sources": [
+        {
+          "title": "HB 4524 Bill Status",
+          "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4524&DocTypeID=HB&GAID=18&LegId=165349&SessionID=114",
+          "publisher": "Illinois General Assembly",
+          "published_at": "2026-01-21",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "DC",
+      "identifier": "B26-0602",
+      "title": "Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+      "summary": "Would establish a distinct statutory pathway for portable solar generation devices, including treatment separate from ordinary interconnection and net-metering requirements.",
+      "status": "in_committee",
+      "introduced_date": "2026-02-24",
+      "last_action": "Public hearing held by the Committee on Transportation and the Environment.",
+      "last_action_date": "2026-03-26",
+      "effective_date": null,
+      "official_url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+      "sources": [
+        {
+          "title": "B26-0602: Guiding Renewable Interconnection and Distribution (GRID) Amendment Act of 2026",
+          "url": "https://lims.dccouncil.gov/Legislation/B26-0602",
+          "publisher": "Council of the District of Columbia",
+          "published_at": "2026-02-24",
+          "source_type": "primary"
+        },
+        {
+          "title": "B26-0602 Introduced Bill Text",
+          "url": "https://lims.dccouncil.gov/downloads/LIMS/61310/Introduction/B26-0602-Introduction.pdf",
+          "publisher": "Council of the District of Columbia",
+          "published_at": "2026-02-24",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "DE",
+      "identifier": "SB 270",
+      "title": "AN ACT TO AMEND TITLE 26 OF THE DELAWARE CODE RELATING TO PORTABLE SOLAR GENERATION DEVICES.",
+      "summary": "Would exempt qualifying portable solar generation devices from Title 26 interconnection requirements unless the customer intends to use net metering. The proposal includes an 800-watts-per-meter limit, a standard 120-volt outlet connection requirement, NEC and IEEE 1547 requirements, utility registration, and limits on utility preapproval, fees, and additional equipment requirements.",
+      "status": "in_committee",
+      "introduced_date": "2026-03-26",
+      "last_action": "Introduced and assigned to the Senate Environment, Energy & Transportation Committee.",
+      "last_action_date": "2026-03-26",
+      "effective_date": null,
+      "official_url": "https://legis.delaware.gov/BillDetail/143022",
+      "sources": [
+        {
+          "title": "Senate Bill 270",
+          "url": "https://legis.delaware.gov/BillDetail/143022",
+          "publisher": "Delaware General Assembly",
+          "published_at": "2026-03-26",
+          "source_type": "primary"
+        },
+        {
+          "title": "Senate Bill 270 Text",
+          "url": "https://legis.delaware.gov/json/BillDetail/GeneratePdfDocument?docTypeId=2&legislationId=143022&legislationName=SB270&legislationTypeId=1",
+          "publisher": "Delaware General Assembly",
+          "published_at": "2026-03-26",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "OH",
+      "identifier": "SB 383",
+      "title": "Regards portable solar generation devices",
+      "summary": "Would enact Ohio statutory provisions regarding portable solar generation devices. The bill remains pending and does not currently authorize plug-in solar.",
+      "status": "in_committee",
+      "introduced_date": "2026-03-19",
+      "last_action": "Referred to the Senate Energy Committee.",
+      "last_action_date": "2026-03-25",
+      "effective_date": null,
+      "official_url": "https://www.legislature.ohio.gov/legislation/136/sb383",
+      "sources": [
+        {
+          "title": "Ohio Senate Bill 383",
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb383",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Ohio Senate Bill 383 status",
+          "url": "https://www.legislature.ohio.gov/legislation/136/sb383/status",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "OH",
+      "identifier": "HB 755",
+      "title": "Regards portable solar generation devices",
+      "summary": "Would enact Ohio statutory provisions regarding portable solar generation devices. The bill remains pending and does not currently authorize plug-in solar.",
+      "status": "in_committee",
+      "introduced_date": "2026-03-11",
+      "last_action": "Introduced in the House.",
+      "last_action_date": "2026-03-11",
+      "effective_date": null,
+      "official_url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+      "sources": [
+        {
+          "title": "Ohio House Bill 755",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb755",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        },
+        {
+          "title": "Ohio House Bill 755 status",
+          "url": "https://www.legislature.ohio.gov/legislation/136/hb755/status",
+          "publisher": "Ohio Legislature",
+          "published_at": null,
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    },
+    {
+      "jurisdiction_code": "RI",
+      "identifier": "S 2658",
+      "title": "An Act Relating to Public Utilities and Carriers — Portable Solar Generation Device",
+      "summary": "Would establish a separate statutory chapter governing portable solar generation devices, including device definitions and consumer-facing rules for their use.",
+      "status": "in_committee",
+      "introduced_date": "2026-02-27",
+      "last_action": "Referred to the Senate Committee on Environment and Agriculture.",
+      "last_action_date": "2026-02-27",
+      "effective_date": null,
+      "official_url": "https://webserver.rilegislature.gov/Billtext/BillText26/SenateText26/S2658.htm",
+      "sources": [
+        {
+          "title": "Rhode Island S 2658 bill text",
+          "url": "https://webserver.rilegislature.gov/Billtext/BillText26/SenateText26/S2658.htm",
+          "publisher": "Rhode Island General Assembly",
+          "published_at": "2026-02-27",
+          "source_type": "primary"
+        }
+      ],
+      "history": [],
+      "last_verified": "2026-08-03"
+    }
+  ],
+  "latest_articles": [
+    {
+      "title": "UK supermarkets to sell plug-in solar panels for £500. But there’s a catch - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWkxsSnZMNzFQYkt6a3ZjWG5vdkFZMlVaTEljU0pGcnMxNmw2NHY2R0tRWWk0ZktvS2JlcE5xYWZKTWl5M3lmTG1YZ3FNT2p2OGVBZGZfWlBCMEVkb0tnWncxQ2ZKV0hTR2JVazJ6Q2puUkhTUFFXMkhWNDBSTHc0SUltelJGTHN4aEVqbGZ5WjBkZFdDRldfUm1QRWp5VlJrZDUxZkt0eHRxMGM?oc=5",
+      "publisher": "The Independent",
+      "published_at": "2026-08-02",
+      "category": "explainer",
+      "summary": "The article explains the expected retail availability, approximate pricing, and practical limitations of UK plug-in solar kits following the country's regulatory change.",
+      "why_it_matters": "It offers consumer-oriented context on what a regulated balcony-solar market may look like, including the difference between a product being sold and its suitability for every household.",
+      "consumer_takeaway": "U.S. shoppers should not assume that UK retail products or rules apply locally and should verify U.S. electrical-code, utility, landlord, and product-certification requirements before buying a plug-in system.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "other",
+        "jurisdiction_codes": [
+          "GB"
+        ]
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-03"
+    },
+    {
+      "title": "Plug-In Solar Panels Are Starting to Sprout in U.S. Backyards - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLXl4LXpTdTVzLUJPMWtlMnlYUTN1MUhjUEstcXlCbDI3M0o2MnJrZmhuZ2lRRmVJNENQSVM3S2phSnE1TzVxdEUyaTQ4Nl9XU0lQc0tydURkOWRoTGNMLXdUYV80c1NuRkdRbXh3VTFnbzVIdHYzT3FUSHJWd1Y1LVZzMmU0eTJjMVhPWVNSU1hHMEk?oc=5",
+      "publisher": "The New York Times",
+      "published_at": "2026-07-31",
+      "category": "success_story",
+      "summary": "The article reports on the emerging use of small plug-in solar systems at U.S. homes.",
+      "why_it_matters": "Consumer adoption reporting can help readers understand where these systems are appearing and the practical barriers users encounter.",
+      "consumer_takeaway": "A growing number of installations does not mean the equipment is authorized everywhere, so check statewide rules, utility requirements, and property permissions first.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "Balcony Solar Plug-in Power Awaits NY Governor Hochul’s Signature - New York Almanack",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTF8zQjRlSUFUR1ZWV2pMYlhEazhJangwcTRqN0dsYkg3aEpzNHo3ZXo4MnBFS2N6eDl0VXBaRHpRVjVweUQydmdMSWVndkdpOF9La0txc0RaSXZYY2o1akRnVGZrMThycnp6NHQ3dzVHcUlKZVI5Qm40VHIxNjZKcg?oc=5",
+      "publisher": "New York Almanack",
+      "published_at": "2026-07-31",
+      "category": "legislation",
+      "summary": "The article covers the New York SUNNY Act after legislative passage while it awaits Governor Kathy Hochul’s action.",
+      "why_it_matters": "The proposed law would create a statewide framework for qualifying portable plug-in solar devices, but it is not effective unless enacted.",
+      "consumer_takeaway": "New Yorkers should not assume the SUNNY Act is in force while it awaits signature and should continue following applicable utility and property rules.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": [
+          "NY"
+        ]
+      },
+      "source_quality": "independent",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "What You Need to Know About Installing Plug-In Solar Panels - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbkVpSS1PeTZiR1RDZG1JZkJ3UWE0VjlkdjQxVkt5M3Iza0lzSndaTjBUVXl2THA1X0I1cS1PeEVpYUpQNldka18zMGQxUzZpT202cmxxRmhvbVB6aThQRVQyZFEtc0RuNlhGbWRwM190S1l2Nm5YeDlMdGhRMm9IUXdhNDhXSEdtWElidXd0UE1seF8tM1FqUA?oc=5",
+      "publisher": "The New York Times",
+      "published_at": "2026-07-31",
+      "category": "explainer",
+      "summary": "The article provides consumer-oriented information about considerations for installing plug-in solar panels.",
+      "why_it_matters": "A practical explainer can help readers identify questions about siting, equipment, permissions, and local rules before making a purchase.",
+      "consumer_takeaway": "Before installing anything, follow product instructions and applicable electrical, landlord, condominium, homeowners-association, and utility requirements.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "Balcony solar panels are not even close to taking off in America, but the UK just legalized them so renters can plug clean energy straight into their walls for the first time - Energies Media",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zMVJVVWEtaVJDVmJwZGJwVGNzZWhYcVJ3RlVDbW9mS1d5Sy1QRkF3T3pXS242cmFhVW1jdVlGaF9JOGVMdmlLWmI3VGxrQmtsS25jNzY2eW5DQUY1c3JYNmVuZnlzMkVKSVVXeTJnV2xydlhm?oc=5",
+      "publisher": "Energies Media",
+      "published_at": "2026-07-31",
+      "category": "legislation",
+      "summary": "The article covers the United Kingdom's new framework for compliant plug-in solar systems, which is scheduled to take effect on August 27, 2026.",
+      "why_it_matters": "The UK action is a substantive international policy comparison for U.S. readers because it creates a national pathway for low-power, receptacle-connected solar products.",
+      "consumer_takeaway": "This is not a change in U.S. law, but it shows how product standards and statewide-or-national rules can make plug-in solar more accessible to renters and apartment residents.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "other",
+        "jurisdiction_codes": [
+          "GB"
+        ]
+      },
+      "source_quality": "independent",
+      "first_seen": "2026-08-03"
+    },
+    {
+      "title": "A plug-in solar solution that utilities and lawmakers can agree on - Utility Dive",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEhlQXlIVEJ3b1NXY1lqeEt6Zk5CQ29fRTFrdmxZMDJsamFyMzdtSHNRaF9CZE9pVm1VT1BmVmdPX2RoUE53VmZfZ0lxTElvd1E1TDB2VzBBdjZrazl5LV9xY2V6cTlyVWI4UXFNMXA0TXl6V0ZaaHkzaHUxODAwUnJlTTFtZTNrUUE4bEFnLWhtWGlnd3I4ODFreVhtTE91aW9qUWtXRU84d2M1dkd2NQ?oc=5",
+      "publisher": "Utility Dive",
+      "published_at": "2026-07-30",
+      "category": "legislation",
+      "summary": "The article examines plug-in solar as a policy approach intended to address both consumer access and utility grid-safety concerns.",
+      "why_it_matters": "Utility and policymaker alignment can determine whether consumers receive a clear, statewide path to use qualifying plug-in solar equipment.",
+      "consumer_takeaway": "Treat policy support as context rather than permission, and confirm the rules that apply in your state before buying a system.",
+      "technical_level": "intermediate",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "Plug-in Solar Is Safe, Affordable, and Ready. Here’s What You Need to Know. - Southern Alliance for Clean Energy",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeG9xa1VZZWlDYm1oXzRYU2ZZcDRTbUN6QnM5TU5hWFM4bmpvejlGeGpBNUxCR1UxYkFzNld5eVRWVUpwM3dkbWdJalJ4VldzbG14WEZMZ0NPQ0wzU2p1bUpfbVdsZVFVbFlLMFRiSlpWU1kxbElUTGUwM18tcTF5YXBiajRVLVlwUVk1Q1ZBWFR3bExnVmFRYm9sUFU5bXF1RXc?oc=5",
+      "publisher": "Southern Alliance for Clean Energy",
+      "published_at": "2026-07-30",
+      "category": "explainer",
+      "summary": "This advocacy-group explainer introduces plug-in solar and presents its case for consumer affordability and safety.",
+      "why_it_matters": "It gives prospective buyers a plain-language entry point, while its safety and policy claims should be checked against applicable codes and official state rules.",
+      "consumer_takeaway": "Use this as background reading, then verify that a specific product is appropriately listed and that its use is allowed where you live.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": []
+      },
+      "source_quality": "independent",
+      "first_seen": "2026-08-01"
+    },
+    {
+      "title": "‘Balcony solar’ could be coming to NYC apartments. Landlords may still have a say - amNewYork",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12ZTRJQ3R4ZGhuTDNLWlRTZzcydDh5VkZ6R2VRODRvcEplbmNFc09BeTNyRDRFWHhlNXQ2eXE4M1g2QXFFdGN4Njc2b2pGazNXTE43a1VBaXFXdExiQUNCS0RZMHN5MnNlak90bA?oc=5",
+      "publisher": "amNewYork",
+      "published_at": "2026-07-30",
+      "category": "legislation",
+      "summary": "The article explains that potential New York plug-in solar authorization would not necessarily eliminate landlord control over installations at New York City apartments.",
+      "why_it_matters": "It highlights a practical constraint for renters: statewide energy rules and private building-permission rules are separate issues.",
+      "consumer_takeaway": "If you rent or live in a co-op or condo, obtain required owner or building approval even if state law permits a qualifying plug-in system.",
+      "technical_level": "beginner",
+      "geography": {
+        "country": "United States",
+        "jurisdiction_codes": [
+          "US-NY"
+        ]
+      },
+      "source_quality": "established_reporting",
+      "first_seen": "2026-08-01"
+    }
+  ]
+}

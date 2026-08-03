@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-08-02T13:54:48+00:00",
+  "generated_at": "2026-08-03T14:11:01+00:00",
   "products": [
     {
       "manufacturer": "APsystems",
@@ -8,29 +8,26 @@
       "product_type": "microinverter",
       "status": "updated",
       "balcony_solar_suitable": true,
-      "suitability_summary": "APsystems describes the EZ1-LV as a DIY, balcony, and mobile-solar microinverter designed for simplified AC connections that can use a standard plug where code permits. Its July 15, 2026 update states that it is CSA certified to UL 3700 standards.",
-      "consumer_summary": "A two-panel, 120 V plug-in microinverter with built-in Wi-Fi and Bluetooth monitoring through the AP EasyPower app. APsystems promoted its UL 3700 certification during the review period.",
+      "suitability_summary": "APsystems describes the EZ1-LV as a plug-in microinverter for DIY, balcony, garden, garage, and carport systems rather than rooftop arrays. It supports two PV modules and a standard 120 V plug connection where permitted.",
+      "consumer_summary": "A two-panel, 120 V plug-in microinverter for small non-rooftop solar projects. APsystems highlighted its UL 3700 status in July 2026, and third-party U.S. trade coverage reported the product introduction on July 17, 2026.",
       "specifications": {
         "rated_output_watts": 900,
-        "input_watts": null,
-        "grid_voltage": "120 V AC",
+        "input_watts": 1320,
+        "grid_voltage": "120 V nominal; 105.6-132 V operating range",
         "connectivity": "Built-in Wi-Fi and Bluetooth; AP EasyPower app"
       },
       "certifications": [
-        "CSA Certified to UL 3700 standards"
+        "CSA Certified to UL 3700 standards",
+        "UL 1741",
+        "IEEE 1547",
+        "UL 1741SB"
       ],
       "cautions": [
-        "The manufacturer says plug-in use depends on local code and jurisdiction; its consumer guidance notes that permanent solar installations generally require a dedicated branch circuit under the NEC.",
-        "Use only compatible PV modules and APsystems-specified accessories; follow product instructions, local code, utility requirements, and landlord or HOA rules."
+        "APsystems says local requirements control plug-in use and notes that the NEC generally requires a dedicated branch circuit for permanent solar installations.",
+        "APsystems documentation says the EZ1-LV is not suitable for rooftop-system applications.",
+        "Follow applicable electrical codes, utility requirements, product instructions, and landlord or HOA rules."
       ],
       "sources": [
-        {
-          "title": "EZ1. Proven. Portable Solar. UL 3700.",
-          "url": "https://usa.apsystems.com/ez1-proven-portable-solar-ul-3700-certified/",
-          "publisher": "APsystems USA",
-          "published_at": "2026-07-15",
-          "source_type": "manufacturer"
-        },
         {
           "title": "EZ1 – Consumers",
           "url": "https://usa.apsystems.com/ez1-consumers/",
@@ -40,14 +37,21 @@
         },
         {
           "title": "APsystems introduces plug-in microinverter for U.S. balcony and DIY solar markets",
-          "url": "https://www.pv-magazine.com/2026/07/18/apsystems-introduces-plug-in-microinverter-for-u-s-balcony-and-diy-solar-markets/",
-          "publisher": "pv magazine",
-          "published_at": "2026-07-18",
+          "url": "https://pv-magazine-usa.com/2026/07/17/apsystems-introduces-plug-in-microinverter-for-u-s-balcony-and-diy-solar-markets/",
+          "publisher": "pv magazine USA",
+          "published_at": "2026-07-17",
           "source_type": "secondary"
+        },
+        {
+          "title": "APsystems EZ1-LV Datasheet",
+          "url": "https://global.apsystems.com/wp-content/uploads/2026/03/EZ-series_EZ1-LV.pdf",
+          "publisher": "APsystems",
+          "published_at": null,
+          "source_type": "manufacturer"
         }
       ],
       "first_seen": "2026-08-01",
-      "last_verified": "2026-08-02"
+      "last_verified": "2026-08-03"
     },
     {
       "manufacturer": "Bright Saver (panel manufacturer not disclosed)",
@@ -55,24 +59,25 @@
       "product_type": "portable_panel",
       "status": "updated",
       "balcony_solar_suitable": true,
-      "suitability_summary": "Bright Saver sells the 180 W flexible panel as part of its Balcony Solar kit, which includes a 120 V microinverter and AC cable for connection to a standard GFCI outlet. The product page describes mounting with zip ties or screws, making it directed at balcony and other small-space plug-in systems.",
-      "consumer_summary": "A lightweight 180 W panel intended for Bright Saver's small plug-in solar kit. One panel weighs 11 pounds and is sized for mounting on a railing, wall, patio, or similar small residential space.",
+      "suitability_summary": "Bright Saver sells the lightweight, glass-free 180 W panel as part of a plug-in balcony kit designed to hang or mount on a wall, fence, or balcony and connect through the included plug-in microinverter.",
+      "consumer_summary": "A lightweight 180 W panel for Bright Saver's entry-level balcony kit. On July 13, 2026, Bright Saver announced a no-markup member pricing program for its plug-in kits; the current product page lists the 180 W kit for preorder because inventory is sold out.",
       "specifications": {
         "rated_output_watts": 180,
         "input_watts": null,
-        "grid_voltage": null,
-        "connectivity": "Panel connection details not separately documented; Bright Saver's kit includes a microinverter, AC outlet cable, and a parallel Y cable for the two-panel version"
+        "grid_voltage": "Not applicable; DC solar panel",
+        "connectivity": null
       },
       "certifications": [],
       "cautions": [
-        "Bright Saver does not disclose the underlying panel manufacturer or publish panel certification information on the reviewed product page.",
-        "The panel is sold as part of a kit rather than as a documented standalone grid-interactive product; use it only with compatible equipment and follow all product instructions.",
-        "Bright Saver notes that permitting, interconnection, and dedicated-circuit requirements vary by jurisdiction. Follow applicable codes, utility requirements, and landlord or HOA rules."
+        "Bright Saver does not disclose the panel manufacturer on the reviewed product page.",
+        "The panel is sold as part of a kit containing a Hoymiles HiFlow Pro LV 120V 360W microinverter; the panel alone does not create a grid-connected system.",
+        "Bright Saver states that its kit is currently unavailable in Maine, New York, and Vermont because those states require complete-system certification.",
+        "Follow applicable electrical codes, utility requirements, product instructions, and landlord or HOA rules."
       ],
       "sources": [
         {
-          "title": "Balcony Solar kit",
-          "url": "https://www.brightsaver.org/product-page/flex180",
+          "title": "Balcony Solar Kits — 180 W $285, 360 W $414 | At Cost",
+          "url": "https://www.brightsaver.org/balcony-solar-kits",
           "publisher": "Bright Saver",
           "published_at": null,
           "source_type": "manufacturer"
@@ -86,7 +91,7 @@
         }
       ],
       "first_seen": "2026-08-01",
-      "last_verified": "2026-08-02"
+      "last_verified": "2026-08-03"
     },
     {
       "manufacturer": "EcoFlow",
@@ -94,34 +99,48 @@
       "product_type": "microinverter",
       "status": "active",
       "balcony_solar_suitable": true,
-      "suitability_summary": "EcoFlow markets the STREAM Microinverter as part of a plug-and-play solar system that connects solar panels to household power. Its U.S. product page specifies 120 V output, a plug-and-play installation concept, and Utah-only sale and plug-in installation at the time checked.",
-      "consumer_summary": "A larger 120 V plug-in microinverter with up to 1,200 W of PV input and output, four PV terminal pairs, Wi-Fi/Bluetooth monitoring, and optional integration with EcoFlow STREAM Ultra storage.",
+      "suitability_summary": "EcoFlow markets the STREAM Microinverter as a plug-and-play system that connects solar panels to home electricity, with a 120 V grid output and a stated Utah-only plug-in sales and installation restriction.",
+      "consumer_summary": "A higher-capacity 120 V plug-in microinverter for up to four panel-input pairs. EcoFlow continues to list it on its U.S. site and provides U.S. support documentation, although the store listing shows it sold out and says plug-in sale and installation are currently limited to Utah.",
       "specifications": {
         "rated_output_watts": 1200,
         "input_watts": 1200,
-        "grid_voltage": "120 V AC nominal; 105.6-127.2 V operating range",
+        "grid_voltage": "120 V nominal; 105.6-127.2 V range",
         "connectivity": "Wi-Fi and Bluetooth; EcoFlow app"
       },
       "certifications": [
-        "UL 1741"
+        "UL 1741 (EcoFlow-stated)"
       ],
       "cautions": [
-        "EcoFlow's U.S. page showed the microinverter as sold out/pre-order when checked.",
-        "EcoFlow states that sale and plug-and-play installation are currently limited to Utah because of HB 340 restrictions.",
-        "EcoFlow advises confirming that the household billing arrangement supports net metering before use, and says not to connect the AC output to a power strip.",
-        "The unit stops output during a blackout and is not a backup-power source by itself."
+        "EcoFlow's U.S. product page says plug-in sale and installation are currently limited to Utah.",
+        "The reviewed EcoFlow material identifies UL 1741 but does not explicitly document UL 3700 certification for this model.",
+        "EcoFlow advises confirming utility billing and net-metering treatment before use; it says not to connect the AC output to a power strip.",
+        "Follow applicable electrical codes, utility requirements, product instructions, and landlord or HOA rules."
       ],
       "sources": [
         {
-          "title": "EcoFlow STREAM Plug & Play Solar System – Smart Home Power | STREAM Microinverter",
+          "title": "EcoFlow STREAM Microinverter",
+          "url": "https://www.ecoflow.com/us/stream-microinverter",
+          "publisher": "EcoFlow",
+          "published_at": null,
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "EcoFlow STREAM Microinverter product specifications",
           "url": "https://us.ecoflow.com/products/stream-microinverter?variant=54376088010825",
+          "publisher": "EcoFlow",
+          "published_at": null,
+          "source_type": "manufacturer"
+        },
+        {
+          "title": "EcoFlow STREAM Microinverter collection",
+          "url": "https://us.ecoflow.com/collections/ecoflow-stream-microinverter",
           "publisher": "EcoFlow",
           "published_at": null,
           "source_type": "manufacturer"
         }
       ],
       "first_seen": "2026-08-01",
-      "last_verified": "2026-08-02"
+      "last_verified": "2026-08-03"
     },
     {
       "manufacturer": "Hoymiles",
@@ -129,29 +148,22 @@
       "product_type": "microinverter",
       "status": "updated",
       "balcony_solar_suitable": true,
-      "suitability_summary": "Hoymiles introduced the HiFlow Pro for U.S. plug-in PV applications on July 15, 2026. The 360 VA HMS-360-1WM-LV version is explicitly described as a plug-in inverter for balconies, terraces, and gardens, with a 120 V nominal output range.",
-      "consumer_summary": "A compact single-panel plug-in microinverter for a small balcony, patio, terrace, or garden solar setup. The U.S. launch added an explicitly UL 3700-certified option with app-based monitoring.",
+      "suitability_summary": "Hoymiles describes the HiFlow Pro LV 1-in-1 series as a plug-in inverter for residential balconies, terraces, and gardens. The 360 VA version is a low-voltage, 120 V model intended for one PV module.",
+      "consumer_summary": "A compact single-panel plug-in microinverter with phone-based setup and monitoring. Hoymiles announced the U.S. HiFlow Pro launch on July 15, 2026 and describes it as UL 3700-compliant.",
       "specifications": {
         "rated_output_watts": 360,
         "input_watts": null,
-        "grid_voltage": "120 V AC nominal; 90-150 V operating range",
+        "grid_voltage": "120 V nominal; 90-150 V range",
         "connectivity": "Built-in Wi-Fi and Bluetooth; S-Miles Home app"
       },
       "certifications": [
-        "UL 3700",
-        "UL 1741",
-        "CSA 107.1",
-        "UL 1741SB",
-        "IEEE 1547",
-        "IEEE 1547.1",
-        "California Rule 21",
-        "SRD 2.0",
-        "FCC"
+        "UL 3700-compliant (Hoymiles statement)",
+        "ETSI EN 303 645 cybersecurity standards"
       ],
       "cautions": [
-        "The 360 W model supports one MPPT input; its documented typical module-power range is 280-470 W or greater, with a 60 V maximum input voltage and 14 A maximum input current.",
-        "It shuts down during a utility outage and is not backup power. Hoymiles says to plug it directly into a properly installed wall outlet rather than a power strip or extension cord.",
-        "Product availability and permitted system configuration depend on state, utility, local-authority, landlord, and HOA requirements."
+        "The 360 W model is one member of a 360-500 VA product series; confirm the exact model number before purchase.",
+        "Hoymiles says products should be used where permitted and local requirements should be checked.",
+        "Follow applicable electrical codes, utility requirements, product instructions, and landlord or HOA rules."
       ],
       "sources": [
         {
@@ -169,22 +181,15 @@
           "source_type": "manufacturer"
         },
         {
-          "title": "HiFlow Pro",
-          "url": "https://www.hoymiles.com/us/hiflowpro.html",
-          "publisher": "Hoymiles",
-          "published_at": null,
-          "source_type": "manufacturer"
-        },
-        {
-          "title": "Hoymiles introduces first UL 3700-compliant plug-in microinverter to U.S. market",
-          "url": "https://www.pv-magazine.com/2026/07/16/hoymiles-introduces-first-ul-3700-compliant-plug-in-microinverter-to-u-s-market/",
-          "publisher": "pv magazine",
-          "published_at": "2026-07-16",
+          "title": "Hoymiles launches HiFlow Pro microinverter to boost DIY solar and storage",
+          "url": "https://solarbuildermag.com/residential-solar/hoymiles-launches-hiflow-pro-microinverter-to-boost-diy-solar-and-storage/",
+          "publisher": "Solar Builder",
+          "published_at": "2026-07-15",
           "source_type": "secondary"
         }
       ],
       "first_seen": "2026-08-01",
-      "last_verified": "2026-08-02"
+      "last_verified": "2026-08-03"
     }
   ]
 }
