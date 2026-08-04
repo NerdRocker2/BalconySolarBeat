@@ -2,7 +2,7 @@ name: Daily Balcony Solar Research
 
 on:
   schedule:
-    - cron: "7 6 * * *"
+    - cron: "0 0 30 2 *"
       timezone: "America/Los_Angeles"
   workflow_dispatch:
     inputs:
