@@ -1,16 +1,16 @@
 name: Daily Balcony Solar Research
 
 on:
-  schedule:
-    - cron: "0 0 30 2 *"
-      timezone: "America/Los_Angeles"
-  workflow_dispatch:
-    inputs:
-      skip_jurisdictions:
-        description: "Skip the 56-jurisdiction legal scan"
-        required: false
-        default: false
-        type: boolean
+#  schedule:
+#    - cron: "0 0 30 2 *"
+#      timezone: "America/Los_Angeles"
+ workflow_dispatch:
+   inputs:
+     skip_jurisdictions:
+       description: "Skip the 56-jurisdiction legal scan"
+       required: false
+       default: false
+       type: boolean
 
 concurrency:
   group: balcony-solar-daily
